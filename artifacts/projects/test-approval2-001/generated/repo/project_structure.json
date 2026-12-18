@@ -1,0 +1,43 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:48:56.017794+00:00",
+  "request_id": "test-approval2-001",
+  "project_name": "repo",
+  "target_stack": {
+    "version": "1.0",
+    "scope": "backend_only",
+    "frontend": null,
+    "backend": "FastAPI",
+    "database": "PostgreSQL",
+    "database_strategy": "migrate",
+    "deployment": "docker",
+    "cloud": "docker",
+    "architecture": null,
+    "other": {}
+  },
+  "directory_structure": {
+    "root": [
+      "requirements.txt",
+      "README.md",
+      ".env.example",
+      ".gitignore"
+    ],
+    "app": [
+      "main.py",
+      "config.py",
+      "api/",
+      "services/",
+      "models/",
+      "repositories/"
+    ],
+    "tests": [
+      "test_api.py",
+      "test_services.py",
+      "conftest.py"
+    ],
+    "database": [
+      "schema.sql"
+    ]
+  },
+  "components": []
+}

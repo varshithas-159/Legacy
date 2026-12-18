@@ -1,0 +1,60 @@
+{
+  "title": "Evidence-Based Verification & Behavioral Equivalence Report",
+  "domain": "CUSTOM_DOMAIN",
+  "static_contract_alignment": {
+    "status": "FAILED",
+    "score": 83.3,
+    "checks_passed": 5,
+    "checks_failed": 1,
+    "total_checks": 6
+  },
+  "live_behavioral_equivalence": {
+    "status": "UNVERIFIED",
+    "reason": "Source execution runtime unavailable for live dual-execution delta comparison",
+    "score": 0.0,
+    "dual_execution_performed": false
+  },
+  "static_contract_status": "FAILED",
+  "runtime_equivalence_status": "UNVERIFIED",
+  "runtime_limitation": "Source runtime environment unavailable for live dual-execution comparison",
+  "overall_status": "FAILED",
+  "static_alignment_score": 83.3,
+  "behavioral_equivalence_score": 0.0,
+  "checks_summary": {
+    "total_checks": 6,
+    "passed": 5,
+    "failed": 1,
+    "unverified": 1,
+    "static_alignment_percent": 83.3
+  },
+  "behavior_comparisons": [
+    {
+      "capability": "get_modernizedapprecord",
+      "legacy_specification": "FIND_MODERNIZEDAPPRECORD: Retrieve ModernizedAppRecord details by code",
+      "modernized_implementation": "/api/modernizedapp_records/{code} (GET)",
+      "equivalence": "PRESERVED"
+    },
+    {
+      "capability": "list_modernizedapp_records",
+      "legacy_specification": "LIST_MODERNIZEDAPP_RECORDS: List all ModernizedAppRecord records",
+      "modernized_implementation": "/api/modernizedapp_records (GET)",
+      "equivalence": "PRESERVED"
+    },
+    {
+      "capability": "create_modernizedapprecord",
+      "legacy_specification": "CREATE_MODERNIZEDAPPRECORD: Create a new ModernizedAppRecord record",
+      "modernized_implementation": "/api/modernizedapp_records (POST)",
+      "equivalence": "PRESERVED"
+    }
+  ],
+  "validation_approach": "EMPIRICAL_STATIC_ALIGNMENT_AND_RUNTIME_GATE",
+  "agent2_evidence_used": {
+    "has_api_inventory": true,
+    "has_database_interactions": true,
+    "has_call_graph": true
+  },
+  "traceability_coverage": {
+    "total_records": 1,
+    "coverage_percent": 100.0
+  }
+}

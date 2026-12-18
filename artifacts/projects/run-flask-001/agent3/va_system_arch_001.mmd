@@ -1,0 +1,26 @@
+graph TB
+  subgraph Entrypoints ["⚡ Entry Points & Request Routing"]
+    ep_FlaskWSGIApp["⚡ FlaskWSGIApp [src/app.py]"]
+  end
+
+  subgraph Application ["⚙️ Core Business Logic & Domain Services"]
+    comp_InventoryService["⚙️ InventoryService (Python)"]
+    comp_InventoryRoutes["⚙️ InventoryRoutes (Python/Flask)"]
+    comp_FlaskWSGIApp["⚙️ FlaskWSGIApp (Python)"]
+  end
+
+  subgraph Persistence ["💾 Data Access & Persistence"]
+    comp_ProductRepository["💾 ProductRepository (Repository)"]
+  end
+
+  subgraph Storage ["🗄️ Databases & Storage"]
+    db_SQLite[("🗄️ SQLite Database")]
+  end
+
+  comp_FlaskWSGIApp -->|registers| comp_InventoryRoutes
+  comp_InventoryRoutes -->|calls| comp_InventoryService
+  comp_InventoryService -->|uses| comp_ProductRepository
+  comp_InventoryRoutes -->|queries / persists to| db_SQLite
+  comp_InventoryService -->|queries / persists to| db_SQLite
+  comp_ProductRepository -->|queries / persists to| db_SQLite
+  comp_FlaskWSGIApp -->|queries / persists to| db_SQLite

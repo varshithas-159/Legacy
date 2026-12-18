@@ -1,0 +1,10 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:51:20.815684+00:00",
+  "request_id": "req-java-to-fastapi",
+  "project_name": "legacy_java_repo",
+  "mappings": [
+    "map_SYSTEM_REC"
+  ],
+  "total_mappings": 1
+}

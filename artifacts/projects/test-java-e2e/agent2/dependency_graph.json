@@ -1,0 +1,539 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:48:44.457013",
+  "request_id": "test-java-e2e",
+  "nodes": [
+    {
+      "id": "app-ejb/src/com/example/RegistrationBean.java",
+      "type": "file"
+    },
+    {
+      "id": "java.rmi.RemoteException",
+      "type": "module"
+    },
+    {
+      "id": "javax.ejb.EJBException",
+      "type": "module"
+    },
+    {
+      "id": "javax.ejb.SessionBean",
+      "type": "module"
+    },
+    {
+      "id": "javax.ejb.SessionContext",
+      "type": "module"
+    },
+    {
+      "id": "app-ejb/src/com/example/RegistrationEJB.java",
+      "type": "file"
+    },
+    {
+      "id": "javax.ejb.EJBObject",
+      "type": "module"
+    },
+    {
+      "id": "app-ejb/src/com/example/RegistrationHome.java",
+      "type": "file"
+    },
+    {
+      "id": "javax.ejb.CreateException",
+      "type": "module"
+    },
+    {
+      "id": "javax.ejb.EJBHome",
+      "type": "module"
+    },
+    {
+      "id": "app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "type": "file"
+    },
+    {
+      "id": "java.io.IOException",
+      "type": "module"
+    },
+    {
+      "id": "java.security.Principal",
+      "type": "module"
+    },
+    {
+      "id": "java.security.acl.Group",
+      "type": "module"
+    },
+    {
+      "id": "java.util.Iterator",
+      "type": "module"
+    },
+    {
+      "id": "java.util.Map",
+      "type": "module"
+    },
+    {
+      "id": "java.util.Set",
+      "type": "module"
+    },
+    {
+      "id": "javax.security.auth.Subject",
+      "type": "module"
+    },
+    {
+      "id": "javax.security.auth.callback.Callback",
+      "type": "module"
+    },
+    {
+      "id": "javax.security.auth.callback.CallbackHandler",
+      "type": "module"
+    },
+    {
+      "id": "javax.security.auth.callback.NameCallback",
+      "type": "module"
+    },
+    {
+      "id": "javax.security.auth.callback.PasswordCallback",
+      "type": "module"
+    },
+    {
+      "id": "javax.security.auth.callback.UnsupportedCallbackException",
+      "type": "module"
+    },
+    {
+      "id": "javax.security.auth.login.LoginException",
+      "type": "module"
+    },
+    {
+      "id": "javax.security.auth.spi.LoginModule",
+      "type": "module"
+    },
+    {
+      "id": "org.jboss.security.SimpleGroup",
+      "type": "module"
+    },
+    {
+      "id": "org.jboss.security.SimplePrincipal",
+      "type": "module"
+    },
+    {
+      "id": "app-ejb/src/com/example/jaas/MyPrincipal.java",
+      "type": "file"
+    },
+    {
+      "id": "app-web/src/com/example/RegisterAction.java",
+      "type": "file"
+    },
+    {
+      "id": "javax.naming.Context",
+      "type": "module"
+    },
+    {
+      "id": "javax.naming.InitialContext",
+      "type": "module"
+    },
+    {
+      "id": "javax.rmi.PortableRemoteObject",
+      "type": "module"
+    },
+    {
+      "id": "javax.servlet.http.HttpServletRequest",
+      "type": "module"
+    },
+    {
+      "id": "javax.servlet.http.HttpServletResponse",
+      "type": "module"
+    },
+    {
+      "id": "org.apache.struts.action.Action",
+      "type": "module"
+    },
+    {
+      "id": "org.apache.struts.action.ActionForm",
+      "type": "module"
+    },
+    {
+      "id": "org.apache.struts.action.ActionForward",
+      "type": "module"
+    },
+    {
+      "id": "org.apache.struts.action.ActionMapping",
+      "type": "module"
+    },
+    {
+      "id": "app-web/src/com/example/SecureAction.java",
+      "type": "file"
+    }
+  ],
+  "edges": [
+    {
+      "source_file": "app-ejb/src/com/example/RegistrationBean.java",
+      "source_type": "file",
+      "target": "java.rmi.RemoteException",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 2: import java.rmi.RemoteException",
+      "confidence": 90
+    },
+    {
+      "source_file": "app-ejb/src/com/example/RegistrationBean.java",
+      "source_type": "file",
+      "target": "javax.ejb.EJBException",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 4: import javax.ejb.EJBException",
+      "confidence": 90
+    },
+    {
+      "source_file": "app-ejb/src/com/example/RegistrationBean.java",
+      "source_type": "file",
+      "target": "javax.ejb.SessionBean",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 6: import javax.ejb.SessionBean",
+      "confidence": 90
+    },
+    {
+      "source_file": "app-ejb/src/com/example/RegistrationBean.java",
+      "source_type": "file",
+      "target": "javax.ejb.SessionContext",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 7: import javax.ejb.SessionContext",
+      "confidence": 90
+    },
+    {
+      "source_file": "app-ejb/src/com/example/RegistrationEJB.java",
+      "source_type": "file",
+      "target": "java.rmi.RemoteException",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 2: import java.rmi.RemoteException",
+      "confidence": 90
+    },
+    {
+      "source_file": "app-ejb/src/com/example/RegistrationEJB.java",
+      "source_type": "file",
+      "target": "javax.ejb.EJBObject",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 4: import javax.ejb.EJBObject",
+      "confidence": 90
+    },
+    {
+      "source_file": "app-ejb/src/com/example/RegistrationHome.java",
+      "source_type": "file",
+      "target": "java.rmi.RemoteException",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 2: import java.rmi.RemoteException",
+      "confidence": 90
+    },
+    {
+      "source_file": "app-ejb/src/com/example/RegistrationHome.java",
+      "source_type": "file",
+      "target": "javax.ejb.CreateException",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 4: import javax.ejb.CreateException",
+      "confidence": 90
+    },
+    {
+      "source_file": "app-ejb/src/com/example/RegistrationHome.java",
+      "source_type": "file",
+      "target": "javax.ejb.EJBHome",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 6: import javax.ejb.EJBHome",
+      "confidence": 90
+    },
+    {
+      "source_file": "app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "source_type": "file",
+      "target": "java.io.IOException",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 2: import java.io.IOException",
+      "confidence": 90
+    },
+    {
+      "source_file": "app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "source_type": "file",
+      "target": "java.security.Principal",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 4: import java.security.Principal",
+      "confidence": 90
+    },
+    {
+      "source_file": "app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "source_type": "file",
+      "target": "java.security.acl.Group",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 5: import java.security.acl.Group",
+      "confidence": 90
+    },
+    {
+      "source_file": "app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "source_type": "file",
+      "target": "java.util.Iterator",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 6: import java.util.Iterator",
+      "confidence": 90
+    },
+    {
+      "source_file": "app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "source_type": "file",
+      "target": "java.util.Map",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 7: import java.util.Map",
+      "confidence": 90
+    },
+    {
+      "source_file": "app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "source_type": "file",
+      "target": "java.util.Set",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 8: import java.util.Set",
+      "confidence": 90
+    },
+    {
+      "source_file": "app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "source_type": "file",
+      "target": "javax.security.auth.Subject",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 9: import javax.security.auth.Subject",
+      "confidence": 90
+    },
+    {
+      "source_file": "app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "source_type": "file",
+      "target": "javax.security.auth.callback.Callback",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 11: import javax.security.auth.callback.Callback",
+      "confidence": 90
+    },
+    {
+      "source_file": "app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "source_type": "file",
+      "target": "javax.security.auth.callback.CallbackHandler",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 12: import javax.security.auth.callback.CallbackHandler",
+      "confidence": 90
+    },
+    {
+      "source_file": "app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "source_type": "file",
+      "target": "javax.security.auth.callback.NameCallback",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 13: import javax.security.auth.callback.NameCallback",
+      "confidence": 90
+    },
+    {
+      "source_file": "app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "source_type": "file",
+      "target": "javax.security.auth.callback.PasswordCallback",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 14: import javax.security.auth.callback.PasswordCallback",
+      "confidence": 90
+    },
+    {
+      "source_file": "app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "source_type": "file",
+      "target": "javax.security.auth.callback.UnsupportedCallbackException",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 15: import javax.security.auth.callback.UnsupportedCallbackException",
+      "confidence": 90
+    },
+    {
+      "source_file": "app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "source_type": "file",
+      "target": "javax.security.auth.login.LoginException",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 16: import javax.security.auth.login.LoginException",
+      "confidence": 90
+    },
+    {
+      "source_file": "app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "source_type": "file",
+      "target": "javax.security.auth.spi.LoginModule",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 17: import javax.security.auth.spi.LoginModule",
+      "confidence": 90
+    },
+    {
+      "source_file": "app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "source_type": "file",
+      "target": "org.jboss.security.SimpleGroup",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 18: import org.jboss.security.SimpleGroup",
+      "confidence": 90
+    },
+    {
+      "source_file": "app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "source_type": "file",
+      "target": "org.jboss.security.SimplePrincipal",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 20: import org.jboss.security.SimplePrincipal",
+      "confidence": 90
+    },
+    {
+      "source_file": "app-ejb/src/com/example/jaas/MyPrincipal.java",
+      "source_type": "file",
+      "target": "java.security.Principal",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 2: import java.security.Principal",
+      "confidence": 90
+    },
+    {
+      "source_file": "app-web/src/com/example/RegisterAction.java",
+      "source_type": "file",
+      "target": "javax.naming.Context",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 2: import javax.naming.Context",
+      "confidence": 90
+    },
+    {
+      "source_file": "app-web/src/com/example/RegisterAction.java",
+      "source_type": "file",
+      "target": "javax.naming.InitialContext",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 4: import javax.naming.InitialContext",
+      "confidence": 90
+    },
+    {
+      "source_file": "app-web/src/com/example/RegisterAction.java",
+      "source_type": "file",
+      "target": "javax.rmi.PortableRemoteObject",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 5: import javax.rmi.PortableRemoteObject",
+      "confidence": 90
+    },
+    {
+      "source_file": "app-web/src/com/example/RegisterAction.java",
+      "source_type": "file",
+      "target": "javax.servlet.http.HttpServletRequest",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 6: import javax.servlet.http.HttpServletRequest",
+      "confidence": 90
+    },
+    {
+      "source_file": "app-web/src/com/example/RegisterAction.java",
+      "source_type": "file",
+      "target": "javax.servlet.http.HttpServletResponse",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 7: import javax.servlet.http.HttpServletResponse",
+      "confidence": 90
+    },
+    {
+      "source_file": "app-web/src/com/example/RegisterAction.java",
+      "source_type": "file",
+      "target": "org.apache.struts.action.Action",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 8: import org.apache.struts.action.Action",
+      "confidence": 90
+    },
+    {
+      "source_file": "app-web/src/com/example/RegisterAction.java",
+      "source_type": "file",
+      "target": "org.apache.struts.action.ActionForm",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 10: import org.apache.struts.action.ActionForm",
+      "confidence": 90
+    },
+    {
+      "source_file": "app-web/src/com/example/RegisterAction.java",
+      "source_type": "file",
+      "target": "org.apache.struts.action.ActionForward",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 11: import org.apache.struts.action.ActionForward",
+      "confidence": 90
+    },
+    {
+      "source_file": "app-web/src/com/example/RegisterAction.java",
+      "source_type": "file",
+      "target": "org.apache.struts.action.ActionMapping",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 12: import org.apache.struts.action.ActionMapping",
+      "confidence": 90
+    },
+    {
+      "source_file": "app-web/src/com/example/SecureAction.java",
+      "source_type": "file",
+      "target": "javax.servlet.http.HttpServletRequest",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 2: import javax.servlet.http.HttpServletRequest",
+      "confidence": 90
+    },
+    {
+      "source_file": "app-web/src/com/example/SecureAction.java",
+      "source_type": "file",
+      "target": "javax.servlet.http.HttpServletResponse",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 4: import javax.servlet.http.HttpServletResponse",
+      "confidence": 90
+    },
+    {
+      "source_file": "app-web/src/com/example/SecureAction.java",
+      "source_type": "file",
+      "target": "org.apache.struts.action.Action",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 5: import org.apache.struts.action.Action",
+      "confidence": 90
+    },
+    {
+      "source_file": "app-web/src/com/example/SecureAction.java",
+      "source_type": "file",
+      "target": "org.apache.struts.action.ActionForm",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 7: import org.apache.struts.action.ActionForm",
+      "confidence": 90
+    },
+    {
+      "source_file": "app-web/src/com/example/SecureAction.java",
+      "source_type": "file",
+      "target": "org.apache.struts.action.ActionForward",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 8: import org.apache.struts.action.ActionForward",
+      "confidence": 90
+    },
+    {
+      "source_file": "app-web/src/com/example/SecureAction.java",
+      "source_type": "file",
+      "target": "org.apache.struts.action.ActionMapping",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 9: import org.apache.struts.action.ActionMapping",
+      "confidence": 90
+    }
+  ],
+  "statistics": {
+    "total_nodes": 7,
+    "total_edges": 41,
+    "external_dependencies": 41
+  }
+}

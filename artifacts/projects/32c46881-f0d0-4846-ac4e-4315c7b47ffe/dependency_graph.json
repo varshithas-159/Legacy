@@ -1,0 +1,262 @@
+{
+  "request_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+  "dependency_graph": {
+    "nodes": [
+      {
+        "id": "LICENSE.txt",
+        "type": "file",
+        "language": "text",
+        "symbols_count": 0
+      },
+      {
+        "id": "README.md",
+        "type": "file",
+        "language": "markdown",
+        "symbols_count": 0
+      },
+      {
+        "id": "messages/messages.properties",
+        "type": "file",
+        "language": "properties",
+        "symbols_count": 0
+      },
+      {
+        "id": "src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java",
+        "type": "file",
+        "language": "java",
+        "symbols_count": 5
+      },
+      {
+        "id": "src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java",
+        "type": "file",
+        "language": "java",
+        "symbols_count": 5
+      },
+      {
+        "id": "src/main/java/org/springframework/samples/petclinic/model/Person.java",
+        "type": "file",
+        "language": "java",
+        "symbols_count": 7
+      },
+      {
+        "id": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+        "type": "file",
+        "language": "java",
+        "symbols_count": 19
+      },
+      {
+        "id": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+        "type": "file",
+        "language": "java",
+        "symbols_count": 22
+      },
+      {
+        "id": "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+        "type": "file",
+        "language": "java",
+        "symbols_count": 11
+      },
+      {
+        "id": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+        "type": "file",
+        "language": "java",
+        "symbols_count": 20
+      },
+      {
+        "id": "src/main/java/org/springframework/samples/petclinic/owner/PetType.java",
+        "type": "file",
+        "language": "java",
+        "symbols_count": 2
+      },
+      {
+        "id": "src/main/java/org/springframework/samples/petclinic/owner/Visit.java",
+        "type": "file",
+        "language": "java",
+        "symbols_count": 9
+      },
+      {
+        "id": "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+        "type": "file",
+        "language": "java",
+        "symbols_count": 10
+      },
+      {
+        "id": "src/main/java/org/springframework/samples/petclinic/system/CrashController.java",
+        "type": "file",
+        "language": "java",
+        "symbols_count": 3
+      },
+      {
+        "id": "src/main/java/org/springframework/samples/petclinic/system/WelcomeController.java",
+        "type": "file",
+        "language": "java",
+        "symbols_count": 3
+      },
+      {
+        "id": "src/main/java/org/springframework/samples/petclinic/vet/Specialty.java",
+        "type": "file",
+        "language": "java",
+        "symbols_count": 2
+      },
+      {
+        "id": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+        "type": "file",
+        "language": "java",
+        "symbols_count": 7
+      },
+      {
+        "id": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+        "type": "file",
+        "language": "java",
+        "symbols_count": 9
+      },
+      {
+        "id": "templates/welcome.html",
+        "type": "file",
+        "language": "html",
+        "symbols_count": 0
+      },
+      {
+        "id": "templates/fragments/inputField.html",
+        "type": "file",
+        "language": "html",
+        "symbols_count": 0
+      },
+      {
+        "id": "templates/fragments/layout.html",
+        "type": "file",
+        "language": "html",
+        "symbols_count": 0
+      },
+      {
+        "id": "templates/fragments/selectField.html",
+        "type": "file",
+        "language": "html",
+        "symbols_count": 0
+      },
+      {
+        "id": "templates/owners/createOrUpdateOwnerForm.html",
+        "type": "file",
+        "language": "html",
+        "symbols_count": 0
+      },
+      {
+        "id": "templates/owners/findOwners.html",
+        "type": "file",
+        "language": "html",
+        "symbols_count": 0
+      },
+      {
+        "id": "templates/owners/ownerDetails.html",
+        "type": "file",
+        "language": "html",
+        "symbols_count": 0
+      },
+      {
+        "id": "templates/owners/ownersList.html",
+        "type": "file",
+        "language": "html",
+        "symbols_count": 0
+      },
+      {
+        "id": "templates/vets/vetList.html",
+        "type": "file",
+        "language": "html",
+        "symbols_count": 0
+      }
+    ],
+    "edges": [
+      {
+        "source": "src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java",
+        "target": "src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java",
+        "type": "inherits",
+        "base_class": "BaseEntity"
+      },
+      {
+        "source": "src/main/java/org/springframework/samples/petclinic/model/Person.java",
+        "target": "src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java",
+        "type": "inherits",
+        "base_class": "BaseEntity"
+      },
+      {
+        "source": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+        "target": "src/main/java/org/springframework/samples/petclinic/model/Person.java",
+        "type": "imports",
+        "start_line": 23
+      },
+      {
+        "source": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+        "target": "src/main/java/org/springframework/samples/petclinic/model/Person.java",
+        "type": "inherits",
+        "base_class": "Person"
+      },
+      {
+        "source": "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+        "target": "src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java",
+        "type": "imports",
+        "start_line": 24
+      },
+      {
+        "source": "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+        "target": "src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java",
+        "type": "inherits",
+        "base_class": "NamedEntity"
+      },
+      {
+        "source": "src/main/java/org/springframework/samples/petclinic/owner/PetType.java",
+        "target": "src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java",
+        "type": "imports",
+        "start_line": 18
+      },
+      {
+        "source": "src/main/java/org/springframework/samples/petclinic/owner/PetType.java",
+        "target": "src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java",
+        "type": "inherits",
+        "base_class": "NamedEntity"
+      },
+      {
+        "source": "src/main/java/org/springframework/samples/petclinic/owner/Visit.java",
+        "target": "src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java",
+        "type": "imports",
+        "start_line": 21
+      },
+      {
+        "source": "src/main/java/org/springframework/samples/petclinic/owner/Visit.java",
+        "target": "src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java",
+        "type": "inherits",
+        "base_class": "BaseEntity"
+      },
+      {
+        "source": "src/main/java/org/springframework/samples/petclinic/vet/Specialty.java",
+        "target": "src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java",
+        "type": "imports",
+        "start_line": 18
+      },
+      {
+        "source": "src/main/java/org/springframework/samples/petclinic/vet/Specialty.java",
+        "target": "src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java",
+        "type": "inherits",
+        "base_class": "NamedEntity"
+      },
+      {
+        "source": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+        "target": "src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java",
+        "type": "imports",
+        "start_line": 24
+      },
+      {
+        "source": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+        "target": "src/main/java/org/springframework/samples/petclinic/model/Person.java",
+        "type": "imports",
+        "start_line": 25
+      },
+      {
+        "source": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+        "target": "src/main/java/org/springframework/samples/petclinic/model/Person.java",
+        "type": "inherits",
+        "base_class": "Person"
+      }
+    ],
+    "external_dependencies": []
+  }
+}

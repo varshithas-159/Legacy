@@ -1,0 +1,20 @@
+graph TB
+  subgraph Entrypoints ["⚡ Entry Points & Request Routing"]
+    comp_OrderController["🧭 OrderController (CONTROLLER)"]
+  end
+
+  subgraph Application ["⚙️ Core Business Logic & Domain Services"]
+    comp_OrderService["⚙️ OrderService (Unknown)"]
+  end
+
+  subgraph Persistence ["💾 Data Access & Persistence"]
+    comp_OrderRepository["💾 OrderRepository (REPOSITORY)"]
+  end
+
+  subgraph Storage ["🗄️ Databases & Storage"]
+    db_PostgreSQL[("🗄️ PostgreSQL Database 15")]
+  end
+
+  comp_OrderController -->|invokes| comp_OrderService
+  comp_OrderService -->|uses| comp_OrderRepository
+  comp_OrderRepository -->|queries / persists to| db_PostgreSQL

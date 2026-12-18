@@ -1,0 +1,16 @@
+graph TB
+  subgraph Entrypoints ["⚡ Entry Points & Request Routing"]
+    api_API_0["⚡ API_0"]
+    comp_BillingController["🧭 BillingController (CONTROLLER)"]
+  end
+
+  subgraph Application ["⚙️ Core Business Logic & Domain Services"]
+    comp_BillingService["⚙️ BillingService (Java)"]
+  end
+
+  subgraph Persistence ["💾 Data Access & Persistence"]
+    comp_BillingRepository["💾 BillingRepository (REPOSITORY)"]
+  end
+
+  comp_BillingController -->|depends on| comp_BillingService
+  comp_BillingService -->|depends on| comp_BillingRepository

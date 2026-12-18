@@ -1,0 +1,27 @@
+graph LR
+    N0["datetime"]
+    N1["deprecated_pdf_lib"]
+    N2["hashlib"]
+    N3["java.io.*"]
+    N4["java.net.Socket"]
+    N5["java.util.*"]
+    N6["os"]
+    N7["payment_processor.java"]
+    N8["report_generator.py"]
+    N9["smtplib"]
+    N10["sqlite3"]
+    N11["sys"]
+    N12["user_service.py"]
+    N7 -->|import| N3
+    N7 -->|import| N4
+    N7 -->|import| N5
+    N8 -->|import| N6
+    N8 -->|import| N11
+    N8 -->|from_import| N0
+    N8 -->|import| N10
+    N8 -->|import| N9
+    N8 -->|import| N10
+    N8 -->|from_import| N1
+    N12 -->|import| N10
+    N12 -->|import| N2
+    N12 -->|import| N6

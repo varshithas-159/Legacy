@@ -1,0 +1,35 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:44:42.539386+00:00",
+  "request_id": "req-cobol-to-django",
+  "project_name": "cobol_repo",
+  "target_stack": {
+    "backend": "Python/Django",
+    "database": "PostgreSQL"
+  },
+  "directory_structure": {
+    "root": [
+      "requirements.txt",
+      "README.md",
+      ".env.example",
+      ".gitignore"
+    ],
+    "app": [
+      "main.py",
+      "config.py",
+      "api/",
+      "services/",
+      "models/",
+      "repositories/"
+    ],
+    "tests": [
+      "test_api.py",
+      "test_services.py",
+      "conftest.py"
+    ],
+    "database": [
+      "schema.sql"
+    ]
+  },
+  "components": []
+}

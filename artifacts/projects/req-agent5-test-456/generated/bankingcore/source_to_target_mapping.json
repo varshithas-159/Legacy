@@ -1,0 +1,11 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:45:39.321624+00:00",
+  "request_id": "req-agent5-test-456",
+  "project_name": "bankingcore",
+  "mappings": [
+    "map_SYSTEM_REC",
+    "map_AccountService"
+  ],
+  "total_mappings": 2
+}

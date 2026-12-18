@@ -1,0 +1,104 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:45:20.227356",
+  "request_id": "TEST-FULL-PIPELINE-001",
+  "nodes": [
+    {
+      "id": "setup.py",
+      "type": "file"
+    },
+    {
+      "id": "setuptools",
+      "type": "module"
+    },
+    {
+      "id": "backend/src/main/java/com/example/Application.java",
+      "type": "file"
+    },
+    {
+      "id": "org.springframework.boot.SpringApplication",
+      "type": "module"
+    },
+    {
+      "id": "org.springframework.boot.autoconfigure.SpringBootApplication",
+      "type": "module"
+    },
+    {
+      "id": "backend/src/test/java/ApplicationTest.java",
+      "type": "file"
+    },
+    {
+      "id": "org.junit.Test",
+      "type": "module"
+    },
+    {
+      "id": "frontend/src/App.tsx",
+      "type": "file"
+    },
+    {
+      "id": "react",
+      "type": "module"
+    }
+  ],
+  "edges": [
+    {
+      "source_file": "setup.py",
+      "source_type": "file",
+      "target": "setuptools",
+      "target_type": "module",
+      "relationship": "from_import",
+      "evidence": "Line 2: from_import setuptools",
+      "confidence": 90
+    },
+    {
+      "source_file": "setup.py",
+      "source_type": "file",
+      "target": "setuptools",
+      "target_type": "module",
+      "relationship": "from_import",
+      "evidence": "Line 2: from_import setuptools",
+      "confidence": 90
+    },
+    {
+      "source_file": "backend/src/main/java/com/example/Application.java",
+      "source_type": "file",
+      "target": "org.springframework.boot.SpringApplication",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 2: import org.springframework.boot.SpringApplication",
+      "confidence": 90
+    },
+    {
+      "source_file": "backend/src/main/java/com/example/Application.java",
+      "source_type": "file",
+      "target": "org.springframework.boot.autoconfigure.SpringBootApplication",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 4: import org.springframework.boot.autoconfigure.SpringBootApplication",
+      "confidence": 90
+    },
+    {
+      "source_file": "backend/src/test/java/ApplicationTest.java",
+      "source_type": "file",
+      "target": "org.junit.Test",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 1: import org.junit.Test",
+      "confidence": 90
+    },
+    {
+      "source_file": "frontend/src/App.tsx",
+      "source_type": "file",
+      "target": "react",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 1: import react",
+      "confidence": 90
+    }
+  ],
+  "statistics": {
+    "total_nodes": 4,
+    "total_edges": 6,
+    "external_dependencies": 6
+  }
+}

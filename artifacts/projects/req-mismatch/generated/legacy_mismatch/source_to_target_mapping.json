@@ -1,0 +1,10 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:51:31.633910+00:00",
+  "request_id": "req-mismatch",
+  "project_name": "legacy_mismatch",
+  "mappings": [
+    "map_SYSTEM_REC"
+  ],
+  "total_mappings": 1
+}

@@ -1,0 +1,22 @@
+graph TB
+  subgraph Entrypoints ["⚡ Entry Points & Request Routing"]
+    ep_BANKMAIN["⚡ BANKMAIN [BANKMAIN.cbl]"]
+    ep_SEEDDATA["⚡ SEEDDATA [SEEDDATA.cbl]"]
+    ep_BankApplication["⚡ BankApplication [bank-modern/src/main/java/com/fnb/bank/Bank"]
+  end
+
+  subgraph Application ["⚙️ Core Business Logic & Domain Services"]
+    comp_BANKMAIN["⚙️ BANKMAIN (COBOL)"]
+    comp_SEEDDATA["⚙️ SEEDDATA (COBOL)"]
+    comp_BankApplication["⚙️ BankApplication (Java)"]
+    comp_DataSeeder["⚙️ DataSeeder (Java)"]
+  end
+
+  subgraph Storage ["🗄️ Databases & Storage"]
+    db_H2[("🗄️ H2 Database")]
+  end
+
+  comp_BANKMAIN -->|queries / persists to| db_H2
+  comp_SEEDDATA -->|queries / persists to| db_H2
+  comp_BankApplication -->|queries / persists to| db_H2
+  comp_DataSeeder -->|queries / persists to| db_H2

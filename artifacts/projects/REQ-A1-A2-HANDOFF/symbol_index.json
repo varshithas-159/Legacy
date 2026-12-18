@@ -1,0 +1,97 @@
+{
+  "request_id": "REQ-A1-A2-HANDOFF",
+  "symbol_index": {
+    "symbols": {
+      "classes": [
+        {
+          "file": "src/controllers/user_controller.py",
+          "name": "UserController",
+          "kind": "class",
+          "start_line": 4,
+          "end_line": 6,
+          "superclasses": []
+        },
+        {
+          "file": "src/models/user.py",
+          "name": "User",
+          "kind": "class",
+          "start_line": 1,
+          "end_line": 3,
+          "superclasses": []
+        }
+      ],
+      "methods": [
+        {
+          "file": "src/controllers/user_controller.py",
+          "name": "get_user",
+          "parent_class": "UserController",
+          "return_type": null,
+          "start_line": 5,
+          "end_line": 6,
+          "parameters": [
+            {
+              "name": "user_id",
+              "type": "int",
+              "default_value": null
+            }
+          ]
+        }
+      ],
+      "functions": [
+        {
+          "file": "src/controllers/user_controller.py",
+          "name": "main",
+          "return_type": null,
+          "start_line": 8,
+          "end_line": 10,
+          "parameters": []
+        }
+      ],
+      "interfaces": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [
+        {
+          "file": "src/controllers/user_controller.py",
+          "name": "__main__",
+          "kind": "script_guard",
+          "start_line": 12
+        }
+      ]
+    },
+    "counts": {
+      "total_symbols": 4,
+      "classes": 2,
+      "methods": 1,
+      "functions": 1,
+      "interfaces": 0,
+      "api_endpoints": 0,
+      "database_definitions": 0,
+      "entry_points": 1,
+      "total_classes": 2,
+      "total_methods": 1,
+      "total_functions": 1,
+      "total_interfaces": 0,
+      "total_api_endpoints": 0,
+      "total_database_definitions": 0,
+      "total_entry_points": 1
+    },
+    "summary": {
+      "total_symbols": 4,
+      "classes": 2,
+      "methods": 1,
+      "functions": 1,
+      "interfaces": 0,
+      "api_endpoints": 0,
+      "database_definitions": 0,
+      "entry_points": 1,
+      "total_classes": 2,
+      "total_methods": 1,
+      "total_functions": 1,
+      "total_interfaces": 0,
+      "total_api_endpoints": 0,
+      "total_database_definitions": 0,
+      "total_entry_points": 1
+    }
+  }
+}

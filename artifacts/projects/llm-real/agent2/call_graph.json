@@ -1,0 +1,100 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:52:23.775587",
+  "request_id": "llm-real",
+  "nodes": [
+    {
+      "id": "audit",
+      "type": "function",
+      "file": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_llm_security_finding_citi1\\vuln_repo\\app\\src\\Login.java"
+    },
+    {
+      "id": "out.println",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "PROCEDURE-DIVISION",
+      "type": "function",
+      "file": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_llm_security_finding_citi1\\vuln_repo\\batch\\PAYROLL.cbl"
+    },
+    {
+      "id": "SYSTEM",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "find",
+      "type": "function",
+      "file": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_llm_security_finding_citi1\\vuln_repo\\svc\\auth.py"
+    },
+    {
+      "id": "execute",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "run",
+      "type": "function",
+      "file": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_llm_security_finding_citi1\\vuln_repo\\svc\\auth.py"
+    },
+    {
+      "id": "system",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "load",
+      "type": "function",
+      "file": null
+    }
+  ],
+  "edges": [
+    {
+      "caller": "audit",
+      "caller_file": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_llm_security_finding_citi1\\vuln_repo\\app\\src\\Login.java",
+      "callee": "out.println",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 5,
+      "evidence": "Line 5: call to out.println()"
+    },
+    {
+      "caller": "PROCEDURE-DIVISION",
+      "caller_file": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_llm_security_finding_citi1\\vuln_repo\\batch\\PAYROLL.cbl",
+      "callee": "SYSTEM",
+      "callee_file": null,
+      "call_type": "external",
+      "line_number": 5,
+      "evidence": "CALL \"SYSTEM\" USING WS-CMD."
+    },
+    {
+      "caller": "find",
+      "caller_file": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_llm_security_finding_citi1\\vuln_repo\\svc\\auth.py",
+      "callee": "execute",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 5,
+      "evidence": "Line 5: call to execute"
+    },
+    {
+      "caller": "run",
+      "caller_file": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_llm_security_finding_citi1\\vuln_repo\\svc\\auth.py",
+      "callee": "system",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 7,
+      "evidence": "Line 7: call to system"
+    },
+    {
+      "caller": "load",
+      "caller_file": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_llm_security_finding_citi1\\vuln_repo\\svc\\auth.py",
+      "callee": "load",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 9,
+      "evidence": "Line 9: call to load"
+    }
+  ],
+  "entry_points": []
+}

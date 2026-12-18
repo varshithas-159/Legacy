@@ -1,0 +1,39 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:45:00.365939",
+  "request_id": "660d2c7f-3184-4b24-ab41-a3016faefd3a",
+  "nodes": [
+    {
+      "id": "main",
+      "type": "function",
+      "file": "C:\\Users\\admin\\AppData\\Local\\Temp\\tmpslgtfca_\\main.py"
+    },
+    {
+      "id": "print",
+      "type": "function",
+      "file": null
+    }
+  ],
+  "edges": [
+    {
+      "caller": "main",
+      "caller_file": "C:\\Users\\admin\\AppData\\Local\\Temp\\tmpslgtfca_\\main.py",
+      "callee": "print",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 2,
+      "evidence": "Line 2: call to print"
+    }
+  ],
+  "entry_points": [
+    {
+      "caller": "main",
+      "caller_file": "C:\\Users\\admin\\AppData\\Local\\Temp\\tmpslgtfca_\\main.py",
+      "callee": "print",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 2,
+      "evidence": "Line 2: call to print"
+    }
+  ]
+}

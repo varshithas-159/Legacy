@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:49:25.208057+00:00",
+  "request_id": "test-checkpoint-approval2",
+  "project_name": "repo",
+  "mappings": [
+    "map_SYSTEM_REC",
+    "map_backend",
+    "map_database",
+    "map_frontend"
+  ],
+  "total_mappings": 4
+}

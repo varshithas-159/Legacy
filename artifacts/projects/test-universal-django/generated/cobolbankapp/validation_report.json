@@ -1,0 +1,84 @@
+{
+  "title": "Evidence-Based Verification & Behavioral Equivalence Report",
+  "domain": "BANKING",
+  "static_contract_alignment": {
+    "status": "PASSED",
+    "score": 100.0,
+    "checks_passed": 10,
+    "checks_failed": 0,
+    "total_checks": 10
+  },
+  "live_behavioral_equivalence": {
+    "status": "FAILED",
+    "reason": "Automated test suite failed during execution",
+    "score": 0.0,
+    "dual_execution_performed": true
+  },
+  "static_contract_status": "PASSED",
+  "runtime_equivalence_status": "FAILED",
+  "runtime_limitation": "Source runtime environment unavailable for live dual-execution comparison",
+  "overall_status": "FAILED",
+  "static_alignment_score": 100.0,
+  "behavioral_equivalence_score": 0.0,
+  "checks_summary": {
+    "total_checks": 10,
+    "passed": 10,
+    "failed": 0,
+    "unverified": 0,
+    "static_alignment_percent": 100.0
+  },
+  "behavior_comparisons": [
+    {
+      "capability": "bank_balance",
+      "legacy_specification": "basic auth required: Inquire account balance with monthly fee check",
+      "modernized_implementation": "/bank/balance (GET)",
+      "equivalence": "PRESERVED"
+    },
+    {
+      "capability": "bank_deposit",
+      "legacy_specification": "basic auth: Deposit funds into account and update audit balance",
+      "modernized_implementation": "/bank/deposit (POST)",
+      "equivalence": "PRESERVED"
+    },
+    {
+      "capability": "bank_withdraw",
+      "legacy_specification": "basic auth: Withdraw funds verifying non-negative balance and minimum limit",
+      "modernized_implementation": "/bank/withdraw (POST)",
+      "equivalence": "PRESERVED"
+    },
+    {
+      "capability": "bank_transfer",
+      "legacy_specification": "secure transaction: Atomic transfer between accounts with balance verification",
+      "modernized_implementation": "/bank/transfer (POST)",
+      "equivalence": "PRESERVED"
+    },
+    {
+      "capability": "Data Entity: account_master",
+      "legacy_specification": "Legacy table/entity: account_master",
+      "modernized_implementation": "Modern ORM model for account_master",
+      "equivalence": "MAPPED"
+    },
+    {
+      "capability": "Data Entity: customer_record",
+      "legacy_specification": "Legacy table/entity: customer_record",
+      "modernized_implementation": "Modern ORM model for customer_record",
+      "equivalence": "MAPPED"
+    },
+    {
+      "capability": "Data Entity: transaction_log",
+      "legacy_specification": "Legacy table/entity: transaction_log",
+      "modernized_implementation": "Modern ORM model for transaction_log",
+      "equivalence": "MAPPED"
+    }
+  ],
+  "validation_approach": "EMPIRICAL_STATIC_ALIGNMENT_AND_RUNTIME_GATE",
+  "agent2_evidence_used": {
+    "has_api_inventory": true,
+    "has_database_interactions": true,
+    "has_call_graph": true
+  },
+  "traceability_coverage": {
+    "total_records": 8,
+    "coverage_percent": 100.0
+  }
+}

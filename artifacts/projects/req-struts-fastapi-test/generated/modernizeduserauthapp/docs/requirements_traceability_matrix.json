@@ -1,0 +1,286 @@
+{
+  "request_id": "req-struts-fastapi-test",
+  "project_id": "struts_app",
+  "source_fingerprint": "389b26c5b317cebde5898eeab8935454a513456c99522efd37c940c009d3459a",
+  "generated_at": "2026-12-04T08:53:34.148016+00:00",
+  "total_requirements": 7,
+  "implemented_count": 0,
+  "partially_implemented_count": 0,
+  "missing_count": 7,
+  "unsupported_count": 0,
+  "items": [
+    {
+      "requirement_id": "REQ-API-001",
+      "category": "ENDPOINT",
+      "description": "API Route: endpoints",
+      "source_location": "Source Controller",
+      "source_behavior": "endpoints",
+      "target_location": null,
+      "target_artifacts": [],
+      "target_symbols": [],
+      "implementation_status": "MISSING",
+      "verification_status": "FAILED",
+      "related_tests": [],
+      "test_status": "NOT_EXECUTED",
+      "validation_evidence": [],
+      "deviations_and_issues": null
+    },
+    {
+      "requirement_id": "REQ-ENT-001",
+      "category": "DATA_MODEL",
+      "description": "Data Entity: tables",
+      "source_location": "Source Model",
+      "source_behavior": "Entity tables",
+      "target_location": null,
+      "target_artifacts": [],
+      "target_symbols": [],
+      "implementation_status": "MISSING",
+      "verification_status": "FAILED",
+      "related_tests": [],
+      "test_status": "NOT_EXECUTED",
+      "validation_evidence": [],
+      "deviations_and_issues": null
+    },
+    {
+      "requirement_id": "REQ-ENT-002",
+      "category": "DATA_MODEL",
+      "description": "Data Entity: interactions",
+      "source_location": "Source Model",
+      "source_behavior": "Entity interactions",
+      "target_location": null,
+      "target_artifacts": [],
+      "target_symbols": [],
+      "implementation_status": "MISSING",
+      "verification_status": "FAILED",
+      "related_tests": [],
+      "test_status": "NOT_EXECUTED",
+      "validation_evidence": [],
+      "deviations_and_issues": null
+    },
+    {
+      "requirement_id": "REQ-FILE-004",
+      "category": "FILE",
+      "description": "Source File Unit: struts-config.xml",
+      "source_location": "struts-config.xml",
+      "source_behavior": "Source compilation unit: struts-config.xml",
+      "target_location": null,
+      "target_artifacts": [],
+      "target_symbols": [],
+      "implementation_status": "MISSING",
+      "verification_status": "UNVERIFIED",
+      "related_tests": [],
+      "test_status": "NOT_EXECUTED",
+      "validation_evidence": [
+        {
+          "source_file": "struts-config.xml",
+          "migrated": false
+        }
+      ],
+      "deviations_and_issues": null
+    },
+    {
+      "requirement_id": "REQ-FILE-005",
+      "category": "FILE",
+      "description": "Source File Unit: RegisterAction.java",
+      "source_location": "RegisterAction.java",
+      "source_behavior": "Source compilation unit: RegisterAction.java",
+      "target_location": null,
+      "target_artifacts": [],
+      "target_symbols": [],
+      "implementation_status": "MISSING",
+      "verification_status": "UNVERIFIED",
+      "related_tests": [],
+      "test_status": "NOT_EXECUTED",
+      "validation_evidence": [
+        {
+          "source_file": "RegisterAction.java",
+          "migrated": false
+        }
+      ],
+      "deviations_and_issues": null
+    },
+    {
+      "requirement_id": "REQ-FILE-006",
+      "category": "FILE",
+      "description": "Source File Unit: SecureAction.java",
+      "source_location": "SecureAction.java",
+      "source_behavior": "Source compilation unit: SecureAction.java",
+      "target_location": null,
+      "target_artifacts": [],
+      "target_symbols": [],
+      "implementation_status": "MISSING",
+      "verification_status": "UNVERIFIED",
+      "related_tests": [],
+      "test_status": "NOT_EXECUTED",
+      "validation_evidence": [
+        {
+          "source_file": "SecureAction.java",
+          "migrated": false
+        }
+      ],
+      "deviations_and_issues": null
+    },
+    {
+      "requirement_id": "REQ-FILE-007",
+      "category": "FILE",
+      "description": "Source File Unit: RegistrationBean.java",
+      "source_location": "RegistrationBean.java",
+      "source_behavior": "Source compilation unit: RegistrationBean.java",
+      "target_location": null,
+      "target_artifacts": [],
+      "target_symbols": [],
+      "implementation_status": "MISSING",
+      "verification_status": "UNVERIFIED",
+      "related_tests": [],
+      "test_status": "NOT_EXECUTED",
+      "validation_evidence": [
+        {
+          "source_file": "RegistrationBean.java",
+          "migrated": false
+        }
+      ],
+      "deviations_and_issues": null
+    }
+  ],
+  "disaggregated_metrics": {
+    "source_analysis_coverage": {
+      "metric_id": "M01_SOURCE_ANALYSIS",
+      "name": "Source Analysis Coverage",
+      "description": "Ratio of legacy repository files successfully inspected, classified, and analyzed.",
+      "numerator": 4,
+      "denominator": 4,
+      "percentage": 100.0,
+      "status": "STATICALLY_VERIFIED",
+      "evidence": "4/4 source files parsed and analyzed"
+    },
+    "requirement_extraction_coverage": {
+      "metric_id": "M02_REQUIREMENT_EXTRACTION",
+      "name": "Requirement Extraction Coverage",
+      "description": "Proportion of source business, architectural, and data contracts extracted into discrete requirements.",
+      "numerator": 7,
+      "denominator": 7,
+      "percentage": 100.0,
+      "status": "STATICALLY_VERIFIED",
+      "evidence": "7/7 requirements isolated with source locations"
+    },
+    "source_to_target_mapping_coverage": {
+      "metric_id": "M03_MAPPING_COVERAGE",
+      "name": "Source-to-Target Mapping Coverage",
+      "description": "Proportion of source requirements with explicit architectural target component mappings.",
+      "numerator": 0,
+      "denominator": 7,
+      "percentage": 0.0,
+      "status": "GENERATED",
+      "evidence": "0/7 requirements mapped to target architecture"
+    },
+    "implementation_coverage": {
+      "metric_id": "M04_IMPLEMENTATION_COVERAGE",
+      "name": "Target Implementation Coverage",
+      "description": "Proportion of mapped requirements physically implemented in generated target codebase.",
+      "numerator": 0,
+      "denominator": 7,
+      "percentage": 0.0,
+      "status": "PARTIALLY_VERIFIED",
+      "evidence": "0/7 requirements physically generated in target codebase"
+    },
+    "build_success": {
+      "metric_id": "M05_BUILD_SUCCESS",
+      "name": "Build & Compilation Success",
+      "description": "Static type checking, compilation, and dependency build validation.",
+      "numerator": 1,
+      "denominator": 1,
+      "percentage": 100.0,
+      "status": "BUILD_VERIFIED",
+      "evidence": "Compiler & syntax check: 1/1 target files verified"
+    },
+    "test_execution_coverage": {
+      "metric_id": "M06_TEST_EXECUTION_COVERAGE",
+      "name": "Test Execution Coverage",
+      "description": "Proportion of generated target regression and behavioral tests actually executed.",
+      "numerator": 0,
+      "denominator": 1,
+      "percentage": null,
+      "status": "UNVERIFIED",
+      "evidence": "No executable test cases configured"
+    },
+    "test_pass_rate": {
+      "metric_id": "M07_TEST_PASS_RATE",
+      "name": "Test Pass Rate",
+      "description": "Ratio of successfully passed test scenarios among those actually executed.",
+      "numerator": 0,
+      "denominator": 1,
+      "percentage": null,
+      "status": "UNVERIFIED",
+      "evidence": "Tests not executed (UNVERIFIED)"
+    },
+    "data_model_equivalence": {
+      "metric_id": "M08_DATA_MODEL_EQUIVALENCE",
+      "name": "Data Model & Relational Parity",
+      "description": "Equivalence of entities, columns, primary/foreign keys, and relational constraints.",
+      "numerator": 0,
+      "denominator": 2,
+      "percentage": 0.0,
+      "status": "PARTIALLY_VERIFIED",
+      "evidence": "0/2 entities mapped to target ORM models"
+    },
+    "api_and_route_equivalence": {
+      "metric_id": "M09_API_ROUTE_EQUIVALENCE",
+      "name": "API & Route Equivalence",
+      "description": "Parity of HTTP routes, parameters, payloads, and response contracts.",
+      "numerator": 0,
+      "denominator": 1,
+      "percentage": 0.0,
+      "status": "PARTIALLY_VERIFIED",
+      "evidence": "0/1 API operations matched by target routes"
+    },
+    "business_rule_equivalence": {
+      "metric_id": "M10_BUSINESS_RULE_EQUIVALENCE",
+      "name": "Business Rule Preservation",
+      "description": "Validation that source domain constraints and calculation logic are preserved.",
+      "numerator": 0,
+      "denominator": 1,
+      "percentage": null,
+      "status": "NOT_APPLICABLE",
+      "evidence": "No discrete business rules identified (N/A)"
+    },
+    "frontend_workflow_coverage": {
+      "metric_id": "M11_FRONTEND_WORKFLOW_COVERAGE",
+      "name": "Frontend Workflow Coverage",
+      "description": "Preservation of UI screens, navigation, forms, and client API state bindings.",
+      "numerator": 0,
+      "denominator": 1,
+      "percentage": 100.0,
+      "status": "NOT_APPLICABLE",
+      "evidence": "Backend-only repository: Frontend workflow generation not required (N/A)"
+    },
+    "runtime_equivalence": {
+      "metric_id": "M12_RUNTIME_EQUIVALENCE",
+      "name": "Runtime Equivalence",
+      "description": "Live execution parity against runnable target container or server environment.",
+      "numerator": 0,
+      "denominator": 1,
+      "percentage": 0.0,
+      "status": "UNVERIFIED",
+      "evidence": "Live containerized runtime environment not executed in current environment (UNVERIFIED)"
+    },
+    "unverified_and_unsupported": {
+      "metric_id": "M13_UNVERIFIED_UNSUPPORTED",
+      "name": "Unverified & Unsupported Requirements",
+      "description": "Count of requirements lacking empirical proof or containing unparseable source constructs.",
+      "numerator": 4,
+      "denominator": 7,
+      "percentage": 57.1,
+      "status": "WARNING",
+      "evidence": "4 unverified requirements, 0 unsupported constructs explicitly documented"
+    }
+  },
+  "summary": {
+    "total_requirements": 7,
+    "implemented": 0,
+    "partially_implemented": 0,
+    "missing": 7,
+    "unsupported": 0,
+    "implementation_rate_pct": 0.0,
+    "overall_status": "FAILED"
+  }
+}

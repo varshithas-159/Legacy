@@ -1,0 +1,30 @@
+export interface Customer {
+  id?: number;
+  cif_id?: string;
+  tax_id_type?: string;
+  tax_id?: string;
+  last_name?: string;
+  first_name?: string;
+  middle_initial?: string;
+  suffix?: string;
+  addr_line1?: string;
+  addr_line2?: string;
+  city?: string;
+  state?: string;
+  zip?: string;
+  zip4?: string;
+  country?: string;
+  phone_primary?: string;
+  phone_alt?: string;
+  email?: string;
+  kyc_status?: string;
+  kyc_date?: string;
+  aml_risk?: string;
+  cra_code?: string;
+  rel_officer?: string;
+  segment?: string;
+  status?: string;
+  open_date?: string;
+  maint_date?: string;
+  maint_user?: string;
+}

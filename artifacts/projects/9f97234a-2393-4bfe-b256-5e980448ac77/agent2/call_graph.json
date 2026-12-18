@@ -1,0 +1,39 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:45:00.745342",
+  "request_id": "9f97234a-2393-4bfe-b256-5e980448ac77",
+  "nodes": [
+    {
+      "id": "main",
+      "type": "function",
+      "file": "C:\\Users\\admin\\AppData\\Local\\Temp\\tmp3mncggyg\\main.py"
+    },
+    {
+      "id": "print",
+      "type": "function",
+      "file": null
+    }
+  ],
+  "edges": [
+    {
+      "caller": "main",
+      "caller_file": "C:\\Users\\admin\\AppData\\Local\\Temp\\tmp3mncggyg\\main.py",
+      "callee": "print",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 2,
+      "evidence": "Line 2: call to print"
+    }
+  ],
+  "entry_points": [
+    {
+      "caller": "main",
+      "caller_file": "C:\\Users\\admin\\AppData\\Local\\Temp\\tmp3mncggyg\\main.py",
+      "callee": "print",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 2,
+      "evidence": "Line 2: call to print"
+    }
+  ]
+}

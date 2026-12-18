@@ -1,0 +1,455 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:48:43.438469",
+  "request_id": "test-req-1",
+  "nodes": [
+    {
+      "id": "login",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-ejb/src/com/example/jaas/MyLoginModule.java"
+    },
+    {
+      "id": "out.println",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "callbackHandler.handle",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "nameCallback.getName",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "passwordCallback.getPassword",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "String.valueOf",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "e.printStackTrace",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "isValidUser",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-ejb/src/com/example/jaas/MyLoginModule.java"
+    },
+    {
+      "id": "username.equals",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "password.equals",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "commit",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-ejb/src/com/example/jaas/MyLoginModule.java"
+    },
+    {
+      "id": "subject.getPrincipals",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "abort",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-ejb/src/com/example/jaas/MyLoginModule.java"
+    },
+    {
+      "id": "logout",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-ejb/src/com/example/jaas/MyLoginModule.java"
+    },
+    {
+      "id": "identity.getName",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "principals.iterator",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "iter.hasNext",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "iter.next",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "iter.remove",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "execute",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-web/src/com/example/SecureAction.java"
+    },
+    {
+      "id": "context.lookup",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "PortableRemoteObject.narrow",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "registrationHome.create",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "registrationEJB.register",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "registrationEJB.remove",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "mapping.findForward",
+      "type": "function",
+      "file": null
+    }
+  ],
+  "edges": [
+    {
+      "caller": "login",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "callee": "out.println",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 41,
+      "evidence": "Line 41: call to out.println()"
+    },
+    {
+      "caller": "login",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "callee": "callbackHandler.handle",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 52,
+      "evidence": "Line 52: call to callbackHandler.handle()"
+    },
+    {
+      "caller": "login",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "callee": "nameCallback.getName",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 54,
+      "evidence": "Line 54: call to nameCallback.getName()"
+    },
+    {
+      "caller": "login",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "callee": "passwordCallback.getPassword",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 57,
+      "evidence": "Line 57: call to passwordCallback.getPassword()"
+    },
+    {
+      "caller": "login",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "callee": "String.valueOf",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 58,
+      "evidence": "Line 58: call to String.valueOf()"
+    },
+    {
+      "caller": "login",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "callee": "passwordCallback.getPassword",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 58,
+      "evidence": "Line 58: call to passwordCallback.getPassword()"
+    },
+    {
+      "caller": "login",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "callee": "out.println",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 61,
+      "evidence": "Line 61: call to out.println()"
+    },
+    {
+      "caller": "login",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "callee": "out.println",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 62,
+      "evidence": "Line 62: call to out.println()"
+    },
+    {
+      "caller": "login",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "callee": "out.println",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 65,
+      "evidence": "Line 65: call to out.println()"
+    },
+    {
+      "caller": "login",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "callee": "e.printStackTrace",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 74,
+      "evidence": "Line 74: call to e.printStackTrace()"
+    },
+    {
+      "caller": "login",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "callee": "e.printStackTrace",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 76,
+      "evidence": "Line 76: call to e.printStackTrace()"
+    },
+    {
+      "caller": "isValidUser",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "callee": "username.equals",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 83,
+      "evidence": "Line 83: call to username.equals()"
+    },
+    {
+      "caller": "isValidUser",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "callee": "password.equals",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 83,
+      "evidence": "Line 83: call to password.equals()"
+    },
+    {
+      "caller": "commit",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "callee": "out.println",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 92,
+      "evidence": "Line 92: call to out.println()"
+    },
+    {
+      "caller": "commit",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "callee": "subject.getPrincipals",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 98,
+      "evidence": "Line 98: call to subject.getPrincipals()"
+    },
+    {
+      "caller": "commit",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "callee": "subject.getPrincipals",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 99,
+      "evidence": "Line 99: call to subject.getPrincipals()"
+    },
+    {
+      "caller": "commit",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "callee": "subject.getPrincipals",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 104,
+      "evidence": "Line 104: call to subject.getPrincipals()"
+    },
+    {
+      "caller": "abort",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "callee": "out.println",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 111,
+      "evidence": "Line 111: call to out.println()"
+    },
+    {
+      "caller": "logout",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "callee": "out.println",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 117,
+      "evidence": "Line 117: call to out.println()"
+    },
+    {
+      "caller": "logout",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "callee": "out.println",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 120,
+      "evidence": "Line 120: call to out.println()"
+    },
+    {
+      "caller": "logout",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "callee": "identity.getName",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 120,
+      "evidence": "Line 120: call to identity.getName()"
+    },
+    {
+      "caller": "logout",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "callee": "subject.getPrincipals",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 121,
+      "evidence": "Line 121: call to subject.getPrincipals()"
+    },
+    {
+      "caller": "logout",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "callee": "principals.iterator",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 122,
+      "evidence": "Line 122: call to principals.iterator()"
+    },
+    {
+      "caller": "logout",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "callee": "iter.hasNext",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 123,
+      "evidence": "Line 123: call to iter.hasNext()"
+    },
+    {
+      "caller": "logout",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "callee": "iter.next",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 124,
+      "evidence": "Line 124: call to iter.next()"
+    },
+    {
+      "caller": "logout",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "callee": "iter.remove",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 126,
+      "evidence": "Line 126: call to iter.remove()"
+    },
+    {
+      "caller": "logout",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "callee": "out.println",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 129,
+      "evidence": "Line 129: call to out.println()"
+    },
+    {
+      "caller": "execute",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-web/src/com/example/RegisterAction.java",
+      "callee": "context.lookup",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 19,
+      "evidence": "Line 19: call to context.lookup()"
+    },
+    {
+      "caller": "execute",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-web/src/com/example/RegisterAction.java",
+      "callee": "PortableRemoteObject.narrow",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 20,
+      "evidence": "Line 20: call to PortableRemoteObject.narrow()"
+    },
+    {
+      "caller": "execute",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-web/src/com/example/RegisterAction.java",
+      "callee": "registrationHome.create",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 22,
+      "evidence": "Line 22: call to registrationHome.create()"
+    },
+    {
+      "caller": "execute",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-web/src/com/example/RegisterAction.java",
+      "callee": "registrationEJB.register",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 23,
+      "evidence": "Line 23: call to registrationEJB.register()"
+    },
+    {
+      "caller": "execute",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-web/src/com/example/RegisterAction.java",
+      "callee": "registrationEJB.remove",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 24,
+      "evidence": "Line 24: call to registrationEJB.remove()"
+    },
+    {
+      "caller": "execute",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-web/src/com/example/RegisterAction.java",
+      "callee": "out.println",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 26,
+      "evidence": "Line 26: call to out.println()"
+    },
+    {
+      "caller": "execute",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-web/src/com/example/RegisterAction.java",
+      "callee": "mapping.findForward",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 28,
+      "evidence": "Line 28: call to mapping.findForward()"
+    },
+    {
+      "caller": "execute",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-web/src/com/example/SecureAction.java",
+      "callee": "mapping.findForward",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 15,
+      "evidence": "Line 15: call to mapping.findForward()"
+    }
+  ],
+  "entry_points": []
+}

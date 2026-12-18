@@ -1,0 +1,14 @@
+{
+  "artifact_id": "va_data_flow_001",
+  "type": "VisualArtifactType.DATA_FLOW",
+  "format": "MERMAID",
+  "title": "BillingEnterpriseService \u2014 System Data Flow",
+  "description": "Data movement through verified entry points, processing components, and persistence stores",
+  "scope": "VisualArtifactScope.SYSTEM",
+  "confidence": 60,
+  "nodes_count": 5,
+  "edges_count": 4,
+  "generated_at": "2026-12-04T08:52:34.898282+00:00",
+  "request_id": "req-parity-001",
+  "architecture_model": null
+}

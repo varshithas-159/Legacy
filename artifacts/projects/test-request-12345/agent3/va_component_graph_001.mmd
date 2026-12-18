@@ -1,0 +1,7 @@
+graph TB
+  comp_AuthService["AuthService [SECURITY]"]
+  comp_OrderService["OrderService [SERVICE]"]
+  comp_auth_py["auth.py [SECURITY]"]
+  comp_order_java["order.java [Component]"]
+
+  comp_OrderService -->|CALLS| comp_AuthService

@@ -1,0 +1,1407 @@
+{
+  "request_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+  "symbol_index": {
+    "symbols": {
+      "classes": [
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java",
+          "name": "BaseEntity",
+          "kind": "class",
+          "start_line": 32,
+          "end_line": 51,
+          "superclasses": []
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java",
+          "name": "NamedEntity",
+          "kind": "class",
+          "start_line": 30,
+          "end_line": 51,
+          "superclasses": [
+            "BaseEntity"
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/model/Person.java",
+          "name": "Person",
+          "kind": "class",
+          "start_line": 28,
+          "end_line": 57,
+          "superclasses": [
+            "BaseEntity"
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+          "name": "Owner",
+          "kind": "class",
+          "start_line": 48,
+          "end_line": 188,
+          "superclasses": [
+            "Person"
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+          "name": "OwnerController",
+          "kind": "class",
+          "start_line": 48,
+          "end_line": 188,
+          "superclasses": []
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+          "name": "Pet",
+          "kind": "class",
+          "start_line": 44,
+          "end_line": 85,
+          "superclasses": [
+            "NamedEntity"
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+          "name": "PetController",
+          "kind": "class",
+          "start_line": 47,
+          "end_line": 207,
+          "superclasses": []
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/PetType.java",
+          "name": "PetType",
+          "kind": "class",
+          "start_line": 26,
+          "end_line": 30,
+          "superclasses": [
+            "NamedEntity"
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/Visit.java",
+          "name": "Visit",
+          "kind": "class",
+          "start_line": 35,
+          "end_line": 70,
+          "superclasses": [
+            "BaseEntity"
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+          "name": "VisitController",
+          "kind": "class",
+          "start_line": 42,
+          "end_line": 114,
+          "superclasses": []
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/system/CrashController.java",
+          "name": "CrashController",
+          "kind": "class",
+          "start_line": 28,
+          "end_line": 37,
+          "superclasses": []
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/system/WelcomeController.java",
+          "name": "WelcomeController",
+          "kind": "class",
+          "start_line": 22,
+          "end_line": 30,
+          "superclasses": []
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/vet/Specialty.java",
+          "name": "Specialty",
+          "kind": "class",
+          "start_line": 28,
+          "end_line": 32,
+          "superclasses": [
+            "NamedEntity"
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+          "name": "Vet",
+          "kind": "class",
+          "start_line": 43,
+          "end_line": 74,
+          "superclasses": [
+            "Person"
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+          "name": "VetController",
+          "kind": "class",
+          "start_line": 36,
+          "end_line": 81,
+          "superclasses": []
+        }
+      ],
+      "methods": [
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java",
+          "name": "getId",
+          "parent_class": "BaseEntity",
+          "return_type": "Integer",
+          "start_line": 39,
+          "end_line": 41,
+          "parameters": []
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java",
+          "name": "setId",
+          "parent_class": "BaseEntity",
+          "return_type": "void",
+          "start_line": 43,
+          "end_line": 45,
+          "parameters": [
+            {
+              "name": "id",
+              "type": "Integer",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java",
+          "name": "isNew",
+          "parent_class": "BaseEntity",
+          "return_type": "boolean",
+          "start_line": 47,
+          "end_line": 49,
+          "parameters": []
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java",
+          "name": "getName",
+          "parent_class": "NamedEntity",
+          "return_type": "String",
+          "start_line": 37,
+          "end_line": 39,
+          "parameters": []
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java",
+          "name": "setName",
+          "parent_class": "NamedEntity",
+          "return_type": "void",
+          "start_line": 41,
+          "end_line": 43,
+          "parameters": [
+            {
+              "name": "name",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java",
+          "name": "toString",
+          "parent_class": "NamedEntity",
+          "return_type": "String",
+          "start_line": 45,
+          "end_line": 49,
+          "parameters": []
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/model/Person.java",
+          "name": "getFirstName",
+          "parent_class": "Person",
+          "return_type": "String",
+          "start_line": 41,
+          "end_line": 43,
+          "parameters": []
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/model/Person.java",
+          "name": "setFirstName",
+          "parent_class": "Person",
+          "return_type": "void",
+          "start_line": 45,
+          "end_line": 47,
+          "parameters": [
+            {
+              "name": "firstName",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/model/Person.java",
+          "name": "getLastName",
+          "parent_class": "Person",
+          "return_type": "String",
+          "start_line": 49,
+          "end_line": 51,
+          "parameters": []
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/model/Person.java",
+          "name": "setLastName",
+          "parent_class": "Person",
+          "return_type": "void",
+          "start_line": 53,
+          "end_line": 55,
+          "parameters": [
+            {
+              "name": "lastName",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+          "name": "getAddress",
+          "parent_class": "Owner",
+          "return_type": "String",
+          "start_line": 72,
+          "end_line": 74,
+          "parameters": []
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+          "name": "setAddress",
+          "parent_class": "Owner",
+          "return_type": "void",
+          "start_line": 76,
+          "end_line": 78,
+          "parameters": [
+            {
+              "name": "address",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+          "name": "getCity",
+          "parent_class": "Owner",
+          "return_type": "String",
+          "start_line": 80,
+          "end_line": 82,
+          "parameters": []
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+          "name": "setCity",
+          "parent_class": "Owner",
+          "return_type": "void",
+          "start_line": 84,
+          "end_line": 86,
+          "parameters": [
+            {
+              "name": "city",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+          "name": "getTelephone",
+          "parent_class": "Owner",
+          "return_type": "String",
+          "start_line": 88,
+          "end_line": 90,
+          "parameters": []
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+          "name": "setTelephone",
+          "parent_class": "Owner",
+          "return_type": "void",
+          "start_line": 92,
+          "end_line": 94,
+          "parameters": [
+            {
+              "name": "telephone",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+          "name": "getPets",
+          "parent_class": "Owner",
+          "return_type": "List<Pet>",
+          "start_line": 96,
+          "end_line": 98,
+          "parameters": []
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+          "name": "addPet",
+          "parent_class": "Owner",
+          "return_type": "void",
+          "start_line": 100,
+          "end_line": 113,
+          "parameters": [
+            {
+              "name": "pet",
+              "type": "Pet",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+          "name": "getPet",
+          "parent_class": "Owner",
+          "return_type": "Pet",
+          "start_line": 120,
+          "end_line": 122,
+          "parameters": [
+            {
+              "name": "name",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+          "name": "getPet",
+          "parent_class": "Owner",
+          "return_type": "Pet",
+          "start_line": 129,
+          "end_line": 139,
+          "parameters": [
+            {
+              "name": "id",
+              "type": "Integer",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+          "name": "getPet",
+          "parent_class": "Owner",
+          "return_type": "Pet",
+          "start_line": 147,
+          "end_line": 157,
+          "parameters": [
+            {
+              "name": "name",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "ignoreNew",
+              "type": "boolean",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+          "name": "toString",
+          "parent_class": "Owner",
+          "return_type": "String",
+          "start_line": 159,
+          "end_line": 169,
+          "parameters": []
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+          "name": "addVisit",
+          "parent_class": "Owner",
+          "return_type": "void",
+          "start_line": 176,
+          "end_line": 186,
+          "parameters": [
+            {
+              "name": "petId",
+              "type": "Integer",
+              "default_value": null
+            },
+            {
+              "name": "visit",
+              "type": "Visit",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+          "name": "setAllowedFields",
+          "parent_class": "OwnerController",
+          "return_type": "void",
+          "start_line": 59,
+          "end_line": 62,
+          "parameters": [
+            {
+              "name": "dataBinder",
+              "type": "WebDataBinder",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+          "name": "findOwner",
+          "parent_class": "OwnerController",
+          "return_type": "Owner",
+          "start_line": 64,
+          "end_line": 70,
+          "parameters": [
+            {
+              "name": "ownerId",
+              "type": "Integer",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+          "name": "initCreationForm",
+          "parent_class": "OwnerController",
+          "return_type": "String",
+          "start_line": 72,
+          "end_line": 75,
+          "parameters": []
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+          "name": "processCreationForm",
+          "parent_class": "OwnerController",
+          "return_type": "String",
+          "start_line": 77,
+          "end_line": 87,
+          "parameters": [
+            {
+              "name": "owner",
+              "type": "Owner",
+              "default_value": null
+            },
+            {
+              "name": "result",
+              "type": "BindingResult",
+              "default_value": null
+            },
+            {
+              "name": "redirectAttributes",
+              "type": "RedirectAttributes",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+          "name": "initFindForm",
+          "parent_class": "OwnerController",
+          "return_type": "String",
+          "start_line": 89,
+          "end_line": 92,
+          "parameters": []
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+          "name": "processFindForm",
+          "parent_class": "OwnerController",
+          "return_type": "String",
+          "start_line": 94,
+          "end_line": 130,
+          "parameters": [
+            {
+              "name": "page",
+              "type": "int",
+              "default_value": null
+            },
+            {
+              "name": "owner",
+              "type": "Owner",
+              "default_value": null
+            },
+            {
+              "name": "result",
+              "type": "BindingResult",
+              "default_value": null
+            },
+            {
+              "name": "model",
+              "type": "Model",
+              "default_value": null
+            },
+            {
+              "name": "redirectAttributes",
+              "type": "RedirectAttributes",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+          "name": "addPaginationModel",
+          "parent_class": "OwnerController",
+          "return_type": "String",
+          "start_line": 132,
+          "end_line": 139,
+          "parameters": [
+            {
+              "name": "page",
+              "type": "int",
+              "default_value": null
+            },
+            {
+              "name": "model",
+              "type": "Model",
+              "default_value": null
+            },
+            {
+              "name": "paginated",
+              "type": "Page<Owner>",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+          "name": "findPaginatedForOwnersLastName",
+          "parent_class": "OwnerController",
+          "return_type": "Page<Owner>",
+          "start_line": 141,
+          "end_line": 146,
+          "parameters": [
+            {
+              "name": "page",
+              "type": "int",
+              "default_value": null
+            },
+            {
+              "name": "lastname",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+          "name": "initUpdateOwnerForm",
+          "parent_class": "OwnerController",
+          "return_type": "String",
+          "start_line": 148,
+          "end_line": 151,
+          "parameters": []
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+          "name": "processUpdateOwnerForm",
+          "parent_class": "OwnerController",
+          "return_type": "String",
+          "start_line": 153,
+          "end_line": 171,
+          "parameters": [
+            {
+              "name": "owner",
+              "type": "Owner",
+              "default_value": null
+            },
+            {
+              "name": "result",
+              "type": "BindingResult",
+              "default_value": null
+            },
+            {
+              "name": "ownerId",
+              "type": "int",
+              "default_value": null
+            },
+            {
+              "name": "redirectAttributes",
+              "type": "RedirectAttributes",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+          "name": "showOwner",
+          "parent_class": "OwnerController",
+          "return_type": "ModelAndView",
+          "start_line": 178,
+          "end_line": 186,
+          "parameters": [
+            {
+              "name": "ownerId",
+              "type": "int",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+          "name": "setBirthDate",
+          "parent_class": "Pet",
+          "return_type": "void",
+          "start_line": 61,
+          "end_line": 63,
+          "parameters": [
+            {
+              "name": "birthDate",
+              "type": "LocalDate",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+          "name": "getBirthDate",
+          "parent_class": "Pet",
+          "return_type": "LocalDate",
+          "start_line": 65,
+          "end_line": 67,
+          "parameters": []
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+          "name": "getType",
+          "parent_class": "Pet",
+          "return_type": "PetType",
+          "start_line": 69,
+          "end_line": 71,
+          "parameters": []
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+          "name": "setType",
+          "parent_class": "Pet",
+          "return_type": "void",
+          "start_line": 73,
+          "end_line": 75,
+          "parameters": [
+            {
+              "name": "type",
+              "type": "PetType",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+          "name": "getVisits",
+          "parent_class": "Pet",
+          "return_type": "Collection<Visit>",
+          "start_line": 77,
+          "end_line": 79,
+          "parameters": []
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+          "name": "addVisit",
+          "parent_class": "Pet",
+          "return_type": "void",
+          "start_line": 81,
+          "end_line": 83,
+          "parameters": [
+            {
+              "name": "visit",
+              "type": "Visit",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+          "name": "populatePetTypes",
+          "parent_class": "PetController",
+          "return_type": "Collection<PetType>",
+          "start_line": 62,
+          "end_line": 65,
+          "parameters": []
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+          "name": "findOwner",
+          "parent_class": "PetController",
+          "return_type": "Owner",
+          "start_line": 67,
+          "end_line": 73,
+          "parameters": [
+            {
+              "name": "ownerId",
+              "type": "int",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+          "name": "findPet",
+          "parent_class": "PetController",
+          "return_type": "Pet",
+          "start_line": 75,
+          "end_line": 87,
+          "parameters": [
+            {
+              "name": "ownerId",
+              "type": "int",
+              "default_value": null
+            },
+            {
+              "name": "petId",
+              "type": "Integer",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+          "name": "initOwnerBinder",
+          "parent_class": "PetController",
+          "return_type": "void",
+          "start_line": 89,
+          "end_line": 92,
+          "parameters": [
+            {
+              "name": "dataBinder",
+              "type": "WebDataBinder",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+          "name": "initPetBinder",
+          "parent_class": "PetController",
+          "return_type": "void",
+          "start_line": 94,
+          "end_line": 98,
+          "parameters": [
+            {
+              "name": "dataBinder",
+              "type": "WebDataBinder",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+          "name": "initCreationForm",
+          "parent_class": "PetController",
+          "return_type": "String",
+          "start_line": 100,
+          "end_line": 105,
+          "parameters": [
+            {
+              "name": "owner",
+              "type": "Owner",
+              "default_value": null
+            },
+            {
+              "name": "model",
+              "type": "ModelMap",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+          "name": "processCreationForm",
+          "parent_class": "PetController",
+          "return_type": "String",
+          "start_line": 107,
+          "end_line": 137,
+          "parameters": [
+            {
+              "name": "owner",
+              "type": "Owner",
+              "default_value": null
+            },
+            {
+              "name": "pet",
+              "type": "Pet",
+              "default_value": null
+            },
+            {
+              "name": "result",
+              "type": "BindingResult",
+              "default_value": null
+            },
+            {
+              "name": "redirectAttributes",
+              "type": "RedirectAttributes",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+          "name": "initUpdateForm",
+          "parent_class": "PetController",
+          "return_type": "String",
+          "start_line": 139,
+          "end_line": 142,
+          "parameters": []
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+          "name": "processUpdateForm",
+          "parent_class": "PetController",
+          "return_type": "String",
+          "start_line": 144,
+          "end_line": 179,
+          "parameters": [
+            {
+              "name": "owner",
+              "type": "Owner",
+              "default_value": null
+            },
+            {
+              "name": "pet",
+              "type": "Pet",
+              "default_value": null
+            },
+            {
+              "name": "result",
+              "type": "BindingResult",
+              "default_value": null
+            },
+            {
+              "name": "redirectAttributes",
+              "type": "RedirectAttributes",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+          "name": "updatePetDetails",
+          "parent_class": "PetController",
+          "return_type": "void",
+          "start_line": 186,
+          "end_line": 200,
+          "parameters": [
+            {
+              "name": "owner",
+              "type": "Owner",
+              "default_value": null
+            },
+            {
+              "name": "pet",
+              "type": "Pet",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+          "name": "isDuplicatePetNameViolation",
+          "parent_class": "PetController",
+          "return_type": "boolean",
+          "start_line": 202,
+          "end_line": 205,
+          "parameters": [
+            {
+              "name": "ex",
+              "type": "DataIntegrityViolationException",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/Visit.java",
+          "name": "getDate",
+          "parent_class": "Visit",
+          "return_type": "LocalDate",
+          "start_line": 54,
+          "end_line": 56,
+          "parameters": []
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/Visit.java",
+          "name": "setDate",
+          "parent_class": "Visit",
+          "return_type": "void",
+          "start_line": 58,
+          "end_line": 60,
+          "parameters": [
+            {
+              "name": "date",
+              "type": "LocalDate",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/Visit.java",
+          "name": "getDescription",
+          "parent_class": "Visit",
+          "return_type": "String",
+          "start_line": 62,
+          "end_line": 64,
+          "parameters": []
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/Visit.java",
+          "name": "setDescription",
+          "parent_class": "Visit",
+          "return_type": "void",
+          "start_line": 66,
+          "end_line": 68,
+          "parameters": [
+            {
+              "name": "description",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+          "name": "setAllowedFields",
+          "parent_class": "VisitController",
+          "return_type": "void",
+          "start_line": 51,
+          "end_line": 54,
+          "parameters": [
+            {
+              "name": "dataBinder",
+              "type": "WebDataBinder",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+          "name": "loadPetWithVisit",
+          "parent_class": "VisitController",
+          "return_type": "Visit",
+          "start_line": 63,
+          "end_line": 81,
+          "parameters": [
+            {
+              "name": "ownerId",
+              "type": "int",
+              "default_value": null
+            },
+            {
+              "name": "petId",
+              "type": "int",
+              "default_value": null
+            },
+            {
+              "name": "model",
+              "type": "Map<String, Object>",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+          "name": "minVisitDate",
+          "parent_class": "VisitController",
+          "return_type": "LocalDate",
+          "start_line": 83,
+          "end_line": 86,
+          "parameters": []
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+          "name": "initNewVisitForm",
+          "parent_class": "VisitController",
+          "return_type": "String",
+          "start_line": 90,
+          "end_line": 93,
+          "parameters": []
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+          "name": "processNewVisitForm",
+          "parent_class": "VisitController",
+          "return_type": "String",
+          "start_line": 97,
+          "end_line": 112,
+          "parameters": [
+            {
+              "name": "owner",
+              "type": "Owner",
+              "default_value": null
+            },
+            {
+              "name": "petId",
+              "type": "int",
+              "default_value": null
+            },
+            {
+              "name": "visit",
+              "type": "Visit",
+              "default_value": null
+            },
+            {
+              "name": "result",
+              "type": "BindingResult",
+              "default_value": null
+            },
+            {
+              "name": "redirectAttributes",
+              "type": "RedirectAttributes",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/system/CrashController.java",
+          "name": "triggerException",
+          "parent_class": "CrashController",
+          "return_type": "String",
+          "start_line": 31,
+          "end_line": 35,
+          "parameters": []
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/system/WelcomeController.java",
+          "name": "welcome",
+          "parent_class": "WelcomeController",
+          "return_type": "String",
+          "start_line": 25,
+          "end_line": 28,
+          "parameters": []
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+          "name": "getSpecialtiesInternal",
+          "parent_class": "Vet",
+          "return_type": "Set<Specialty>",
+          "start_line": 52,
+          "end_line": 57,
+          "parameters": []
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+          "name": "getSpecialties",
+          "parent_class": "Vet",
+          "return_type": "List<Specialty>",
+          "start_line": 59,
+          "end_line": 64,
+          "parameters": []
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+          "name": "getNrOfSpecialties",
+          "parent_class": "Vet",
+          "return_type": "int",
+          "start_line": 66,
+          "end_line": 68,
+          "parameters": []
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+          "name": "addSpecialty",
+          "parent_class": "Vet",
+          "return_type": "void",
+          "start_line": 70,
+          "end_line": 72,
+          "parameters": [
+            {
+              "name": "specialty",
+              "type": "Specialty",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+          "name": "showVetList",
+          "parent_class": "VetController",
+          "return_type": "String",
+          "start_line": 45,
+          "end_line": 54,
+          "parameters": [
+            {
+              "name": "page",
+              "type": "int",
+              "default_value": null
+            },
+            {
+              "name": "model",
+              "type": "Model",
+              "default_value": null
+            },
+            {
+              "name": "redirectAttributes",
+              "type": "RedirectAttributes",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+          "name": "addPaginationModel",
+          "parent_class": "VetController",
+          "return_type": "String",
+          "start_line": 56,
+          "end_line": 63,
+          "parameters": [
+            {
+              "name": "page",
+              "type": "int",
+              "default_value": null
+            },
+            {
+              "name": "paginated",
+              "type": "Page<Vet>",
+              "default_value": null
+            },
+            {
+              "name": "model",
+              "type": "Model",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+          "name": "findPaginated",
+          "parent_class": "VetController",
+          "return_type": "Page<Vet>",
+          "start_line": 65,
+          "end_line": 70,
+          "parameters": [
+            {
+              "name": "page",
+              "type": "int",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+          "name": "showResourcesVetList",
+          "parent_class": "VetController",
+          "return_type": "Vets",
+          "start_line": 72,
+          "end_line": 79,
+          "parameters": []
+        }
+      ],
+      "functions": [],
+      "interfaces": [],
+      "api_endpoints": [
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+          "http_method": "GET",
+          "path": "/owners/new",
+          "handler_name": "OwnerController.initCreationForm",
+          "framework": "Spring Web",
+          "start_line": 72
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+          "http_method": "POST",
+          "path": "/owners/new",
+          "handler_name": "OwnerController.processCreationForm",
+          "framework": "Spring Web",
+          "start_line": 77
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+          "http_method": "GET",
+          "path": "/owners/find",
+          "handler_name": "OwnerController.initFindForm",
+          "framework": "Spring Web",
+          "start_line": 89
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+          "http_method": "GET",
+          "path": "/owners",
+          "handler_name": "OwnerController.processFindForm",
+          "framework": "Spring Web",
+          "start_line": 94
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+          "http_method": "GET",
+          "path": "/owners/{ownerId}/edit",
+          "handler_name": "OwnerController.initUpdateOwnerForm",
+          "framework": "Spring Web",
+          "start_line": 148
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+          "http_method": "POST",
+          "path": "/owners/{ownerId}/edit",
+          "handler_name": "OwnerController.processUpdateOwnerForm",
+          "framework": "Spring Web",
+          "start_line": 153
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+          "http_method": "GET",
+          "path": "/owners/{ownerId}",
+          "handler_name": "OwnerController.showOwner",
+          "framework": "Spring Web",
+          "start_line": 178
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+          "http_method": "GET",
+          "path": "/owners/{ownerId}/pets/new",
+          "handler_name": "PetController.initCreationForm",
+          "framework": "Spring Web",
+          "start_line": 100
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+          "http_method": "POST",
+          "path": "/owners/{ownerId}/pets/new",
+          "handler_name": "PetController.processCreationForm",
+          "framework": "Spring Web",
+          "start_line": 107
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+          "http_method": "GET",
+          "path": "/owners/{ownerId}/pets/{petId}/edit",
+          "handler_name": "PetController.initUpdateForm",
+          "framework": "Spring Web",
+          "start_line": 139
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+          "http_method": "POST",
+          "path": "/owners/{ownerId}/pets/{petId}/edit",
+          "handler_name": "PetController.processUpdateForm",
+          "framework": "Spring Web",
+          "start_line": 144
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+          "http_method": "GET",
+          "path": "/owners/{ownerId}/pets/{petId}/visits/new",
+          "handler_name": "VisitController.initNewVisitForm",
+          "framework": "Spring Web",
+          "start_line": 90
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+          "http_method": "POST",
+          "path": "/owners/{ownerId}/pets/{petId}/visits/new",
+          "handler_name": "VisitController.processNewVisitForm",
+          "framework": "Spring Web",
+          "start_line": 97
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/system/CrashController.java",
+          "http_method": "GET",
+          "path": "/oups",
+          "handler_name": "CrashController.triggerException",
+          "framework": "Spring Web",
+          "start_line": 31
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/system/WelcomeController.java",
+          "http_method": "GET",
+          "path": "/",
+          "handler_name": "WelcomeController.welcome",
+          "framework": "Spring Web",
+          "start_line": 25
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+          "http_method": "GET",
+          "path": "/vets.html",
+          "handler_name": "VetController.showVetList",
+          "framework": "Spring Web",
+          "start_line": 45
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+          "http_method": "GET",
+          "path": "/",
+          "handler_name": "VetController.showResourcesVetList",
+          "framework": "Spring Web",
+          "start_line": 72
+        }
+      ],
+      "database_definitions": [
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+          "name": "owners",
+          "kind": "table",
+          "framework_or_dialect": "JPA/Hibernate",
+          "start_line": 48
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+          "name": "pets",
+          "kind": "table",
+          "framework_or_dialect": "JPA/Hibernate",
+          "start_line": 44
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/PetType.java",
+          "name": "types",
+          "kind": "table",
+          "framework_or_dialect": "JPA/Hibernate",
+          "start_line": 26
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/owner/Visit.java",
+          "name": "visits",
+          "kind": "table",
+          "framework_or_dialect": "JPA/Hibernate",
+          "start_line": 35
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/vet/Specialty.java",
+          "name": "specialties",
+          "kind": "table",
+          "framework_or_dialect": "JPA/Hibernate",
+          "start_line": 28
+        },
+        {
+          "file": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+          "name": "vets",
+          "kind": "table",
+          "framework_or_dialect": "JPA/Hibernate",
+          "start_line": 43
+        }
+      ],
+      "entry_points": []
+    },
+    "counts": {
+      "total_symbols": 108,
+      "classes": 15,
+      "methods": 70,
+      "functions": 0,
+      "interfaces": 0,
+      "api_endpoints": 17,
+      "database_definitions": 6,
+      "entry_points": 0,
+      "total_classes": 15,
+      "total_methods": 70,
+      "total_functions": 0,
+      "total_interfaces": 0,
+      "total_api_endpoints": 17,
+      "total_database_definitions": 6,
+      "total_entry_points": 0
+    },
+    "summary": {
+      "total_symbols": 108,
+      "classes": 15,
+      "methods": 70,
+      "functions": 0,
+      "interfaces": 0,
+      "api_endpoints": 17,
+      "database_definitions": 6,
+      "entry_points": 0,
+      "total_classes": 15,
+      "total_methods": 70,
+      "total_functions": 0,
+      "total_interfaces": 0,
+      "total_api_endpoints": 17,
+      "total_database_definitions": 6,
+      "total_entry_points": 0
+    }
+  }
+}

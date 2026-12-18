@@ -1,0 +1,34 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:42:10.646309+00:00",
+  "request_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+  "project_name": "1639f0c0-4f07-4c84-ac48-b607852ca66d",
+  "records": [
+    {
+      "trace_id": "tr_001",
+      "legacy_file": "Owner.src",
+      "legacy_element": "Owner",
+      "agent2_symbol": "symbol_owner",
+      "business_rule": "BR-GEN-01",
+      "target_file": "app/models/domain.py",
+      "target_element": "Owner",
+      "preserved": true,
+      "confidence": 90
+    }
+  ],
+  "mappings": [
+    {
+      "trace_id": "tr_001",
+      "legacy_file": "Owner.src",
+      "legacy_element": "Owner",
+      "agent2_symbol": "symbol_owner",
+      "business_rule": "BR-GEN-01",
+      "target_file": "app/models/domain.py",
+      "target_element": "Owner",
+      "preserved": true,
+      "confidence": 90
+    }
+  ],
+  "total_records": 1,
+  "total_mappings": 1
+}

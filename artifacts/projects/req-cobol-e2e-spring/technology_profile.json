@@ -1,0 +1,391 @@
+{
+  "programming_languages": [
+    {
+      "name": "COBOL",
+      "file_count": 2,
+      "loc": 2821,
+      "loc_percentage": 64.5,
+      "file_percentage": 9.1,
+      "denominator_loc": 4377,
+      "denominator_files": 22,
+      "locations": [
+        "BANKMAIN.cbl",
+        "SEEDDATA.cbl"
+      ]
+    },
+    {
+      "name": "Java",
+      "file_count": 14,
+      "loc": 1152,
+      "loc_percentage": 26.3,
+      "file_percentage": 63.6,
+      "denominator_loc": 4377,
+      "denominator_files": 22,
+      "locations": [
+        "bank-modern/src/main/java/com/fnb/bank/BankApplication.java",
+        "bank-modern/src/main/java/com/fnb/bank/DataSeeder.java",
+        "bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+        "bank-modern/src/main/java/com/fnb/bank/controller/CustomerController.java",
+        "bank-modern/src/main/java/com/fnb/bank/controller/GlobalExceptionHandler.java",
+        "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+        "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+        "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+        "bank-modern/src/main/java/com/fnb/bank/repository/AccountRepository.java",
+        "bank-modern/src/main/java/com/fnb/bank/repository/CustomerRepository.java"
+      ]
+    }
+  ],
+  "markup_config_languages": [
+    {
+      "name": "Markdown",
+      "file_count": 1,
+      "loc": 166,
+      "loc_percentage": 3.8,
+      "file_percentage": 4.5,
+      "denominator_loc": 4377,
+      "denominator_files": 22,
+      "locations": [
+        "README.md"
+      ]
+    },
+    {
+      "name": "XML",
+      "file_count": 1,
+      "loc": 47,
+      "loc_percentage": 1.1,
+      "file_percentage": 4.5,
+      "denominator_loc": 4377,
+      "denominator_files": 22,
+      "locations": [
+        "bank-modern/pom.xml"
+      ]
+    },
+    {
+      "name": "Properties / Config",
+      "file_count": 2,
+      "loc": 21,
+      "loc_percentage": 0.5,
+      "file_percentage": 9.1,
+      "denominator_loc": 4377,
+      "denominator_files": 22,
+      "locations": [
+        ".gitignore",
+        "bank-modern/src/main/resources/application.properties"
+      ]
+    },
+    {
+      "name": "Make",
+      "file_count": 1,
+      "loc": 13,
+      "loc_percentage": 0.3,
+      "file_percentage": 4.5,
+      "denominator_loc": 4377,
+      "denominator_files": 22,
+      "locations": [
+        "Makefile"
+      ]
+    }
+  ],
+  "styling_languages": [],
+  "data_formats": [],
+  "script_and_query_languages": [
+    {
+      "name": "Shell Script",
+      "file_count": 1,
+      "loc": 157,
+      "loc_percentage": 3.6,
+      "file_percentage": 4.5,
+      "denominator_loc": 4377,
+      "denominator_files": 22,
+      "locations": [
+        "test.sh"
+      ]
+    }
+  ],
+  "unclassified_formats": [],
+  "file_inventory": {
+    "properties": 2,
+    "cobol": 2,
+    "make": 1,
+    "markdown": 1,
+    "shell": 1,
+    "xml": 1,
+    "java": 14
+  },
+  "languages": [
+    {
+      "name": "COBOL",
+      "category": "programming",
+      "category_label": "Programming Language",
+      "version": null,
+      "locations": [
+        "BANKMAIN.cbl",
+        "SEEDDATA.cbl"
+      ],
+      "evidence": [
+        {
+          "type": "SOURCE_CODE_STRUCTURE",
+          "location": "BANKMAIN.cbl",
+          "confidence_contribution": 0.85
+        }
+      ],
+      "file_count": 2,
+      "loc": 2821,
+      "loc_percentage": 64.5,
+      "file_percentage": 9.1,
+      "denominator_loc": 4377,
+      "denominator_files": 22,
+      "confidence": 85,
+      "confidence_score": 0.85
+    },
+    {
+      "name": "Java",
+      "category": "programming",
+      "category_label": "Programming Language",
+      "version": null,
+      "locations": [
+        "bank-modern/src/main/java/com/fnb/bank/BankApplication.java",
+        "bank-modern/src/main/java/com/fnb/bank/DataSeeder.java",
+        "bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+        "bank-modern/src/main/java/com/fnb/bank/controller/CustomerController.java",
+        "bank-modern/src/main/java/com/fnb/bank/controller/GlobalExceptionHandler.java",
+        "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+        "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+        "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+        "bank-modern/src/main/java/com/fnb/bank/repository/AccountRepository.java",
+        "bank-modern/src/main/java/com/fnb/bank/repository/CustomerRepository.java"
+      ],
+      "evidence": [
+        {
+          "type": "SOURCE_CODE_STRUCTURE",
+          "location": "bank-modern/src/main/java/com/fnb/bank/BankApplication.java",
+          "confidence_contribution": 0.85
+        }
+      ],
+      "file_count": 14,
+      "loc": 1152,
+      "loc_percentage": 26.3,
+      "file_percentage": 63.6,
+      "denominator_loc": 4377,
+      "denominator_files": 22,
+      "confidence": 85,
+      "confidence_score": 0.85
+    },
+    {
+      "name": "Markdown",
+      "category": "documentation",
+      "category_label": "Documentation",
+      "version": null,
+      "locations": [
+        "README.md"
+      ],
+      "evidence": [
+        {
+          "type": "SOURCE_CODE_STRUCTURE",
+          "location": "README.md",
+          "confidence_contribution": 0.85
+        }
+      ],
+      "file_count": 1,
+      "loc": 166,
+      "loc_percentage": 3.8,
+      "file_percentage": 4.5,
+      "denominator_loc": 4377,
+      "denominator_files": 22,
+      "confidence": 85,
+      "confidence_score": 0.85
+    },
+    {
+      "name": "Shell Script",
+      "category": "scripting",
+      "category_label": "Scripting",
+      "version": null,
+      "locations": [
+        "test.sh"
+      ],
+      "evidence": [
+        {
+          "type": "SOURCE_CODE_STRUCTURE",
+          "location": "test.sh",
+          "confidence_contribution": 0.85
+        }
+      ],
+      "file_count": 1,
+      "loc": 157,
+      "loc_percentage": 3.6,
+      "file_percentage": 4.5,
+      "denominator_loc": 4377,
+      "denominator_files": 22,
+      "confidence": 85,
+      "confidence_score": 0.85
+    },
+    {
+      "name": "XML",
+      "category": "markup",
+      "category_label": "Markup",
+      "version": null,
+      "locations": [
+        "bank-modern/pom.xml"
+      ],
+      "evidence": [
+        {
+          "type": "SOURCE_CODE_STRUCTURE",
+          "location": "bank-modern/pom.xml",
+          "confidence_contribution": 0.85
+        }
+      ],
+      "file_count": 1,
+      "loc": 47,
+      "loc_percentage": 1.1,
+      "file_percentage": 4.5,
+      "denominator_loc": 4377,
+      "denominator_files": 22,
+      "confidence": 85,
+      "confidence_score": 0.85
+    },
+    {
+      "name": "Properties / Config",
+      "category": "configuration_data",
+      "category_label": "Configuration/Data",
+      "version": null,
+      "locations": [
+        ".gitignore",
+        "bank-modern/src/main/resources/application.properties"
+      ],
+      "evidence": [
+        {
+          "type": "SOURCE_CODE_STRUCTURE",
+          "location": ".gitignore",
+          "confidence_contribution": 0.85
+        }
+      ],
+      "file_count": 2,
+      "loc": 21,
+      "loc_percentage": 0.5,
+      "file_percentage": 9.1,
+      "denominator_loc": 4377,
+      "denominator_files": 22,
+      "confidence": 85,
+      "confidence_score": 0.85
+    },
+    {
+      "name": "Make",
+      "category": "build_configuration",
+      "category_label": "Build Configuration",
+      "version": null,
+      "locations": [
+        "Makefile"
+      ],
+      "evidence": [
+        {
+          "type": "SOURCE_CODE_STRUCTURE",
+          "location": "Makefile",
+          "confidence_contribution": 0.85
+        }
+      ],
+      "file_count": 1,
+      "loc": 13,
+      "loc_percentage": 0.3,
+      "file_percentage": 4.5,
+      "denominator_loc": 4377,
+      "denominator_files": 22,
+      "confidence": 85,
+      "confidence_score": 0.85
+    }
+  ],
+  "frameworks": [
+    {
+      "name": "Spring Boot",
+      "version": null,
+      "locations": [
+        "bank-modern/pom.xml"
+      ],
+      "evidence": [
+        {
+          "type": "DEPENDENCY_MANIFEST",
+          "location": "bank-modern/pom.xml",
+          "confidence_contribution": 0.95
+        }
+      ],
+      "confidence": 95,
+      "confidence_score": 0.95
+    }
+  ],
+  "runtimes": [],
+  "build_systems": [
+    {
+      "name": "Make",
+      "version": null,
+      "manifest_files": [
+        "Makefile"
+      ],
+      "evidence": [
+        {
+          "type": "MANIFEST",
+          "location": "Makefile",
+          "confidence_contribution": 0.95
+        }
+      ],
+      "confidence": 95,
+      "confidence_score": 0.95
+    },
+    {
+      "name": "Maven",
+      "version": null,
+      "manifest_files": [
+        "bank-modern/pom.xml"
+      ],
+      "evidence": [
+        {
+          "type": "MANIFEST",
+          "location": "bank-modern/pom.xml",
+          "confidence_contribution": 0.95
+        }
+      ],
+      "confidence": 95,
+      "confidence_score": 0.95
+    }
+  ],
+  "package_managers": [],
+  "databases": [
+    {
+      "name": "H2 Database",
+      "version": null,
+      "locations": [
+        "bank-modern/pom.xml",
+        "bank-modern/src/main/resources/application.properties"
+      ],
+      "evidence": [
+        {
+          "type": "DEPENDENCY_MANIFEST",
+          "location": "bank-modern/pom.xml",
+          "detail": "H2 Database dependency in pom.xml",
+          "confidence_contribution": 0.95
+        },
+        {
+          "type": "JDBC_CONFIG",
+          "location": "bank-modern/src/main/resources/application.properties",
+          "detail": "jdbc:h2",
+          "confidence_contribution": 0.92
+        },
+        {
+          "type": "JDBC_CONFIG",
+          "location": "bank-modern/src/main/resources/application.properties",
+          "detail": "h2.driver",
+          "confidence_contribution": 0.92
+        },
+        {
+          "type": "JDBC_CONFIG",
+          "location": "bank-modern/src/main/resources/application.properties",
+          "detail": "org.h2.driver",
+          "confidence_contribution": 0.92
+        }
+      ],
+      "confidence": 100,
+      "confidence_score": 0.9999744
+    }
+  ],
+  "deployment_technologies": [],
+  "infrastructure_technologies": [],
+  "external_integrations": []
+}

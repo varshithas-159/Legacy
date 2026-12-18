@@ -1,0 +1,24 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:48:47.875336",
+  "request_id": "req_ehr_111",
+  "nodes": [
+    {
+      "id": "PatientService.get_patient",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "MedicalRecord.save",
+      "type": "function",
+      "file": null
+    }
+  ],
+  "edges": [
+    {
+      "caller": "PatientService.get_patient",
+      "callee": "MedicalRecord.save"
+    }
+  ],
+  "entry_points": []
+}

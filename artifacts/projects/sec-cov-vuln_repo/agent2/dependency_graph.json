@@ -1,0 +1,78 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:52:22.739596",
+  "request_id": "sec-cov-vuln_repo",
+  "nodes": [
+    {
+      "id": "batch\\PAYROLL.cbl",
+      "type": "file"
+    },
+    {
+      "id": "SYSTEM",
+      "type": "module"
+    },
+    {
+      "id": "svc\\auth.py",
+      "type": "file"
+    },
+    {
+      "id": "os",
+      "type": "module"
+    },
+    {
+      "id": "yaml",
+      "type": "module"
+    },
+    {
+      "id": "web\\client.js",
+      "type": "file"
+    },
+    {
+      "id": "child_process",
+      "type": "module"
+    }
+  ],
+  "edges": [
+    {
+      "source_file": "batch\\PAYROLL.cbl",
+      "source_type": "file",
+      "target": "SYSTEM",
+      "target_type": "module",
+      "relationship": "call",
+      "evidence": "Line 5: call SYSTEM",
+      "confidence": 90
+    },
+    {
+      "source_file": "svc\\auth.py",
+      "source_type": "file",
+      "target": "os",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 1: import os",
+      "confidence": 90
+    },
+    {
+      "source_file": "svc\\auth.py",
+      "source_type": "file",
+      "target": "yaml",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 2: import yaml",
+      "confidence": 90
+    },
+    {
+      "source_file": "web\\client.js",
+      "source_type": "file",
+      "target": "child_process",
+      "target_type": "module",
+      "relationship": "require",
+      "evidence": "Line 1: require child_process",
+      "confidence": 90
+    }
+  ],
+  "statistics": {
+    "total_nodes": 3,
+    "total_edges": 4,
+    "external_dependencies": 4
+  }
+}

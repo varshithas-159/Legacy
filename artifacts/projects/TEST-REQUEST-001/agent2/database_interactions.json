@@ -1,0 +1,177 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:52:04.583358",
+  "request_id": "TEST-REQUEST-001",
+  "interactions": [
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py",
+      "line_number": 94,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "SQL",
+      "table_name": "transactions",
+      "evidence": "query = f\"SELECT * FROM transactions WHERE date BETWEEN '{start_date}' AND '{end",
+      "confidence": 70
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py",
+      "line_number": 98,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "CURSOR_EXECUTE",
+      "table_name": null,
+      "evidence": "cursor.execute(query)",
+      "confidence": 50
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py",
+      "line_number": 219,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "SQL",
+      "table_name": "archives",
+      "evidence": "query = f\"INSERT INTO archives (name, content) VALUES ('{filename}', '{content}'",
+      "confidence": 70
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py",
+      "line_number": 222,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "CURSOR_EXECUTE",
+      "table_name": null,
+      "evidence": "cursor.execute(query)",
+      "confidence": 50
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "line_number": 26,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "SQL",
+      "table_name": "users",
+      "evidence": "query = \"SELECT * FROM users WHERE id = \" + str(user_id)",
+      "confidence": 70
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "line_number": 28,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "CURSOR_EXECUTE",
+      "table_name": null,
+      "evidence": "cursor.execute(query)",
+      "confidence": 50
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "line_number": 37,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "SQL",
+      "table_name": "users",
+      "evidence": "query = \"SELECT * FROM users WHERE username = '\" + username + \"' AND password = ",
+      "confidence": 70
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "line_number": 39,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "CURSOR_EXECUTE",
+      "table_name": null,
+      "evidence": "cursor.execute(query)",
+      "confidence": 50
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "line_number": 58,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "SQL",
+      "table_name": "users",
+      "evidence": "query = \"INSERT INTO users (username, password, email) VALUES ('\" + username + \"",
+      "confidence": 70
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "line_number": 62,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "CURSOR_EXECUTE",
+      "table_name": null,
+      "evidence": "cursor.execute(query)",
+      "confidence": 50
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "line_number": 70,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "SQL",
+      "table_name": "user",
+      "evidence": "\"\"\"Update user role - hardcoded admin role check.\"\"\"",
+      "confidence": 70
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "line_number": 79,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "SQL",
+      "table_name": "users",
+      "evidence": "query = \"UPDATE users SET role = \" + str(role) + \" WHERE id = \" + str(user_id)",
+      "confidence": 70
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "line_number": 81,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "CURSOR_EXECUTE",
+      "table_name": null,
+      "evidence": "cursor.execute(query)",
+      "confidence": 50
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "line_number": 87,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "SQL",
+      "table_name": null,
+      "evidence": "\"\"\"Delete user - no permission checking.\"\"\"",
+      "confidence": 50
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "line_number": 88,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "SQL",
+      "table_name": "users",
+      "evidence": "query = \"DELETE FROM users WHERE id = \" + str(user_id)",
+      "confidence": 70
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "line_number": 90,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "CURSOR_EXECUTE",
+      "table_name": null,
+      "evidence": "cursor.execute(query)",
+      "confidence": 50
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "line_number": 95,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "SQL",
+      "table_name": "users",
+      "evidence": "query = \"SELECT * FROM users\"",
+      "confidence": 70
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "line_number": 97,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "CURSOR_EXECUTE",
+      "table_name": null,
+      "evidence": "cursor.execute(query)",
+      "confidence": 50
+    }
+  ],
+  "statistics": {
+    "total_interactions": 18,
+    "operation_types": {
+      "SQL": 10,
+      "CURSOR_EXECUTE": 8
+    },
+    "affected_tables": 4
+  }
+}

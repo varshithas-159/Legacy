@@ -1,0 +1,12 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:52:31.724404+00:00",
+  "request_id": "test-001",
+  "components": [
+    "Component(component_id='comp_AuthService', name='AuthService', type='SECURITY', purpose='Handles authentication', technology='Python', responsibility='Operates within Security & Authentication', location=None, layer=None, dependencies=['Database'], implements_rules=[], evidence=['application_components[0]'], confidence=80)",
+    "Component(component_id='comp_OrderService', name='OrderService', type='SERVICE', purpose='Processes orders', technology='Java', responsibility='Operates within Business Logic & Services', location=None, layer=None, dependencies=['AuthService', 'PostgreSQL Database'], implements_rules=[], evidence=['application_components[1]'], confidence=80)",
+    "Component(component_id='comp_auth_py', name='auth.py', type='SECURITY', purpose='SECURITY component in auth.py', technology='Python', responsibility='Operates within Security & Authentication', location='src/auth.py', layer=None, dependencies=[], implements_rules=[], evidence=['src/auth.py'], confidence=80)",
+    "Component(component_id='comp_order_java', name='order.java', type='Component', purpose='Component component in order.java', technology='Java', responsibility='Operates within Application Components', location='src/order.java', layer=None, dependencies=[], implements_rules=[], evidence=['src/order.java'], confidence=80)"
+  ],
+  "total_components": 4
+}

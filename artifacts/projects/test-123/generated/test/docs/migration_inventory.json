@@ -1,0 +1,20 @@
+[
+  {
+    "item_id": "rule:BR-INF-01",
+    "component_type": "BUSINESS_RULE",
+    "source_path": "",
+    "name": "BR-INF-01",
+    "responsibility": "Process orders",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "rule_id": "BR-INF-01",
+      "description": "Process orders",
+      "provenance": "SOURCE_CODE",
+      "evidence": ""
+    }
+  }
+]

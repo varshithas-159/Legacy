@@ -1,0 +1,183 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:52:04.585383",
+  "request_id": "TEST-REQUEST-001",
+  "nodes": [
+    {
+      "id": "payment_processor.java",
+      "type": "file"
+    },
+    {
+      "id": "java.io.*",
+      "type": "module"
+    },
+    {
+      "id": "java.net.Socket",
+      "type": "module"
+    },
+    {
+      "id": "java.util.*",
+      "type": "module"
+    },
+    {
+      "id": "report_generator.py",
+      "type": "file"
+    },
+    {
+      "id": "os",
+      "type": "module"
+    },
+    {
+      "id": "sys",
+      "type": "module"
+    },
+    {
+      "id": "datetime",
+      "type": "module"
+    },
+    {
+      "id": "sqlite3",
+      "type": "module"
+    },
+    {
+      "id": "smtplib",
+      "type": "module"
+    },
+    {
+      "id": "deprecated_pdf_lib",
+      "type": "module"
+    },
+    {
+      "id": "user_service.py",
+      "type": "file"
+    },
+    {
+      "id": "hashlib",
+      "type": "module"
+    }
+  ],
+  "edges": [
+    {
+      "source_file": "payment_processor.java",
+      "source_type": "file",
+      "target": "java.io.*",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 2: import java.io.*",
+      "confidence": 90
+    },
+    {
+      "source_file": "payment_processor.java",
+      "source_type": "file",
+      "target": "java.net.Socket",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 3: import java.net.Socket",
+      "confidence": 90
+    },
+    {
+      "source_file": "payment_processor.java",
+      "source_type": "file",
+      "target": "java.util.*",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 4: import java.util.*",
+      "confidence": 90
+    },
+    {
+      "source_file": "report_generator.py",
+      "source_type": "file",
+      "target": "os",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 6: import os",
+      "confidence": 90
+    },
+    {
+      "source_file": "report_generator.py",
+      "source_type": "file",
+      "target": "sys",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 7: import sys",
+      "confidence": 90
+    },
+    {
+      "source_file": "report_generator.py",
+      "source_type": "file",
+      "target": "datetime",
+      "target_type": "module",
+      "relationship": "from_import",
+      "evidence": "Line 8: from_import datetime",
+      "confidence": 90
+    },
+    {
+      "source_file": "report_generator.py",
+      "source_type": "file",
+      "target": "sqlite3",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 88: import sqlite3",
+      "confidence": 90
+    },
+    {
+      "source_file": "report_generator.py",
+      "source_type": "file",
+      "target": "smtplib",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 180: import smtplib",
+      "confidence": 90
+    },
+    {
+      "source_file": "report_generator.py",
+      "source_type": "file",
+      "target": "sqlite3",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 214: import sqlite3",
+      "confidence": 90
+    },
+    {
+      "source_file": "report_generator.py",
+      "source_type": "file",
+      "target": "deprecated_pdf_lib",
+      "target_type": "module",
+      "relationship": "from_import",
+      "evidence": "Line 124: from_import deprecated_pdf_lib",
+      "confidence": 90
+    },
+    {
+      "source_file": "user_service.py",
+      "source_type": "file",
+      "target": "sqlite3",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 2: import sqlite3",
+      "confidence": 90
+    },
+    {
+      "source_file": "user_service.py",
+      "source_type": "file",
+      "target": "hashlib",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 3: import hashlib",
+      "confidence": 90
+    },
+    {
+      "source_file": "user_service.py",
+      "source_type": "file",
+      "target": "os",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 4: import os",
+      "confidence": 90
+    }
+  ],
+  "statistics": {
+    "total_nodes": 3,
+    "total_edges": 13,
+    "external_dependencies": 13
+  }
+}

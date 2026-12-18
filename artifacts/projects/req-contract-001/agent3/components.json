@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:52:36.329069+00:00",
+  "request_id": "req-contract-001",
+  "components": [
+    "Component(component_id='comp_ActionServlet', name='ActionServlet', type='CONTROLLER', purpose='Front controller routing Struts actions', technology='Struts', responsibility='Operates within Request Routing & Controllers', location='web.xml', layer=None, dependencies=['UserAction', 'UserAction', 'UserActionPath'], implements_rules=[], evidence=['web.xml'], confidence=80)",
+    "Component(component_id='comp_UserAction', name='UserAction', type='ACTION', purpose='Processes user management requests', technology='Struts', responsibility='Operates within Request Routing & Controllers', location='src/com/example/action/UserAction.java', layer=None, dependencies=['UserService', 'UserService'], implements_rules=[], evidence=['src/com/example/action/UserAction.java'], confidence=80)",
+    "Component(component_id='comp_UserService', name='UserService', type='SERVICE', purpose='Business logic for user operations', technology='Java', responsibility='Operates within Business Logic & Services', location='src/com/example/service/UserService.java', layer=None, dependencies=['UserDAO', 'UserDAO'], implements_rules=[], evidence=['src/com/example/service/UserService.java'], confidence=80)",
+    "Component(component_id='comp_UserDAO', name='UserDAO', type='DAO', purpose='JDBC queries and updates for users', technology='JDBC / H2', responsibility='Operates within Data Access & Persistence', location='src/com/example/dao/UserDAO.java', layer=None, dependencies=['H2 Database', 'H2 Database 2.2.224'], implements_rules=[], evidence=['src/com/example/dao/UserDAO.java'], confidence=80)",
+    "Component(component_id='comp_UserActionPath', name='UserActionPath', type='CONTROLLER', purpose='CONTROLLER handling UserActionPath', technology='Java', responsibility='Operates within Request Routing & Controllers', location='/user.do', layer=None, dependencies=['UserService'], implements_rules=[], evidence=['/user.do'], confidence=80)"
+  ],
+  "total_components": 5
+}

@@ -1,0 +1,14 @@
+{
+  "artifact_id": "va_data_flow_001",
+  "type": "VisualArtifactType.DATA_FLOW",
+  "format": "MERMAID",
+  "title": "Test System \u2014 System Data Flow",
+  "description": "Data movement through verified entry points, processing components, and persistence stores",
+  "scope": "VisualArtifactScope.SYSTEM",
+  "confidence": 75,
+  "nodes_count": 3,
+  "edges_count": 2,
+  "generated_at": "2026-12-04T08:52:31.698408+00:00",
+  "request_id": "test-001",
+  "architecture_model": null
+}

@@ -1,0 +1,801 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:47:46.355557",
+  "request_id": "e2e-langchain-test-001",
+  "nodes": [
+    {
+      "id": "bank-modern/src/main/java/com/fnb/bank/BankApplication.java",
+      "type": "file"
+    },
+    {
+      "id": "org.springframework.boot.SpringApplication",
+      "type": "module"
+    },
+    {
+      "id": "org.springframework.boot.autoconfigure.SpringBootApplication",
+      "type": "module"
+    },
+    {
+      "id": "bank-modern/src/main/java/com/fnb/bank/DataSeeder.java",
+      "type": "file"
+    },
+    {
+      "id": "com.fnb.bank.entity.*",
+      "type": "module"
+    },
+    {
+      "id": "com.fnb.bank.repository.*",
+      "type": "module"
+    },
+    {
+      "id": "org.springframework.boot.CommandLineRunner",
+      "type": "module"
+    },
+    {
+      "id": "org.springframework.stereotype.Component",
+      "type": "module"
+    },
+    {
+      "id": "java.math.BigDecimal",
+      "type": "module"
+    },
+    {
+      "id": "java.time.LocalDate",
+      "type": "module"
+    },
+    {
+      "id": "bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+      "type": "file"
+    },
+    {
+      "id": "com.fnb.bank.entity.Account",
+      "type": "module"
+    },
+    {
+      "id": "com.fnb.bank.entity.Transaction",
+      "type": "module"
+    },
+    {
+      "id": "com.fnb.bank.service.BankingService",
+      "type": "module"
+    },
+    {
+      "id": "org.springframework.web.bind.annotation.*",
+      "type": "module"
+    },
+    {
+      "id": "java.util.List",
+      "type": "module"
+    },
+    {
+      "id": "java.util.Map",
+      "type": "module"
+    },
+    {
+      "id": "bank-modern/src/main/java/com/fnb/bank/controller/CustomerController.java",
+      "type": "file"
+    },
+    {
+      "id": "com.fnb.bank.entity.Customer",
+      "type": "module"
+    },
+    {
+      "id": "bank-modern/src/main/java/com/fnb/bank/controller/GlobalExceptionHandler.java",
+      "type": "file"
+    },
+    {
+      "id": "org.springframework.http.HttpStatus",
+      "type": "module"
+    },
+    {
+      "id": "org.springframework.http.ResponseEntity",
+      "type": "module"
+    },
+    {
+      "id": "org.springframework.web.bind.annotation.ExceptionHandler",
+      "type": "module"
+    },
+    {
+      "id": "org.springframework.web.bind.annotation.RestControllerAdvice",
+      "type": "module"
+    },
+    {
+      "id": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+      "type": "file"
+    },
+    {
+      "id": "jakarta.persistence.*",
+      "type": "module"
+    },
+    {
+      "id": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+      "type": "file"
+    },
+    {
+      "id": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+      "type": "file"
+    },
+    {
+      "id": "bank-modern/src/main/java/com/fnb/bank/repository/AccountRepository.java",
+      "type": "file"
+    },
+    {
+      "id": "org.springframework.data.jpa.repository.JpaRepository",
+      "type": "module"
+    },
+    {
+      "id": "java.util.Optional",
+      "type": "module"
+    },
+    {
+      "id": "bank-modern/src/main/java/com/fnb/bank/repository/CustomerRepository.java",
+      "type": "file"
+    },
+    {
+      "id": "bank-modern/src/main/java/com/fnb/bank/repository/TransactionRepository.java",
+      "type": "file"
+    },
+    {
+      "id": "bank-modern/src/main/java/com/fnb/bank/service/BankingService.java",
+      "type": "file"
+    },
+    {
+      "id": "org.springframework.stereotype.Service",
+      "type": "module"
+    },
+    {
+      "id": "org.springframework.transaction.annotation.Transactional",
+      "type": "module"
+    },
+    {
+      "id": "java.time.format.DateTimeFormatter",
+      "type": "module"
+    },
+    {
+      "id": "java.util.concurrent.atomic.AtomicLong",
+      "type": "module"
+    },
+    {
+      "id": "bank-modern/src/test/java/com/fnb/bank/ApiTest.java",
+      "type": "file"
+    },
+    {
+      "id": "org.junit.jupiter.api.Test",
+      "type": "module"
+    },
+    {
+      "id": "org.springframework.beans.factory.annotation.Autowired",
+      "type": "module"
+    },
+    {
+      "id": "org.springframework.boot.test.autoconfigure.web.servlet.AutoConfigureMockMvc",
+      "type": "module"
+    },
+    {
+      "id": "org.springframework.boot.test.context.SpringBootTest",
+      "type": "module"
+    },
+    {
+      "id": "org.springframework.http.MediaType",
+      "type": "module"
+    },
+    {
+      "id": "org.springframework.test.web.servlet.MockMvc",
+      "type": "module"
+    },
+    {
+      "id": "bank-modern/src/test/java/com/fnb/bank/BankingServiceTest.java",
+      "type": "file"
+    }
+  ],
+  "edges": [
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/BankApplication.java",
+      "source_type": "file",
+      "target": "org.springframework.boot.SpringApplication",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 2: import org.springframework.boot.SpringApplication",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/BankApplication.java",
+      "source_type": "file",
+      "target": "org.springframework.boot.autoconfigure.SpringBootApplication",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 4: import org.springframework.boot.autoconfigure.SpringBootApplication",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/DataSeeder.java",
+      "source_type": "file",
+      "target": "com.fnb.bank.entity.*",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 2: import com.fnb.bank.entity.*",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/DataSeeder.java",
+      "source_type": "file",
+      "target": "com.fnb.bank.repository.*",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 4: import com.fnb.bank.repository.*",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/DataSeeder.java",
+      "source_type": "file",
+      "target": "org.springframework.boot.CommandLineRunner",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 5: import org.springframework.boot.CommandLineRunner",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/DataSeeder.java",
+      "source_type": "file",
+      "target": "org.springframework.stereotype.Component",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 6: import org.springframework.stereotype.Component",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/DataSeeder.java",
+      "source_type": "file",
+      "target": "java.math.BigDecimal",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 7: import java.math.BigDecimal",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/DataSeeder.java",
+      "source_type": "file",
+      "target": "java.time.LocalDate",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 8: import java.time.LocalDate",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+      "source_type": "file",
+      "target": "com.fnb.bank.entity.Account",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 2: import com.fnb.bank.entity.Account",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+      "source_type": "file",
+      "target": "com.fnb.bank.entity.Transaction",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 4: import com.fnb.bank.entity.Transaction",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+      "source_type": "file",
+      "target": "com.fnb.bank.service.BankingService",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 5: import com.fnb.bank.service.BankingService",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+      "source_type": "file",
+      "target": "org.springframework.web.bind.annotation.*",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 6: import org.springframework.web.bind.annotation.*",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+      "source_type": "file",
+      "target": "java.math.BigDecimal",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 7: import java.math.BigDecimal",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+      "source_type": "file",
+      "target": "java.util.List",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 8: import java.util.List",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+      "source_type": "file",
+      "target": "java.util.Map",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 9: import java.util.Map",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/controller/CustomerController.java",
+      "source_type": "file",
+      "target": "com.fnb.bank.entity.Customer",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 2: import com.fnb.bank.entity.Customer",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/controller/CustomerController.java",
+      "source_type": "file",
+      "target": "com.fnb.bank.service.BankingService",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 4: import com.fnb.bank.service.BankingService",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/controller/CustomerController.java",
+      "source_type": "file",
+      "target": "org.springframework.web.bind.annotation.*",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 5: import org.springframework.web.bind.annotation.*",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/controller/CustomerController.java",
+      "source_type": "file",
+      "target": "java.util.List",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 6: import java.util.List",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/controller/GlobalExceptionHandler.java",
+      "source_type": "file",
+      "target": "org.springframework.http.HttpStatus",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 2: import org.springframework.http.HttpStatus",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/controller/GlobalExceptionHandler.java",
+      "source_type": "file",
+      "target": "org.springframework.http.ResponseEntity",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 4: import org.springframework.http.ResponseEntity",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/controller/GlobalExceptionHandler.java",
+      "source_type": "file",
+      "target": "org.springframework.web.bind.annotation.ExceptionHandler",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 5: import org.springframework.web.bind.annotation.ExceptionHandler",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/controller/GlobalExceptionHandler.java",
+      "source_type": "file",
+      "target": "org.springframework.web.bind.annotation.RestControllerAdvice",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 6: import org.springframework.web.bind.annotation.RestControllerAdvice",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/controller/GlobalExceptionHandler.java",
+      "source_type": "file",
+      "target": "java.util.Map",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 7: import java.util.Map",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+      "source_type": "file",
+      "target": "jakarta.persistence.*",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 2: import jakarta.persistence.*",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+      "source_type": "file",
+      "target": "java.math.BigDecimal",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 4: import java.math.BigDecimal",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+      "source_type": "file",
+      "target": "java.time.LocalDate",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 5: import java.time.LocalDate",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+      "source_type": "file",
+      "target": "jakarta.persistence.*",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 2: import jakarta.persistence.*",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+      "source_type": "file",
+      "target": "java.math.BigDecimal",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 4: import java.math.BigDecimal",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+      "source_type": "file",
+      "target": "java.time.LocalDate",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 5: import java.time.LocalDate",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+      "source_type": "file",
+      "target": "jakarta.persistence.*",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 2: import jakarta.persistence.*",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+      "source_type": "file",
+      "target": "java.math.BigDecimal",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 4: import java.math.BigDecimal",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+      "source_type": "file",
+      "target": "java.time.LocalDate",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 5: import java.time.LocalDate",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/repository/AccountRepository.java",
+      "source_type": "file",
+      "target": "com.fnb.bank.entity.Account",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 2: import com.fnb.bank.entity.Account",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/repository/AccountRepository.java",
+      "source_type": "file",
+      "target": "org.springframework.data.jpa.repository.JpaRepository",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 4: import org.springframework.data.jpa.repository.JpaRepository",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/repository/AccountRepository.java",
+      "source_type": "file",
+      "target": "java.util.Optional",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 5: import java.util.Optional",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/repository/AccountRepository.java",
+      "source_type": "file",
+      "target": "java.util.List",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 6: import java.util.List",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/repository/CustomerRepository.java",
+      "source_type": "file",
+      "target": "com.fnb.bank.entity.Customer",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 2: import com.fnb.bank.entity.Customer",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/repository/CustomerRepository.java",
+      "source_type": "file",
+      "target": "org.springframework.data.jpa.repository.JpaRepository",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 4: import org.springframework.data.jpa.repository.JpaRepository",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/repository/CustomerRepository.java",
+      "source_type": "file",
+      "target": "java.util.Optional",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 5: import java.util.Optional",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/repository/CustomerRepository.java",
+      "source_type": "file",
+      "target": "java.util.List",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 6: import java.util.List",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/repository/TransactionRepository.java",
+      "source_type": "file",
+      "target": "com.fnb.bank.entity.Transaction",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 2: import com.fnb.bank.entity.Transaction",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/repository/TransactionRepository.java",
+      "source_type": "file",
+      "target": "org.springframework.data.jpa.repository.JpaRepository",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 4: import org.springframework.data.jpa.repository.JpaRepository",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/repository/TransactionRepository.java",
+      "source_type": "file",
+      "target": "java.util.Optional",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 5: import java.util.Optional",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/repository/TransactionRepository.java",
+      "source_type": "file",
+      "target": "java.util.List",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 6: import java.util.List",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/service/BankingService.java",
+      "source_type": "file",
+      "target": "com.fnb.bank.entity.*",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 2: import com.fnb.bank.entity.*",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/service/BankingService.java",
+      "source_type": "file",
+      "target": "com.fnb.bank.repository.*",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 4: import com.fnb.bank.repository.*",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/service/BankingService.java",
+      "source_type": "file",
+      "target": "org.springframework.stereotype.Service",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 5: import org.springframework.stereotype.Service",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/service/BankingService.java",
+      "source_type": "file",
+      "target": "org.springframework.transaction.annotation.Transactional",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 6: import org.springframework.transaction.annotation.Transactional",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/service/BankingService.java",
+      "source_type": "file",
+      "target": "java.math.BigDecimal",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 7: import java.math.BigDecimal",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/service/BankingService.java",
+      "source_type": "file",
+      "target": "java.time.LocalDate",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 9: import java.time.LocalDate",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/service/BankingService.java",
+      "source_type": "file",
+      "target": "java.time.format.DateTimeFormatter",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 10: import java.time.format.DateTimeFormatter",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/service/BankingService.java",
+      "source_type": "file",
+      "target": "java.util.List",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 11: import java.util.List",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/main/java/com/fnb/bank/service/BankingService.java",
+      "source_type": "file",
+      "target": "java.util.concurrent.atomic.AtomicLong",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 12: import java.util.concurrent.atomic.AtomicLong",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/test/java/com/fnb/bank/ApiTest.java",
+      "source_type": "file",
+      "target": "org.junit.jupiter.api.Test",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 2: import org.junit.jupiter.api.Test",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/test/java/com/fnb/bank/ApiTest.java",
+      "source_type": "file",
+      "target": "org.springframework.beans.factory.annotation.Autowired",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 4: import org.springframework.beans.factory.annotation.Autowired",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/test/java/com/fnb/bank/ApiTest.java",
+      "source_type": "file",
+      "target": "org.springframework.boot.test.autoconfigure.web.servlet.AutoConfigureMockMvc",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 5: import org.springframework.boot.test.autoconfigure.web.servlet.AutoConfigureMockMvc",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/test/java/com/fnb/bank/ApiTest.java",
+      "source_type": "file",
+      "target": "org.springframework.boot.test.context.SpringBootTest",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 6: import org.springframework.boot.test.context.SpringBootTest",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/test/java/com/fnb/bank/ApiTest.java",
+      "source_type": "file",
+      "target": "org.springframework.http.MediaType",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 7: import org.springframework.http.MediaType",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/test/java/com/fnb/bank/ApiTest.java",
+      "source_type": "file",
+      "target": "org.springframework.test.web.servlet.MockMvc",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 8: import org.springframework.test.web.servlet.MockMvc",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/test/java/com/fnb/bank/BankingServiceTest.java",
+      "source_type": "file",
+      "target": "com.fnb.bank.entity.*",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 2: import com.fnb.bank.entity.*",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/test/java/com/fnb/bank/BankingServiceTest.java",
+      "source_type": "file",
+      "target": "com.fnb.bank.service.BankingService",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 4: import com.fnb.bank.service.BankingService",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/test/java/com/fnb/bank/BankingServiceTest.java",
+      "source_type": "file",
+      "target": "org.junit.jupiter.api.Test",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 5: import org.junit.jupiter.api.Test",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/test/java/com/fnb/bank/BankingServiceTest.java",
+      "source_type": "file",
+      "target": "org.springframework.beans.factory.annotation.Autowired",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 6: import org.springframework.beans.factory.annotation.Autowired",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/test/java/com/fnb/bank/BankingServiceTest.java",
+      "source_type": "file",
+      "target": "org.springframework.boot.test.context.SpringBootTest",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 7: import org.springframework.boot.test.context.SpringBootTest",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/test/java/com/fnb/bank/BankingServiceTest.java",
+      "source_type": "file",
+      "target": "java.math.BigDecimal",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 8: import java.math.BigDecimal",
+      "confidence": 90
+    },
+    {
+      "source_file": "bank-modern/src/test/java/com/fnb/bank/BankingServiceTest.java",
+      "source_type": "file",
+      "target": "java.util.List",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 10: import java.util.List",
+      "confidence": 90
+    }
+  ],
+  "statistics": {
+    "total_nodes": 14,
+    "total_edges": 67,
+    "external_dependencies": 67
+  }
+}

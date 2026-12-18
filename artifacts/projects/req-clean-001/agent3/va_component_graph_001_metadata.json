@@ -1,0 +1,153 @@
+{
+  "artifact_id": "va_component_graph_001",
+  "type": "VisualArtifactType.COMPONENT_GRAPH",
+  "format": "MERMAID",
+  "title": "Legacy System \u2014 Component Interaction Graph",
+  "description": "Interactions and dependencies between verified application components",
+  "scope": "VisualArtifactScope.APPLICATION",
+  "confidence": 80,
+  "nodes_count": 3,
+  "edges_count": 2,
+  "generated_at": "2026-12-04T08:52:36.992281+00:00",
+  "request_id": "req-clean-001",
+  "architecture_model": {
+    "project": "Legacy System",
+    "components": [
+      {
+        "id": "comp_OrderController",
+        "name": "OrderController",
+        "type": "CONTROLLER",
+        "layer": "Request Routing & Controllers",
+        "technology": "Unknown",
+        "path": "",
+        "description": "CONTROLLER component",
+        "package": null,
+        "evidence": [
+          "application_components[0]"
+        ],
+        "confidence": 80
+      },
+      {
+        "id": "comp_OrderService",
+        "name": "OrderService",
+        "type": "SERVICE",
+        "layer": "Business Logic & Services",
+        "technology": "Unknown",
+        "path": "",
+        "description": "SERVICE component",
+        "package": null,
+        "evidence": [
+          "application_components[1]"
+        ],
+        "confidence": 80
+      },
+      {
+        "id": "comp_OrderRepository",
+        "name": "OrderRepository",
+        "type": "REPOSITORY",
+        "layer": "Data Access & Persistence",
+        "technology": "Unknown",
+        "path": "",
+        "description": "REPOSITORY component",
+        "package": null,
+        "evidence": [
+          "application_components[2]"
+        ],
+        "confidence": 80
+      }
+    ],
+    "relationships": [
+      {
+        "source": "OrderController",
+        "target": "OrderService",
+        "relationship_id": "rel_ordercontroller_orderservice",
+        "type": "invokes",
+        "description": "invokes",
+        "relationship": "invokes",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "Controller service invocation"
+        ],
+        "confidence": 80
+      },
+      {
+        "source": "OrderService",
+        "target": "OrderRepository",
+        "relationship_id": "rel_orderservice_orderrepository",
+        "type": "uses",
+        "description": "uses",
+        "relationship": "uses",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "Service repository access"
+        ],
+        "confidence": 80
+      },
+      {
+        "source": "OrderRepository",
+        "target": "PostgreSQL Database 15",
+        "relationship_id": "rel_orderrepository_postgresql_database_15",
+        "type": "queries / persists to",
+        "description": "queries / persists to",
+        "relationship": "queries / persists to",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "Database access: PostgreSQL Database 15"
+        ],
+        "confidence": 85
+      }
+    ],
+    "external_systems": [],
+    "databases": [
+      {
+        "id": "db_PostgreSQL",
+        "name": "PostgreSQL Database 15",
+        "version": "15",
+        "type": "PostgreSQL",
+        "tables": [
+          "ORDERS"
+        ],
+        "evidence": [
+          "Agent 1 database detection: PostgreSQL",
+          "Version: 15",
+          "Agent 2 interaction: DB interaction on ORDERS"
+        ],
+        "confidence": 95
+      }
+    ],
+    "apis": [],
+    "entrypoints": [],
+    "deployment_components": [],
+    "technology_boundaries": [
+      "PostgreSQL",
+      "Spring Boot 3"
+    ],
+    "layers": {
+      "Request Routing & Controllers": [
+        "OrderController"
+      ],
+      "Business Logic & Services": [
+        "OrderService"
+      ],
+      "Data Access & Persistence": [
+        "OrderRepository"
+      ],
+      "Databases & Storage": [
+        "PostgreSQL Database 15"
+      ]
+    },
+    "architectural_risks": [],
+    "total_files": 20,
+    "source_files": 15,
+    "estimated_loc": 1800,
+    "code_lines": 0,
+    "comment_lines": 0,
+    "blank_lines": 0,
+    "languages": [],
+    "database_interactions": 1,
+    "confidence": 85
+  }
+}

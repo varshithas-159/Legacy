@@ -1,0 +1,32 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:47:57.769935+00:00",
+  "request_id": "e2e-langchain-test-001",
+  "project_name": "cobol-bank-demo-main",
+  "mappings": [
+    "map_Account",
+    "map_backend",
+    "map_database",
+    "map_frontend",
+    "map_BANKMAIN",
+    "map_SEEDDATA",
+    "map_BankApplication",
+    "map_DataSeeder",
+    "map_Account",
+    "map_tests/cobol-bank-demo-main\\bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+    "map_Customer",
+    "map_tests/cobol-bank-demo-main\\bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+    "map_Transaction",
+    "map_tests/cobol-bank-demo-main\\bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+    "map_bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+    "map_bank-modern/src/main/java/com/fnb/bank/controller/CustomerController.java",
+    "map_bank-modern/src/main/java/com/fnb/bank/controller/GlobalExceptionHandler.java",
+    "map_bank-modern/src/main/java/com/fnb/bank/repository/AccountRepository.java",
+    "map_bank-modern/src/main/java/com/fnb/bank/repository/CustomerRepository.java",
+    "map_bank-modern/src/main/java/com/fnb/bank/repository/TransactionRepository.java",
+    "map_bank-modern/src/main/java/com/fnb/bank/service/BankingService.java",
+    "map_bank-modern/src/test/java/com/fnb/bank/ApiTest.java",
+    "map_bank-modern/src/test/java/com/fnb/bank/BankingServiceTest.java"
+  ],
+  "total_mappings": 23
+}

@@ -1,0 +1,12 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:52:36.152209+00:00",
+  "request_id": "req-struts-001",
+  "layers": [
+    "ArchitectureLayer(layer_name='Presentation & Web Layer', description='Presentation & Web Layer components and verified modules', components=['ActionServlet', 'UserActionPath', 'UserAction'], technologies=['H2', 'H2 Database', 'JDBC / H2', 'JSP', 'Java', 'Struts', 'Struts 1.3'], responsibility='Manages responsibilities for Presentation & Web Layer', confidence=85)",
+    "ArchitectureLayer(layer_name='Business Logic & Services Layer', description='Business Logic & Services Layer components and verified modules', components=['UserService'], technologies=['H2', 'H2 Database', 'JDBC / H2', 'JSP', 'Java', 'Struts', 'Struts 1.3'], responsibility='Manages responsibilities for Business Logic & Services Layer', confidence=85)",
+    "ArchitectureLayer(layer_name='Data Access & Persistence Layer', description='Data Access & Persistence Layer components and verified modules', components=['UserDAO'], technologies=['H2', 'H2 Database', 'JDBC / H2', 'JSP', 'Java', 'Struts', 'Struts 1.3'], responsibility='Manages responsibilities for Data Access & Persistence Layer', confidence=85)",
+    "ArchitectureLayer(layer_name='Databases & Storage Layer', description='Databases & Storage Layer components and verified modules', components=['H2 Database 2.2.224'], technologies=['H2', 'H2 Database', 'JDBC / H2', 'JSP', 'Java', 'Struts', 'Struts 1.3'], responsibility='Manages responsibilities for Databases & Storage Layer', confidence=85)"
+  ],
+  "total_layers": 4
+}

@@ -1,0 +1,8 @@
+graph LR
+  df_entry["⚡ Input: action"]
+  df_comp_action["⚙️ Process: action"]
+  df_comp_ActionServlet["⚙️ Process: ActionServlet"]
+  df_comp_RegisterAction["⚙️ Process: RegisterAction"]
+  df_entry --> df_comp_action
+  df_comp_action --> df_comp_ActionServlet
+  df_comp_ActionServlet --> df_comp_RegisterAction

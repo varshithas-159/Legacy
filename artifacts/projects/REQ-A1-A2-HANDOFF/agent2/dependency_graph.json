@@ -1,0 +1,44 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:52:01.505730",
+  "request_id": "REQ-A1-A2-HANDOFF",
+  "nodes": [
+    {
+      "id": "src/controllers/user_controller.py",
+      "type": "file"
+    },
+    {
+      "id": "os",
+      "type": "module"
+    },
+    {
+      "id": "models.user",
+      "type": "module"
+    }
+  ],
+  "edges": [
+    {
+      "source_file": "src/controllers/user_controller.py",
+      "source_type": "file",
+      "target": "os",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 1: import os",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/controllers/user_controller.py",
+      "source_type": "file",
+      "target": "models.user",
+      "target_type": "module",
+      "relationship": "from_import",
+      "evidence": "Line 2: from_import models.user",
+      "confidence": 90
+    }
+  ],
+  "statistics": {
+    "total_nodes": 1,
+    "total_edges": 2,
+    "external_dependencies": 2
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:47:23.114260+00:00",
+  "request_id": "test-universal-asp.net-core",
+  "project_name": "cobolbankapp",
+  "target_stack": {
+    "backend": "ASP.NET Core",
+    "framework": "ASP.NET Core"
+  },
+  "directory_structure": {
+    "root": [
+      "requirements.txt",
+      "README.md",
+      ".env.example",
+      ".gitignore"
+    ],
+    "app": [
+      "main.py",
+      "config.py",
+      "api/",
+      "services/",
+      "models/",
+      "repositories/"
+    ],
+    "tests": [
+      "test_api.py",
+      "test_services.py",
+      "conftest.py"
+    ],
+    "database": [
+      "schema.sql"
+    ]
+  },
+  "components": []
+}

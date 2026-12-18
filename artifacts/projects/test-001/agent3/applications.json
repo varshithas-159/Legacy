@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:52:31.724404+00:00",
+  "request_id": "test-001",
+  "applications": [
+    {
+      "app_id": "Application(app_id='app_001', name='Test System', type='MONOLITH', purpose='Customer places a new order', technology_stack=['Python', 'Java', 'Spring Boot'], entry_points=['AuthAPI'], services=['AuthService', 'OrderService', 'auth.py', 'order.java'], databases=['PostgreSQL Database'], external_integrations=['PaymentGateway'], evidence=['Agent 1 technology profile', 'Agent 2 entry point analysis', 'Architecture model'], confidence=85)",
+      "name": "Application(app_id='app_001', name='Test System', type='MONOLITH', purpose='Customer places a new order', technology_stack=['Python', 'Java', 'Spring Boot'], entry_points=['AuthAPI'], services=['AuthService', 'OrderService', 'auth.py', 'order.java'], databases=['PostgreSQL Database'], external_integrations=['PaymentGateway'], evidence=['Agent 1 technology profile', 'Agent 2 entry point analysis', 'Architecture model'], confidence=85)",
+      "type": "unknown"
+    }
+  ],
+  "total_applications": 1
+}

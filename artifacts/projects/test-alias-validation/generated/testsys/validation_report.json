@@ -1,0 +1,71 @@
+{
+  "title": "Evidence-Based Verification & Behavioral Equivalence Report",
+  "domain": "CUSTOM_DOMAIN",
+  "static_contract_alignment": {
+    "status": "FAILED",
+    "score": 20.0,
+    "checks_passed": 1,
+    "checks_failed": 4,
+    "total_checks": 5
+  },
+  "live_behavioral_equivalence": {
+    "status": "UNVERIFIED",
+    "reason": "Source execution runtime unavailable for live dual-execution delta comparison",
+    "score": 0.0,
+    "dual_execution_performed": false
+  },
+  "static_contract_status": "FAILED",
+  "runtime_equivalence_status": "UNVERIFIED",
+  "runtime_limitation": "Source runtime environment unavailable for live dual-execution comparison",
+  "overall_status": "FAILED",
+  "static_alignment_score": 20.0,
+  "behavioral_equivalence_score": 0.0,
+  "checks_summary": {
+    "total_checks": 5,
+    "passed": 1,
+    "failed": 4,
+    "unverified": 1,
+    "static_alignment_percent": 20.0
+  },
+  "behavior_comparisons": [
+    {
+      "capability": "get_testsysrecord",
+      "legacy_specification": "FIND_TESTSYSRECORD: Retrieve TestSysRecord details by code",
+      "modernized_implementation": "/api/testsys_records/{code} (GET)",
+      "equivalence": "PRESERVED"
+    },
+    {
+      "capability": "list_testsys_records",
+      "legacy_specification": "LIST_TESTSYS_RECORDS: List all TestSysRecord records",
+      "modernized_implementation": "/api/testsys_records (GET)",
+      "equivalence": "PRESERVED"
+    },
+    {
+      "capability": "create_testsysrecord",
+      "legacy_specification": "CREATE_TESTSYSRECORD: Create a new TestSysRecord record",
+      "modernized_implementation": "/api/testsys_records (POST)",
+      "equivalence": "PRESERVED"
+    }
+  ],
+  "validation_approach": "EMPIRICAL_STATIC_ALIGNMENT_AND_RUNTIME_GATE",
+  "agent2_evidence_used": {
+    "has_api_inventory": true,
+    "has_database_interactions": true,
+    "has_call_graph": true
+  },
+  "traceability_coverage": {
+    "total_records": 1,
+    "coverage_percent": 100.0
+  },
+  "migration_completeness": {
+    "status": "FAILED",
+    "total_gaps": 4,
+    "has_unmapped": true,
+    "failures": [
+      "endpoint GET /api/testsys_records/{code} is not_migrated: Endpoint has no target route implementation",
+      "endpoint GET /api/testsys_records is not_migrated: Endpoint has no target route implementation",
+      "endpoint POST /api/testsys_records is not_migrated: Endpoint has no target route implementation",
+      "file Main.cbl is not_migrated: In-scope source file has no generated target component"
+    ]
+  }
+}

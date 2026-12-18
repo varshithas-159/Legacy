@@ -1,0 +1,31 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:42:10.644496+00:00",
+  "request_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+  "project_name": "1639f0c0-4f07-4c84-ac48-b607852ca66d",
+  "mappings": [
+    "map_Owner",
+    "map_backend",
+    "map_database",
+    "map_frontend",
+    "map_for",
+    "map_BaseEntity",
+    "map_NamedEntity",
+    "map_Person",
+    "map_Owner",
+    "map_OwnerController",
+    "map_Pet",
+    "map_PetController",
+    "map_PetType",
+    "map_Visit",
+    "map_VisitController",
+    "map_Specialty",
+    "map_C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/vet/Specialty.java",
+    "map_Vet",
+    "map_C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+    "map_src/main/java/org/springframework/samples/petclinic/system/CrashController.java",
+    "map_src/main/java/org/springframework/samples/petclinic/system/WelcomeController.java",
+    "map_src/main/java/org/springframework/samples/petclinic/vet/VetController.java"
+  ],
+  "total_mappings": 22
+}

@@ -1,0 +1,33 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:47:20.145191+00:00",
+  "request_id": "test-universal-express",
+  "project_name": "cobolbankapp",
+  "target_stack": {
+    "backend": "Express",
+    "framework": "Express"
+  },
+  "directory_structure": {
+    "root": [
+      "package.json",
+      "tsconfig.json",
+      "README.md",
+      ".env.example"
+    ],
+    "src": [
+      "app.ts",
+      "server.ts",
+      "routes/",
+      "controllers/",
+      "services/",
+      "models/"
+    ],
+    "tests": [
+      "app.test.ts"
+    ],
+    "database": [
+      "schema.sql"
+    ]
+  },
+  "components": []
+}

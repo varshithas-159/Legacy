@@ -1,0 +1,1253 @@
+[
+  {
+    "trace_id": "tr_0001",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": ".gitignore",
+    "component_id": "file:.gitignore",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "EXCLUDED_AUXILIARY",
+    "migration_status": "NOT_APPLICABLE",
+    "validation_status": "NOT_APPLICABLE",
+    "evidence": [
+      {
+        "type": "DISPOSITION_DOCUMENTED",
+        "reason": "Tool configuration; target project provides its own tooling config"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0002",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": "BANKMAIN.cbl",
+    "component_id": "file:BANKMAIN.cbl",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/main.py",
+      "main.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "REPLACED_BY_FRAMEWORK",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/main.py",
+          "main.py"
+        ],
+        "reason": "Legacy application entrypoint superseded by modern target framework entrypoint and bootstrap configuration"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0003",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": "Makefile",
+    "component_id": "file:Makefile",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "requirements.txt",
+      "Dockerfile",
+      "docker-compose.yml"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "REPLACED_BY_FRAMEWORK",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "requirements.txt",
+          "Dockerfile",
+          "docker-compose.yml"
+        ],
+        "reason": "Legacy build descriptor replaced by target build and dependency manifests"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0004",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": "README.md",
+    "component_id": "file:README.md",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "EXCLUDED_AUXILIARY",
+    "migration_status": "NOT_APPLICABLE",
+    "validation_status": "NOT_APPLICABLE",
+    "evidence": [
+      {
+        "type": "DISPOSITION_DOCUMENTED",
+        "reason": "Source documentation or console banner; modernized project provides updated documentation and instructions"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0005",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": "SEEDDATA.cbl",
+    "component_id": "file:SEEDDATA.cbl",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/models.py",
+      "app/schemas.py",
+      "app/repositories.py"
+    ],
+    "target_symbols": [
+      "SEEDDATA"
+    ],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_MANY",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/models.py",
+          "app/schemas.py",
+          "app/repositories.py"
+        ],
+        "matched_symbol": "SEEDDATA"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0006",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": "bank-modern/pom.xml",
+    "component_id": "file:bank-modern/pom.xml",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "requirements.txt",
+      "Dockerfile",
+      "docker-compose.yml"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "REPLACED_BY_FRAMEWORK",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "requirements.txt",
+          "Dockerfile",
+          "docker-compose.yml"
+        ],
+        "reason": "Legacy build descriptor replaced by target build and dependency manifests"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0007",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": "bank-modern/src/main/java/com/fnb/bank/BankApplication.java",
+    "component_id": "file:bank-modern/src/main/java/com/fnb/bank/BankApplication.java",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/main.py",
+      "main.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "REPLACED_BY_FRAMEWORK",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/main.py",
+          "main.py"
+        ],
+        "reason": "Legacy application entrypoint superseded by modern target framework entrypoint and bootstrap configuration"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0008",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": "bank-modern/src/main/java/com/fnb/bank/DataSeeder.java",
+    "component_id": "file:bank-modern/src/main/java/com/fnb/bank/DataSeeder.java",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/models.py",
+      "docker-compose.yml",
+      "database/schema.sql"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "REPLACED_BY_FRAMEWORK",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/models.py",
+          "docker-compose.yml",
+          "database/schema.sql"
+        ],
+        "reason": "Legacy database schema and initialization scripts migrated to modern ORM models, migrations, and container services"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0009",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": "bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+    "component_id": "file:bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/services.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/services.py"
+        ],
+        "reason": null
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0010",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": "bank-modern/src/main/java/com/fnb/bank/controller/CustomerController.java",
+    "component_id": "file:bank-modern/src/main/java/com/fnb/bank/controller/CustomerController.java",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/services.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/services.py"
+        ],
+        "reason": null
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0011",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": "bank-modern/src/main/java/com/fnb/bank/controller/GlobalExceptionHandler.java",
+    "component_id": "file:bank-modern/src/main/java/com/fnb/bank/controller/GlobalExceptionHandler.java",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/services.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/services.py"
+        ],
+        "reason": null
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0012",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+    "component_id": "file:bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/models.py",
+      "app/schemas.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "MANY_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/models.py",
+          "app/schemas.py"
+        ],
+        "reason": "Legacy domain entity and DTO structure migrated to modern target ORM models and serializers"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0013",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+    "component_id": "file:bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/models.py",
+      "app/schemas.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "MANY_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/models.py",
+          "app/schemas.py"
+        ],
+        "reason": "Legacy domain entity and DTO structure migrated to modern target ORM models and serializers"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0014",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+    "component_id": "file:bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/models.py",
+      "app/schemas.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "MANY_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/models.py",
+          "app/schemas.py"
+        ],
+        "reason": "Legacy domain entity and DTO structure migrated to modern target ORM models and serializers"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0015",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": "bank-modern/src/main/java/com/fnb/bank/repository/AccountRepository.java",
+    "component_id": "file:bank-modern/src/main/java/com/fnb/bank/repository/AccountRepository.java",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/services.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/services.py"
+        ],
+        "reason": null
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0016",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": "bank-modern/src/main/java/com/fnb/bank/repository/CustomerRepository.java",
+    "component_id": "file:bank-modern/src/main/java/com/fnb/bank/repository/CustomerRepository.java",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/services.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/services.py"
+        ],
+        "reason": null
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0017",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": "bank-modern/src/main/java/com/fnb/bank/repository/TransactionRepository.java",
+    "component_id": "file:bank-modern/src/main/java/com/fnb/bank/repository/TransactionRepository.java",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/services.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/services.py"
+        ],
+        "reason": null
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0018",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": "bank-modern/src/main/java/com/fnb/bank/service/BankingService.java",
+    "component_id": "file:bank-modern/src/main/java/com/fnb/bank/service/BankingService.java",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/services.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/services.py"
+        ],
+        "reason": null
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0019",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": "bank-modern/src/main/resources/application.properties",
+    "component_id": "file:bank-modern/src/main/resources/application.properties",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/config.py",
+      "app/main.py",
+      "main.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "REPLACED_BY_FRAMEWORK",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/config.py",
+          "app/main.py",
+          "main.py"
+        ],
+        "reason": "Legacy application server and deployment configuration replaced by target modern framework settings and container configurations"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0020",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": "bank-modern/src/test/java/com/fnb/bank/ApiTest.java",
+    "component_id": "file:bank-modern/src/test/java/com/fnb/bank/ApiTest.java",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/services.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/services.py"
+        ],
+        "reason": null
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0021",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": "bank-modern/src/test/java/com/fnb/bank/BankingServiceTest.java",
+    "component_id": "file:bank-modern/src/test/java/com/fnb/bank/BankingServiceTest.java",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/services.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/services.py"
+        ],
+        "reason": null
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0022",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": "test.sh",
+    "component_id": "file:test.sh",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "Dockerfile",
+      "docker-compose.yml",
+      ".env.example"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "REPLACED_BY_FRAMEWORK",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "Dockerfile",
+          "docker-compose.yml",
+          ".env.example"
+        ],
+        "reason": "Legacy shell and container launch script superseded by target container topology"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0023",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": "/api/accounts/{acctNum}",
+    "component_id": "endpoint:GET:/api/accounts/{acctNum}",
+    "component_type": "ENDPOINT",
+    "original_responsibility": "API Route: GET /api/accounts/{acctNum}",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/routers/actions.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [
+      "GET /api/accounts/{acctNum}"
+    ],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/routers/actions.py"
+        ],
+        "matched_pattern": "/api/accounts/{acctNum}"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0024",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": "/api/accounts/customer/{cifId}",
+    "component_id": "endpoint:GET:/api/accounts/customer/{cifId}",
+    "component_type": "ENDPOINT",
+    "original_responsibility": "API Route: GET /api/accounts/customer/{cifId}",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/routers/actions.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [
+      "GET /api/accounts/customer/{cifId}"
+    ],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/routers/actions.py"
+        ],
+        "matched_pattern": "/api/accounts/customer/{cifId}"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0025",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": "/api/accounts/{acctNum}/transactions",
+    "component_id": "endpoint:GET:/api/accounts/{acctNum}/transactions",
+    "component_type": "ENDPOINT",
+    "original_responsibility": "API Route: GET /api/accounts/{acctNum}/transactions",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/routers/actions.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [
+      "GET /api/accounts/{acctNum}/transactions"
+    ],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/routers/actions.py"
+        ],
+        "matched_pattern": "/api/accounts/{acctNum}/transactions"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0026",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": "/api/accounts/{acctNum}/deposit",
+    "component_id": "endpoint:POST:/api/accounts/{acctNum}/deposit",
+    "component_type": "ENDPOINT",
+    "original_responsibility": "API Route: POST /api/accounts/{acctNum}/deposit",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/routers/actions.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [
+      "POST /api/accounts/{acctNum}/deposit"
+    ],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/routers/actions.py"
+        ],
+        "matched_pattern": "/api/accounts/{acctNum}/deposit"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0027",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": "/api/accounts/{acctNum}/withdraw",
+    "component_id": "endpoint:POST:/api/accounts/{acctNum}/withdraw",
+    "component_type": "ENDPOINT",
+    "original_responsibility": "API Route: POST /api/accounts/{acctNum}/withdraw",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/routers/actions.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [
+      "POST /api/accounts/{acctNum}/withdraw"
+    ],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/routers/actions.py"
+        ],
+        "matched_pattern": "/api/accounts/{acctNum}/withdraw"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0028",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": "/api/accounts/transfer",
+    "component_id": "endpoint:POST:/api/accounts/transfer",
+    "component_type": "ENDPOINT",
+    "original_responsibility": "API Route: POST /api/accounts/transfer",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/routers/actions.py",
+      "tests/test_api.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [
+      "POST /api/accounts/transfer"
+    ],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/routers/actions.py",
+          "tests/test_api.py"
+        ],
+        "matched_pattern": "/api/accounts/transfer"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0029",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": "/api/accounts/batch/monthly-fees",
+    "component_id": "endpoint:POST:/api/accounts/batch/monthly-fees",
+    "component_type": "ENDPOINT",
+    "original_responsibility": "API Route: POST /api/accounts/batch/monthly-fees",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/routers/actions.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [
+      "POST /api/accounts/batch/monthly-fees"
+    ],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/routers/actions.py"
+        ],
+        "matched_pattern": "/api/accounts/batch/monthly-fees"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0030",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": "/api/customers/{cifId}",
+    "component_id": "endpoint:GET:/api/customers/{cifId}",
+    "component_type": "ENDPOINT",
+    "original_responsibility": "API Route: GET /api/customers/{cifId}",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/routers/actions.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [
+      "GET /api/customers/{cifId}"
+    ],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/routers/actions.py"
+        ],
+        "matched_pattern": "/api/customers/{cifId}"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0031",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": "C:/Users/admin/Downloads/Legacy_final/tests/cobol-bank-demo-main/bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+    "component_id": "entity:Account",
+    "component_type": "DATA_MODEL",
+    "original_responsibility": "Data entity and persistence model: Account",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/models.py"
+    ],
+    "target_symbols": [
+      "Account"
+    ],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/models.py"
+        ],
+        "entity": "Account"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0032",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": "C:/Users/admin/Downloads/Legacy_final/tests/cobol-bank-demo-main/bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+    "component_id": "entity:Customer",
+    "component_type": "DATA_MODEL",
+    "original_responsibility": "Data entity and persistence model: Customer",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/models.py"
+    ],
+    "target_symbols": [
+      "Customer"
+    ],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/models.py"
+        ],
+        "entity": "Customer"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0033",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": "C:/Users/admin/Downloads/Legacy_final/tests/cobol-bank-demo-main/bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+    "component_id": "entity:Transaction",
+    "component_type": "DATA_MODEL",
+    "original_responsibility": "Data entity and persistence model: Transaction",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/models.py"
+    ],
+    "target_symbols": [
+      "Transaction"
+    ],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/models.py"
+        ],
+        "entity": "Transaction"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0034",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": "",
+    "component_id": "rule:RULE-001",
+    "component_type": "BUSINESS_RULE",
+    "original_responsibility": "Workflow Rule in DataSeeder.java",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/services.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "MANY_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/services.py"
+        ],
+        "rule_id": "RULE-001",
+        "description": "Workflow Rule in DataSeeder.java"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0035",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": "",
+    "component_id": "rule:RULE-002",
+    "component_type": "BUSINESS_RULE",
+    "original_responsibility": "Workflow Rule in DataSeeder.java",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/services.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "MANY_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/services.py"
+        ],
+        "rule_id": "RULE-002",
+        "description": "Workflow Rule in DataSeeder.java"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0036",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": "",
+    "component_id": "rule:RULE-003",
+    "component_type": "BUSINESS_RULE",
+    "original_responsibility": "Workflow Rule in DataSeeder.java",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/services.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "MANY_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/services.py"
+        ],
+        "rule_id": "RULE-003",
+        "description": "Workflow Rule in DataSeeder.java"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0037",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": "",
+    "component_id": "rule:RULE-004",
+    "component_type": "BUSINESS_RULE",
+    "original_responsibility": "Fee Calculation in AccountController.java",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/services.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "MANY_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/services.py"
+        ],
+        "rule_id": "RULE-004",
+        "description": "Fee Calculation in AccountController.java"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0038",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": "",
+    "component_id": "rule:RULE-005",
+    "component_type": "BUSINESS_RULE",
+    "original_responsibility": "Workflow Rule in BankingService.java",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/services.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "MANY_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/services.py"
+        ],
+        "rule_id": "RULE-005",
+        "description": "Workflow Rule in BankingService.java"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0039",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": "",
+    "component_id": "rule:RULE-006",
+    "component_type": "BUSINESS_RULE",
+    "original_responsibility": "Workflow Rule in BankingService.java",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/services.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "MANY_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/services.py"
+        ],
+        "rule_id": "RULE-006",
+        "description": "Workflow Rule in BankingService.java"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0040",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": "",
+    "component_id": "rule:RULE-007",
+    "component_type": "BUSINESS_RULE",
+    "original_responsibility": "Validation Guard in BankingService.java",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/services.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "MANY_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/services.py"
+        ],
+        "rule_id": "RULE-007",
+        "description": "Validation Guard in BankingService.java"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0041",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": "",
+    "component_id": "rule:RULE-008",
+    "component_type": "BUSINESS_RULE",
+    "original_responsibility": "Workflow Rule in BankingService.java",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/services.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "MANY_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/services.py"
+        ],
+        "rule_id": "RULE-008",
+        "description": "Workflow Rule in BankingService.java"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0042",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": "",
+    "component_id": "rule:RULE-009",
+    "component_type": "BUSINESS_RULE",
+    "original_responsibility": "Validation Guard in BankingService.java",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/services.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "MANY_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/services.py"
+        ],
+        "rule_id": "RULE-009",
+        "description": "Validation Guard in BankingService.java"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0043",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": "",
+    "component_id": "rule:RULE-010",
+    "component_type": "BUSINESS_RULE",
+    "original_responsibility": "Workflow Rule in BankingService.java",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/services.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "MANY_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/services.py"
+        ],
+        "rule_id": "RULE-010",
+        "description": "Workflow Rule in BankingService.java"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0044",
+    "source_repo_id": "req-cobol-e2e-fastapi",
+    "source_path": "",
+    "component_id": "rule:RULE-011",
+    "component_type": "BUSINESS_RULE",
+    "original_responsibility": "Workflow Rule in BankingService.java",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/services.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "MANY_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/services.py"
+        ],
+        "rule_id": "RULE-011",
+        "description": "Workflow Rule in BankingService.java"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  }
+]

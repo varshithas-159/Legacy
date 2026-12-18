@@ -1,0 +1,157 @@
+[
+  {
+    "trace_id": "tr_0001",
+    "source_repo_id": "req-cobol-to-django",
+    "source_path": "ACCOUNT.cbl",
+    "component_id": "file:ACCOUNT.cbl",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Python/Django",
+    "target_artifacts": [
+      "app/models.py",
+      "app/views.py",
+      "app/serializers.py"
+    ],
+    "target_symbols": [
+      "ACCOUNT"
+    ],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_MANY",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/models.py",
+          "app/views.py",
+          "app/serializers.py"
+        ],
+        "matched_symbol": "ACCOUNT"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0002",
+    "source_repo_id": "req-cobol-to-django",
+    "source_path": "/api/v1/accounts/calculate-interest",
+    "component_id": "endpoint:POST:/api/v1/accounts/calculate-interest",
+    "component_type": "ENDPOINT",
+    "original_responsibility": "API Route: POST /api/v1/accounts/calculate-interest",
+    "target_technology": "Python/Django",
+    "target_artifacts": [
+      "app/views.py",
+      "app/urls.py",
+      "tests/test_api.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [
+      "POST /api/v1/accounts/calculate-interest"
+    ],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/views.py",
+          "app/urls.py",
+          "tests/test_api.py"
+        ],
+        "matched_pattern": "/api/v1/accounts/calculate-interest"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0003",
+    "source_repo_id": "req-cobol-to-django",
+    "source_path": "/api/v1/accounts/post-transaction",
+    "component_id": "endpoint:POST:/api/v1/accounts/post-transaction",
+    "component_type": "ENDPOINT",
+    "original_responsibility": "API Route: POST /api/v1/accounts/post-transaction",
+    "target_technology": "Python/Django",
+    "target_artifacts": [
+      "app/views.py",
+      "app/urls.py",
+      "tests/test_api.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [
+      "POST /api/v1/accounts/post-transaction"
+    ],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/views.py",
+          "app/urls.py",
+          "tests/test_api.py"
+        ],
+        "matched_pattern": "/api/v1/accounts/post-transaction"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0004",
+    "source_repo_id": "req-cobol-to-django",
+    "source_path": "ACCOUNT.cbl",
+    "component_id": "rule:BR_COBOL_001",
+    "component_type": "BUSINESS_RULE",
+    "original_responsibility": "Calculate daily compounded interest for active accounts with balance > 0",
+    "target_technology": "Python/Django",
+    "target_artifacts": [
+      "app/services.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "MANY_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/services.py"
+        ],
+        "rule_id": "BR_COBOL_001",
+        "description": "Calculate daily compounded interest for active accounts with balance > 0"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0005",
+    "source_repo_id": "req-cobol-to-django",
+    "source_path": "TRANSACT.cbl",
+    "component_id": "rule:BR_COBOL_002",
+    "component_type": "BUSINESS_RULE",
+    "original_responsibility": "Apply overdraft charge when balance falls below threshold",
+    "target_technology": "Python/Django",
+    "target_artifacts": [
+      "app/services.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "MANY_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/services.py"
+        ],
+        "rule_id": "BR_COBOL_002",
+        "description": "Apply overdraft charge when balance falls below threshold"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  }
+]

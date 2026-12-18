@@ -1,0 +1,11 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:48:01.659499+00:00",
+  "request_id": "e2e-reject-routing-001",
+  "layers": [
+    "ArchitectureLayer(layer_name='Presentation & Web Layer', description='Presentation & Web Layer components and verified modules', components=['BANKMAIN', 'SEEDDATA', 'BankApplication'], technologies=['COBOL', 'H2', 'Java', 'Make', 'Markdown', 'Properties / Config', 'Shell Script', 'Spring Boot', 'XML', 'make'], responsibility='Manages responsibilities for Presentation & Web Layer', confidence=85)",
+    "ArchitectureLayer(layer_name='Business Logic & Services Layer', description='Business Logic & Services Layer components and verified modules', components=['BANKMAIN', 'SEEDDATA', 'BankApplication', 'DataSeeder'], technologies=['COBOL', 'H2', 'Java', 'Make', 'Markdown', 'Properties / Config', 'Shell Script', 'Spring Boot', 'XML', 'make'], responsibility='Manages responsibilities for Business Logic & Services Layer', confidence=85)",
+    "ArchitectureLayer(layer_name='Databases & Storage Layer', description='Databases & Storage Layer components and verified modules', components=['H2 Database'], technologies=['COBOL', 'H2', 'Java', 'Make', 'Markdown', 'Properties / Config', 'Shell Script', 'Spring Boot', 'XML', 'make'], responsibility='Manages responsibilities for Databases & Storage Layer', confidence=85)"
+  ],
+  "total_layers": 3
+}

@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:52:37.662859+00:00",
+  "request_id": "run-flask-001",
+  "applications": [
+    {
+      "app_id": "Application(app_id='app_001', name='FlaskInventoryApp', type='MONOLITH', purpose='Legacy application system', technology_stack=['SQLite', 'Python', 'Flask'], entry_points=['FlaskWSGIApp'], services=['InventoryRoutes', 'InventoryService', 'ProductRepository', 'FlaskWSGIApp'], databases=['SQLite Database'], external_integrations=[], evidence=['Agent 1 technology profile', 'Agent 2 entry point analysis', 'Architecture model'], confidence=85)",
+      "name": "Application(app_id='app_001', name='FlaskInventoryApp', type='MONOLITH', purpose='Legacy application system', technology_stack=['SQLite', 'Python', 'Flask'], entry_points=['FlaskWSGIApp'], services=['InventoryRoutes', 'InventoryService', 'ProductRepository', 'FlaskWSGIApp'], databases=['SQLite Database'], external_integrations=[], evidence=['Agent 1 technology profile', 'Agent 2 entry point analysis', 'Architecture model'], confidence=85)",
+      "type": "unknown"
+    }
+  ],
+  "total_applications": 1
+}

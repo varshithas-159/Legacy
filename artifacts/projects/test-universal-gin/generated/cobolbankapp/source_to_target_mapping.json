@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:47:26.066423+00:00",
+  "request_id": "test-universal-gin",
+  "project_name": "cobolbankapp",
+  "mappings": [
+    "map_4100_DEPOSIT",
+    "map_4200_WITHDRAW",
+    "map_4300_TRANSFER",
+    "map_4400_BATCH_FEES",
+    "map_CUST_REC",
+    "map_ACCT_REC",
+    "map_TXN_REC",
+    "map_0000_MAIN"
+  ],
+  "total_mappings": 8
+}

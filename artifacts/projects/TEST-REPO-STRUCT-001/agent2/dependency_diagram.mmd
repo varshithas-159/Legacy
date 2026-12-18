@@ -1,0 +1,16 @@
+graph LR
+    N0["Application"]
+    N1["ApplicationTest"]
+    N2["App"]
+    N3["org.junit.Test"]
+    N4["org.springframework.boot.SpringApplication"]
+    N5["org.springframework.boot.autoconfigure.SpringBootApplication"]
+    N6["react"]
+    N7["setup.py"]
+    N8["setuptools"]
+    N7 -->|from_import| N8
+    N7 -->|from_import| N8
+    N0 -->|import| N4
+    N0 -->|import| N5
+    N1 -->|import| N3
+    N2 -->|import| N6

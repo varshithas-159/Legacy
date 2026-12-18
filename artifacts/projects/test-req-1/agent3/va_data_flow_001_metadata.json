@@ -1,0 +1,14 @@
+{
+  "artifact_id": "va_data_flow_001",
+  "type": "VisualArtifactType.DATA_FLOW",
+  "format": "MERMAID",
+  "title": "JavaEE Legacy App \u2014 System Data Flow",
+  "description": "Data movement through verified entry points, processing components, and persistence stores",
+  "scope": "VisualArtifactScope.SYSTEM",
+  "confidence": 60,
+  "nodes_count": 4,
+  "edges_count": 3,
+  "generated_at": "2026-12-04T08:48:43.481383+00:00",
+  "request_id": "test-req-1",
+  "architecture_model": null
+}

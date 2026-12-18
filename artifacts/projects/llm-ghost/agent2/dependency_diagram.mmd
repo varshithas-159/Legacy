@@ -1,0 +1,12 @@
+graph LR
+    N0["SYSTEM"]
+    N1["PAYROLL"]
+    N2["child_process"]
+    N3["os"]
+    N4["auth"]
+    N5["client"]
+    N6["yaml"]
+    N1 -->|call| N0
+    N4 -->|import| N3
+    N4 -->|import| N6
+    N5 -->|require| N2

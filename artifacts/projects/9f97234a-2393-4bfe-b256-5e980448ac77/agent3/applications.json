@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:45:00.794885+00:00",
+  "request_id": "9f97234a-2393-4bfe-b256-5e980448ac77",
+  "applications": [
+    {
+      "app_id": "Application(app_id='app_001', name='Legacy software project tmp3mncggyg cont', type='MONOLITH', purpose='Legacy application system', technology_stack=['Python', 'python'], entry_points=[], services=[], databases=[], external_integrations=[], evidence=['Agent 1 technology profile', 'Agent 2 entry point analysis', 'Architecture model'], confidence=85)",
+      "name": "Application(app_id='app_001', name='Legacy software project tmp3mncggyg cont', type='MONOLITH', purpose='Legacy application system', technology_stack=['Python', 'python'], entry_points=[], services=[], databases=[], external_integrations=[], evidence=['Agent 1 technology profile', 'Agent 2 entry point analysis', 'Architecture model'], confidence=85)",
+      "type": "unknown"
+    }
+  ],
+  "total_applications": 1
+}

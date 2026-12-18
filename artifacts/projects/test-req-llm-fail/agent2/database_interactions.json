@@ -1,0 +1,52 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:52:24.660170",
+  "request_id": "test-req-llm-fail",
+  "interactions": [
+    {
+      "file_path": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_llm_failure_preserves_det1\\synthetic_legacy_repo\\src_java\\LoginAction.java",
+      "line_number": 4,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "JDBC",
+      "table_name": null,
+      "evidence": "import java.sql.Statement;",
+      "confidence": 60
+    },
+    {
+      "file_path": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_llm_failure_preserves_det1\\synthetic_legacy_repo\\src_java\\LoginAction.java",
+      "line_number": 13,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "JDBC",
+      "table_name": null,
+      "evidence": "Statement stmt = conn.createStatement();",
+      "confidence": 60
+    },
+    {
+      "file_path": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_llm_failure_preserves_det1\\synthetic_legacy_repo\\src_java\\LoginAction.java",
+      "line_number": 14,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "SQL_EXECUTION",
+      "table_name": null,
+      "evidence": "stmt.executeQuery(\"SELECT * FROM accounts WHERE id = '\" + user + \"'\");",
+      "confidence": 60
+    },
+    {
+      "file_path": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_llm_failure_preserves_det1\\synthetic_legacy_repo\\src_py\\auth_service.py",
+      "line_number": 13,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "SQL",
+      "table_name": "users",
+      "evidence": "query = \"SELECT * FROM users WHERE name = '\" + username + \"'\"",
+      "confidence": 70
+    }
+  ],
+  "statistics": {
+    "total_interactions": 4,
+    "operation_types": {
+      "JDBC": 2,
+      "SQL_EXECUTION": 1,
+      "SQL": 1
+    },
+    "affected_tables": 1
+  }
+}

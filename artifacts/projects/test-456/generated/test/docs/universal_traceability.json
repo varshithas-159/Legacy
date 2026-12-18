@@ -1,0 +1,30 @@
+[
+  {
+    "trace_id": "tr_0001",
+    "source_repo_id": "test-456",
+    "source_path": "",
+    "component_id": "rule:BR-INF-01",
+    "component_type": "BUSINESS_RULE",
+    "original_responsibility": "Process orders",
+    "target_technology": "Python",
+    "target_artifacts": [
+      "app/services.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "MANY_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/services.py"
+        ],
+        "rule_id": "BR-INF-01",
+        "description": "Process orders"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  }
+]

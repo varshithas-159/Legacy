@@ -1,0 +1,12 @@
+{
+  "request_id": "test-001",
+  "status": "PARTIAL",
+  "summary": "Analysis in progress",
+  "overall_confidence": 88,
+  "visual_artifacts_count": 4,
+  "documentation_artifacts_count": 4,
+  "applications_count": 1,
+  "components_count": 4,
+  "services_count": 1,
+  "generated_at": "2026-12-04T08:52:31.737976+00:00"
+}

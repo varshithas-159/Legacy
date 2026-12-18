@@ -1,0 +1,39 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:46:40.430449",
+  "request_id": "2eb1ae96-9aeb-4c5f-8ea6-2ecdd7392fad",
+  "nodes": [
+    {
+      "id": "main",
+      "type": "function",
+      "file": "C:\\Users\\admin\\AppData\\Local\\Temp\\tmpc_qr2eiv\\main.py"
+    },
+    {
+      "id": "print",
+      "type": "function",
+      "file": null
+    }
+  ],
+  "edges": [
+    {
+      "caller": "main",
+      "caller_file": "C:\\Users\\admin\\AppData\\Local\\Temp\\tmpc_qr2eiv\\main.py",
+      "callee": "print",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 2,
+      "evidence": "Line 2: call to print"
+    }
+  ],
+  "entry_points": [
+    {
+      "caller": "main",
+      "caller_file": "C:\\Users\\admin\\AppData\\Local\\Temp\\tmpc_qr2eiv\\main.py",
+      "callee": "print",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 2,
+      "evidence": "Line 2: call to print"
+    }
+  ]
+}

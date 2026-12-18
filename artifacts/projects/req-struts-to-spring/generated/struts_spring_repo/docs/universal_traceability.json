@@ -1,0 +1,157 @@
+[
+  {
+    "trace_id": "tr_0001",
+    "source_repo_id": "req-struts-to-spring",
+    "source_path": "AccountAction.java",
+    "component_id": "file:AccountAction.java",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Java/Spring Boot",
+    "target_artifacts": [
+      "src/main/resources/application.properties",
+      "src/main/java/com/example/entity/Transfers.java",
+      "src/main/java/com/example/entity/Accounts.java"
+    ],
+    "target_symbols": [
+      "AccountAction"
+    ],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_MANY",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "src/main/resources/application.properties",
+          "src/main/java/com/example/entity/Transfers.java",
+          "src/main/java/com/example/entity/Accounts.java"
+        ],
+        "matched_symbol": "AccountAction"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0002",
+    "source_repo_id": "req-struts-to-spring",
+    "source_path": "/account/transfer",
+    "component_id": "endpoint:POST:/account/transfer",
+    "component_type": "ENDPOINT",
+    "original_responsibility": "API Route: POST /account/transfer",
+    "target_technology": "Java/Spring Boot",
+    "target_artifacts": [
+      "src/main/java/com/example/controller/ApiController.java"
+    ],
+    "target_symbols": [],
+    "target_routes": [
+      "POST /account/transfer"
+    ],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "src/main/java/com/example/controller/ApiController.java"
+        ],
+        "matched_pattern": "/account/transfer"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0003",
+    "source_repo_id": "req-struts-to-spring",
+    "source_path": "/account/balance",
+    "component_id": "endpoint:GET:/account/balance",
+    "component_type": "ENDPOINT",
+    "original_responsibility": "API Route: GET /account/balance",
+    "target_technology": "Java/Spring Boot",
+    "target_artifacts": [
+      "src/main/java/com/example/controller/ApiController.java"
+    ],
+    "target_symbols": [],
+    "target_routes": [
+      "GET /account/balance"
+    ],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "src/main/java/com/example/controller/ApiController.java"
+        ],
+        "matched_pattern": "/account/balance"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0004",
+    "source_repo_id": "req-struts-to-spring",
+    "source_path": "AccountService.java",
+    "component_id": "rule:BR_STRUTS_001",
+    "component_type": "BUSINESS_RULE",
+    "original_responsibility": "Ensure transfer amount does not exceed daily limit and source has sufficient balance",
+    "target_technology": "Java/Spring Boot",
+    "target_artifacts": [
+      "src/main/java/com/example/service/TransfersService.java",
+      "src/main/java/com/example/service/AccountsService.java",
+      "src/main/java/com/example/service/ModernizedapprecordService.java"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_MANY",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "src/main/java/com/example/service/TransfersService.java",
+          "src/main/java/com/example/service/AccountsService.java",
+          "src/main/java/com/example/service/ModernizedapprecordService.java"
+        ],
+        "rule_id": "BR_STRUTS_001",
+        "description": "Ensure transfer amount does not exceed daily limit and source has sufficient balance"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0005",
+    "source_repo_id": "req-struts-to-spring",
+    "source_path": "AccountService.java",
+    "component_id": "rule:BR_STRUTS_002",
+    "component_type": "BUSINESS_RULE",
+    "original_responsibility": "Validate account status is ACTIVE before executing any debit",
+    "target_technology": "Java/Spring Boot",
+    "target_artifacts": [
+      "src/main/java/com/example/service/TransfersService.java",
+      "src/main/java/com/example/service/AccountsService.java",
+      "src/main/java/com/example/service/ModernizedapprecordService.java"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_MANY",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "src/main/java/com/example/service/TransfersService.java",
+          "src/main/java/com/example/service/AccountsService.java",
+          "src/main/java/com/example/service/ModernizedapprecordService.java"
+        ],
+        "rule_id": "BR_STRUTS_002",
+        "description": "Validate account status is ACTIVE before executing any debit"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  }
+]

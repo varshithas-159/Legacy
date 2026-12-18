@@ -1,0 +1,667 @@
+[
+  {
+    "item_id": "file:.gitignore",
+    "component_type": "FILE",
+    "source_path": ".gitignore",
+    "name": ".gitignore",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": false,
+    "is_auxiliary": true,
+    "auxiliary_disposition": "Tool configuration; target project provides its own tooling config",
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:BANKMAIN.cbl",
+    "component_type": "FILE",
+    "source_path": "BANKMAIN.cbl",
+    "name": "BANKMAIN.cbl",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:Makefile",
+    "component_type": "FILE",
+    "source_path": "Makefile",
+    "name": "Makefile",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:README.md",
+    "component_type": "FILE",
+    "source_path": "README.md",
+    "name": "README.md",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": false,
+    "is_auxiliary": true,
+    "auxiliary_disposition": "Source documentation or console banner; modernized project provides updated documentation and instructions",
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:SEEDDATA.cbl",
+    "component_type": "FILE",
+    "source_path": "SEEDDATA.cbl",
+    "name": "SEEDDATA.cbl",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:bank-modern/pom.xml",
+    "component_type": "FILE",
+    "source_path": "bank-modern/pom.xml",
+    "name": "pom.xml",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:bank-modern/src/main/java/com/fnb/bank/BankApplication.java",
+    "component_type": "FILE",
+    "source_path": "bank-modern/src/main/java/com/fnb/bank/BankApplication.java",
+    "name": "BankApplication.java",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:bank-modern/src/main/java/com/fnb/bank/DataSeeder.java",
+    "component_type": "FILE",
+    "source_path": "bank-modern/src/main/java/com/fnb/bank/DataSeeder.java",
+    "name": "DataSeeder.java",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+    "component_type": "FILE",
+    "source_path": "bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+    "name": "AccountController.java",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:bank-modern/src/main/java/com/fnb/bank/controller/CustomerController.java",
+    "component_type": "FILE",
+    "source_path": "bank-modern/src/main/java/com/fnb/bank/controller/CustomerController.java",
+    "name": "CustomerController.java",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:bank-modern/src/main/java/com/fnb/bank/controller/GlobalExceptionHandler.java",
+    "component_type": "FILE",
+    "source_path": "bank-modern/src/main/java/com/fnb/bank/controller/GlobalExceptionHandler.java",
+    "name": "GlobalExceptionHandler.java",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+    "component_type": "FILE",
+    "source_path": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+    "name": "Account.java",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+    "component_type": "FILE",
+    "source_path": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+    "name": "Customer.java",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+    "component_type": "FILE",
+    "source_path": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+    "name": "Transaction.java",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:bank-modern/src/main/java/com/fnb/bank/repository/AccountRepository.java",
+    "component_type": "FILE",
+    "source_path": "bank-modern/src/main/java/com/fnb/bank/repository/AccountRepository.java",
+    "name": "AccountRepository.java",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:bank-modern/src/main/java/com/fnb/bank/repository/CustomerRepository.java",
+    "component_type": "FILE",
+    "source_path": "bank-modern/src/main/java/com/fnb/bank/repository/CustomerRepository.java",
+    "name": "CustomerRepository.java",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:bank-modern/src/main/java/com/fnb/bank/repository/TransactionRepository.java",
+    "component_type": "FILE",
+    "source_path": "bank-modern/src/main/java/com/fnb/bank/repository/TransactionRepository.java",
+    "name": "TransactionRepository.java",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:bank-modern/src/main/java/com/fnb/bank/service/BankingService.java",
+    "component_type": "FILE",
+    "source_path": "bank-modern/src/main/java/com/fnb/bank/service/BankingService.java",
+    "name": "BankingService.java",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:bank-modern/src/main/resources/application.properties",
+    "component_type": "FILE",
+    "source_path": "bank-modern/src/main/resources/application.properties",
+    "name": "application.properties",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:bank-modern/src/test/java/com/fnb/bank/ApiTest.java",
+    "component_type": "FILE",
+    "source_path": "bank-modern/src/test/java/com/fnb/bank/ApiTest.java",
+    "name": "ApiTest.java",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:bank-modern/src/test/java/com/fnb/bank/BankingServiceTest.java",
+    "component_type": "FILE",
+    "source_path": "bank-modern/src/test/java/com/fnb/bank/BankingServiceTest.java",
+    "name": "BankingServiceTest.java",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:test.sh",
+    "component_type": "FILE",
+    "source_path": "test.sh",
+    "name": "test.sh",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "endpoint:GET:/api/accounts/{acctNum}",
+    "component_type": "ENDPOINT",
+    "source_path": "/api/accounts/{acctNum}",
+    "name": "GET /api/accounts/{acctNum}",
+    "responsibility": "API Route: GET /api/accounts/{acctNum}",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "method": "GET",
+      "path": "/api/accounts/{acctNum}",
+      "response_kind": "json"
+    }
+  },
+  {
+    "item_id": "endpoint:GET:/api/accounts/customer/{cifId}",
+    "component_type": "ENDPOINT",
+    "source_path": "/api/accounts/customer/{cifId}",
+    "name": "GET /api/accounts/customer/{cifId}",
+    "responsibility": "API Route: GET /api/accounts/customer/{cifId}",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "method": "GET",
+      "path": "/api/accounts/customer/{cifId}",
+      "response_kind": "json"
+    }
+  },
+  {
+    "item_id": "endpoint:GET:/api/accounts/{acctNum}/transactions",
+    "component_type": "ENDPOINT",
+    "source_path": "/api/accounts/{acctNum}/transactions",
+    "name": "GET /api/accounts/{acctNum}/transactions",
+    "responsibility": "API Route: GET /api/accounts/{acctNum}/transactions",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "method": "GET",
+      "path": "/api/accounts/{acctNum}/transactions",
+      "response_kind": "json"
+    }
+  },
+  {
+    "item_id": "endpoint:POST:/api/accounts/{acctNum}/deposit",
+    "component_type": "ENDPOINT",
+    "source_path": "/api/accounts/{acctNum}/deposit",
+    "name": "POST /api/accounts/{acctNum}/deposit",
+    "responsibility": "API Route: POST /api/accounts/{acctNum}/deposit",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "method": "POST",
+      "path": "/api/accounts/{acctNum}/deposit",
+      "response_kind": "json"
+    }
+  },
+  {
+    "item_id": "endpoint:POST:/api/accounts/{acctNum}/withdraw",
+    "component_type": "ENDPOINT",
+    "source_path": "/api/accounts/{acctNum}/withdraw",
+    "name": "POST /api/accounts/{acctNum}/withdraw",
+    "responsibility": "API Route: POST /api/accounts/{acctNum}/withdraw",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "method": "POST",
+      "path": "/api/accounts/{acctNum}/withdraw",
+      "response_kind": "json"
+    }
+  },
+  {
+    "item_id": "endpoint:POST:/api/accounts/transfer",
+    "component_type": "ENDPOINT",
+    "source_path": "/api/accounts/transfer",
+    "name": "POST /api/accounts/transfer",
+    "responsibility": "API Route: POST /api/accounts/transfer",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "method": "POST",
+      "path": "/api/accounts/transfer",
+      "response_kind": "json"
+    }
+  },
+  {
+    "item_id": "endpoint:POST:/api/accounts/batch/monthly-fees",
+    "component_type": "ENDPOINT",
+    "source_path": "/api/accounts/batch/monthly-fees",
+    "name": "POST /api/accounts/batch/monthly-fees",
+    "responsibility": "API Route: POST /api/accounts/batch/monthly-fees",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "method": "POST",
+      "path": "/api/accounts/batch/monthly-fees",
+      "response_kind": "json"
+    }
+  },
+  {
+    "item_id": "endpoint:GET:/api/customers/{cifId}",
+    "component_type": "ENDPOINT",
+    "source_path": "/api/customers/{cifId}",
+    "name": "GET /api/customers/{cifId}",
+    "responsibility": "API Route: GET /api/customers/{cifId}",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "method": "GET",
+      "path": "/api/customers/{cifId}",
+      "response_kind": "json"
+    }
+  },
+  {
+    "item_id": "entity:Account",
+    "component_type": "DATA_MODEL",
+    "source_path": "tests/cobol-bank-demo-main\\bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+    "name": "Account",
+    "responsibility": "Data entity and persistence model: Account",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "fields_count": 33
+    }
+  },
+  {
+    "item_id": "entity:Customer",
+    "component_type": "DATA_MODEL",
+    "source_path": "tests/cobol-bank-demo-main\\bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+    "name": "Customer",
+    "responsibility": "Data entity and persistence model: Customer",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "fields_count": 28
+    }
+  },
+  {
+    "item_id": "entity:Transaction",
+    "component_type": "DATA_MODEL",
+    "source_path": "tests/cobol-bank-demo-main\\bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+    "name": "Transaction",
+    "responsibility": "Data entity and persistence model: Transaction",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "fields_count": 21
+    }
+  },
+  {
+    "item_id": "rule:RULE-001",
+    "component_type": "BUSINESS_RULE",
+    "source_path": "",
+    "name": "RULE-001",
+    "responsibility": "Workflow Rule in DataSeeder.java",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "rule_id": "RULE-001",
+      "description": "Workflow Rule in DataSeeder.java",
+      "provenance": "SOURCE_CODE",
+      "evidence": "Static analysis observation"
+    }
+  },
+  {
+    "item_id": "rule:RULE-002",
+    "component_type": "BUSINESS_RULE",
+    "source_path": "",
+    "name": "RULE-002",
+    "responsibility": "Workflow Rule in DataSeeder.java",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "rule_id": "RULE-002",
+      "description": "Workflow Rule in DataSeeder.java",
+      "provenance": "SOURCE_CODE",
+      "evidence": "Static analysis observation"
+    }
+  },
+  {
+    "item_id": "rule:RULE-003",
+    "component_type": "BUSINESS_RULE",
+    "source_path": "",
+    "name": "RULE-003",
+    "responsibility": "Workflow Rule in DataSeeder.java",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "rule_id": "RULE-003",
+      "description": "Workflow Rule in DataSeeder.java",
+      "provenance": "SOURCE_CODE",
+      "evidence": "Static analysis observation"
+    }
+  },
+  {
+    "item_id": "rule:RULE-004",
+    "component_type": "BUSINESS_RULE",
+    "source_path": "",
+    "name": "RULE-004",
+    "responsibility": "Fee Calculation in AccountController.java",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "rule_id": "RULE-004",
+      "description": "Fee Calculation in AccountController.java",
+      "provenance": "SOURCE_CODE",
+      "evidence": "Static analysis observation"
+    }
+  },
+  {
+    "item_id": "rule:RULE-005",
+    "component_type": "BUSINESS_RULE",
+    "source_path": "",
+    "name": "RULE-005",
+    "responsibility": "Workflow Rule in BankingService.java",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "rule_id": "RULE-005",
+      "description": "Workflow Rule in BankingService.java",
+      "provenance": "SOURCE_CODE",
+      "evidence": "Static analysis observation"
+    }
+  },
+  {
+    "item_id": "rule:RULE-006",
+    "component_type": "BUSINESS_RULE",
+    "source_path": "",
+    "name": "RULE-006",
+    "responsibility": "Workflow Rule in BankingService.java",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "rule_id": "RULE-006",
+      "description": "Workflow Rule in BankingService.java",
+      "provenance": "SOURCE_CODE",
+      "evidence": "Static analysis observation"
+    }
+  },
+  {
+    "item_id": "rule:RULE-007",
+    "component_type": "BUSINESS_RULE",
+    "source_path": "",
+    "name": "RULE-007",
+    "responsibility": "Validation Guard in BankingService.java",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "rule_id": "RULE-007",
+      "description": "Validation Guard in BankingService.java",
+      "provenance": "SOURCE_CODE",
+      "evidence": "Static analysis observation"
+    }
+  },
+  {
+    "item_id": "rule:RULE-008",
+    "component_type": "BUSINESS_RULE",
+    "source_path": "",
+    "name": "RULE-008",
+    "responsibility": "Workflow Rule in BankingService.java",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "rule_id": "RULE-008",
+      "description": "Workflow Rule in BankingService.java",
+      "provenance": "SOURCE_CODE",
+      "evidence": "Static analysis observation"
+    }
+  },
+  {
+    "item_id": "rule:RULE-009",
+    "component_type": "BUSINESS_RULE",
+    "source_path": "",
+    "name": "RULE-009",
+    "responsibility": "Validation Guard in BankingService.java",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "rule_id": "RULE-009",
+      "description": "Validation Guard in BankingService.java",
+      "provenance": "SOURCE_CODE",
+      "evidence": "Static analysis observation"
+    }
+  },
+  {
+    "item_id": "rule:RULE-010",
+    "component_type": "BUSINESS_RULE",
+    "source_path": "",
+    "name": "RULE-010",
+    "responsibility": "Workflow Rule in BankingService.java",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "rule_id": "RULE-010",
+      "description": "Workflow Rule in BankingService.java",
+      "provenance": "SOURCE_CODE",
+      "evidence": "Static analysis observation"
+    }
+  },
+  {
+    "item_id": "rule:RULE-011",
+    "component_type": "BUSINESS_RULE",
+    "source_path": "",
+    "name": "RULE-011",
+    "responsibility": "Workflow Rule in BankingService.java",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "rule_id": "RULE-011",
+      "description": "Workflow Rule in BankingService.java",
+      "provenance": "SOURCE_CODE",
+      "evidence": "Static analysis observation"
+    }
+  }
+]

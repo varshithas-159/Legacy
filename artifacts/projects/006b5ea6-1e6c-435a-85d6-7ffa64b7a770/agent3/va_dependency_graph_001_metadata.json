@@ -1,0 +1,14 @@
+{
+  "artifact_id": "va_dependency_graph_001",
+  "type": "VisualArtifactType.DEPENDENCY_GRAPH",
+  "format": "MERMAID",
+  "title": "Legacy software project tmp5m2he7fh cont \u2014 Component Dependency Graph",
+  "description": "Direct dependencies between system components and modules",
+  "scope": "VisualArtifactScope.APPLICATION",
+  "confidence": 85,
+  "nodes_count": 2,
+  "edges_count": 1,
+  "generated_at": "2026-12-04T08:46:39.953181+00:00",
+  "request_id": "006b5ea6-1e6c-435a-85d6-7ffa64b7a770",
+  "architecture_model": null
+}

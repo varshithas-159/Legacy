@@ -1,0 +1,51 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:52:05.015967",
+  "request_id": "REQ-ENHANCED-001",
+  "interactions": [
+    {
+      "file_path": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_full_pipeline_execution_o0\\legacy_app\\OrderProcessingService.java",
+      "line_number": 3,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "JDBC",
+      "table_name": null,
+      "evidence": "import java.sql.PreparedStatement;",
+      "confidence": 60
+    },
+    {
+      "file_path": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_full_pipeline_execution_o0\\legacy_app\\OrderProcessingService.java",
+      "line_number": 4,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "JDBC",
+      "table_name": null,
+      "evidence": "import java.sql.ResultSet;",
+      "confidence": 60
+    },
+    {
+      "file_path": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_full_pipeline_execution_o0\\legacy_app\\OrderProcessingService.java",
+      "line_number": 23,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "JDBC",
+      "table_name": null,
+      "evidence": "PreparedStatement stmt = dbConnection.prepareStatement(query);",
+      "confidence": 60
+    },
+    {
+      "file_path": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_full_pipeline_execution_o0\\legacy_app\\OrderProcessingService.java",
+      "line_number": 24,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "SQL_EXECUTION",
+      "table_name": null,
+      "evidence": "stmt.executeUpdate();",
+      "confidence": 60
+    }
+  ],
+  "statistics": {
+    "total_interactions": 4,
+    "operation_types": {
+      "JDBC": 3,
+      "SQL_EXECUTION": 1
+    },
+    "affected_tables": 0
+  }
+}

@@ -1,0 +1,2074 @@
+[
+  {
+    "trace_id": "tr_0001",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "LICENSE.txt",
+    "component_id": "file:LICENSE.txt",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "EXCLUDED_AUXILIARY",
+    "migration_status": "NOT_APPLICABLE",
+    "validation_status": "NOT_APPLICABLE",
+    "evidence": [
+      {
+        "type": "DISPOSITION_DOCUMENTED",
+        "reason": "Legal and project notice; not application source code"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0002",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "README.md",
+    "component_id": "file:README.md",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "EXCLUDED_AUXILIARY",
+    "migration_status": "NOT_APPLICABLE",
+    "validation_status": "NOT_APPLICABLE",
+    "evidence": [
+      {
+        "type": "DISPOSITION_DOCUMENTED",
+        "reason": "Source documentation or console banner; modernized project provides updated documentation and instructions"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0003",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "messages/messages.properties",
+    "component_id": "file:messages/messages.properties",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "config/settings.py",
+      "config/urls.py",
+      "config/wsgi.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "REPLACED_BY_FRAMEWORK",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "config/settings.py",
+          "config/urls.py",
+          "config/wsgi.py"
+        ],
+        "reason": "Legacy application server and deployment configuration replaced by target modern framework settings and container configurations"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0004",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java",
+    "component_id": "file:src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/models.py",
+      "app/serializers.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "MANY_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/models.py",
+          "app/serializers.py"
+        ],
+        "reason": "Legacy domain entity and DTO structure migrated to modern target ORM models and serializers"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0005",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java",
+    "component_id": "file:src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/models.py",
+      "app/serializers.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "MANY_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/models.py",
+          "app/serializers.py"
+        ],
+        "reason": "Legacy domain entity and DTO structure migrated to modern target ORM models and serializers"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0006",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "src/main/java/org/springframework/samples/petclinic/model/Person.java",
+    "component_id": "file:src/main/java/org/springframework/samples/petclinic/model/Person.java",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/models.py",
+      "app/serializers.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "MANY_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/models.py",
+          "app/serializers.py"
+        ],
+        "reason": "Legacy domain entity and DTO structure migrated to modern target ORM models and serializers"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0007",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+    "component_id": "file:src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/models.py",
+      "app/views.py",
+      "app/serializers.py"
+    ],
+    "target_symbols": [
+      "Owner"
+    ],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_MANY",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/models.py",
+          "app/views.py",
+          "app/serializers.py"
+        ],
+        "matched_symbol": "Owner"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0008",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+    "component_id": "file:src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/models.py",
+      "app/views.py",
+      "app/serializers.py"
+    ],
+    "target_symbols": [
+      "OwnerController"
+    ],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_MANY",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/models.py",
+          "app/views.py",
+          "app/serializers.py"
+        ],
+        "matched_symbol": "OwnerController"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0009",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+    "component_id": "file:src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/models.py",
+      "app/views.py",
+      "app/serializers.py"
+    ],
+    "target_symbols": [
+      "Pet"
+    ],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_MANY",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/models.py",
+          "app/views.py",
+          "app/serializers.py"
+        ],
+        "matched_symbol": "Pet"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0010",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+    "component_id": "file:src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/models.py",
+      "app/views.py",
+      "app/serializers.py"
+    ],
+    "target_symbols": [
+      "PetController"
+    ],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_MANY",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/models.py",
+          "app/views.py",
+          "app/serializers.py"
+        ],
+        "matched_symbol": "PetController"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0011",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "src/main/java/org/springframework/samples/petclinic/owner/PetType.java",
+    "component_id": "file:src/main/java/org/springframework/samples/petclinic/owner/PetType.java",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/models.py",
+      "app/serializers.py",
+      "app/services.py"
+    ],
+    "target_symbols": [
+      "PetType"
+    ],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_MANY",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/models.py",
+          "app/serializers.py",
+          "app/services.py"
+        ],
+        "matched_symbol": "PetType"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0012",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "src/main/java/org/springframework/samples/petclinic/owner/Visit.java",
+    "component_id": "file:src/main/java/org/springframework/samples/petclinic/owner/Visit.java",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/models.py",
+      "app/views.py",
+      "app/serializers.py"
+    ],
+    "target_symbols": [
+      "Visit"
+    ],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_MANY",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/models.py",
+          "app/views.py",
+          "app/serializers.py"
+        ],
+        "matched_symbol": "Visit"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0013",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+    "component_id": "file:src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/models.py",
+      "app/views.py",
+      "app/serializers.py"
+    ],
+    "target_symbols": [
+      "VisitController"
+    ],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_MANY",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/models.py",
+          "app/views.py",
+          "app/serializers.py"
+        ],
+        "matched_symbol": "VisitController"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0014",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "src/main/java/org/springframework/samples/petclinic/system/CrashController.java",
+    "component_id": "file:src/main/java/org/springframework/samples/petclinic/system/CrashController.java",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/services.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/services.py"
+        ],
+        "reason": null
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0015",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "src/main/java/org/springframework/samples/petclinic/system/WelcomeController.java",
+    "component_id": "file:src/main/java/org/springframework/samples/petclinic/system/WelcomeController.java",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/services.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/services.py"
+        ],
+        "reason": null
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0016",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "src/main/java/org/springframework/samples/petclinic/vet/Specialty.java",
+    "component_id": "file:src/main/java/org/springframework/samples/petclinic/vet/Specialty.java",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/models.py",
+      "app/serializers.py",
+      "app/services.py"
+    ],
+    "target_symbols": [
+      "Specialty"
+    ],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_MANY",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/models.py",
+          "app/serializers.py",
+          "app/services.py"
+        ],
+        "matched_symbol": "Specialty"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0017",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+    "component_id": "file:src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/models.py",
+      "app/views.py",
+      "app/serializers.py"
+    ],
+    "target_symbols": [
+      "Vet"
+    ],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_MANY",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/models.py",
+          "app/views.py",
+          "app/serializers.py"
+        ],
+        "matched_symbol": "Vet"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0018",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+    "component_id": "file:src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/services.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/services.py"
+        ],
+        "reason": null
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0019",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "templates/fragments/inputField.html",
+    "component_id": "file:templates/fragments/inputField.html",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/views.py",
+      "frontend/package.json",
+      "frontend/index.html"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "REPLACED_BY_FRAMEWORK",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/views.py",
+          "frontend/package.json",
+          "frontend/index.html"
+        ],
+        "reason": "Legacy UI templates and web pages modernized into target frontend SPA components or REST API service endpoints"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0020",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "templates/fragments/layout.html",
+    "component_id": "file:templates/fragments/layout.html",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/views.py",
+      "frontend/package.json",
+      "frontend/index.html"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "REPLACED_BY_FRAMEWORK",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/views.py",
+          "frontend/package.json",
+          "frontend/index.html"
+        ],
+        "reason": "Legacy UI templates and web pages modernized into target frontend SPA components or REST API service endpoints"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0021",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "templates/fragments/selectField.html",
+    "component_id": "file:templates/fragments/selectField.html",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/views.py",
+      "frontend/package.json",
+      "frontend/index.html"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "REPLACED_BY_FRAMEWORK",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/views.py",
+          "frontend/package.json",
+          "frontend/index.html"
+        ],
+        "reason": "Legacy UI templates and web pages modernized into target frontend SPA components or REST API service endpoints"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0022",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "templates/owners/createOrUpdateOwnerForm.html",
+    "component_id": "file:templates/owners/createOrUpdateOwnerForm.html",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/views.py",
+      "frontend/package.json",
+      "frontend/index.html"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "REPLACED_BY_FRAMEWORK",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/views.py",
+          "frontend/package.json",
+          "frontend/index.html"
+        ],
+        "reason": "Legacy UI templates and web pages modernized into target frontend SPA components or REST API service endpoints"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0023",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "templates/owners/findOwners.html",
+    "component_id": "file:templates/owners/findOwners.html",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/views.py",
+      "frontend/package.json",
+      "frontend/index.html"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "REPLACED_BY_FRAMEWORK",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/views.py",
+          "frontend/package.json",
+          "frontend/index.html"
+        ],
+        "reason": "Legacy UI templates and web pages modernized into target frontend SPA components or REST API service endpoints"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0024",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "templates/owners/ownerDetails.html",
+    "component_id": "file:templates/owners/ownerDetails.html",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/views.py",
+      "frontend/package.json",
+      "frontend/index.html"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "REPLACED_BY_FRAMEWORK",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/views.py",
+          "frontend/package.json",
+          "frontend/index.html"
+        ],
+        "reason": "Legacy UI templates and web pages modernized into target frontend SPA components or REST API service endpoints"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0025",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "templates/owners/ownersList.html",
+    "component_id": "file:templates/owners/ownersList.html",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/views.py",
+      "frontend/package.json",
+      "frontend/index.html"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "REPLACED_BY_FRAMEWORK",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/views.py",
+          "frontend/package.json",
+          "frontend/index.html"
+        ],
+        "reason": "Legacy UI templates and web pages modernized into target frontend SPA components or REST API service endpoints"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0026",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "templates/vets/vetList.html",
+    "component_id": "file:templates/vets/vetList.html",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/views.py",
+      "frontend/package.json",
+      "frontend/index.html"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "REPLACED_BY_FRAMEWORK",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/views.py",
+          "frontend/package.json",
+          "frontend/index.html"
+        ],
+        "reason": "Legacy UI templates and web pages modernized into target frontend SPA components or REST API service endpoints"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0027",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "templates/welcome.html",
+    "component_id": "file:templates/welcome.html",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/views.py",
+      "frontend/package.json",
+      "frontend/index.html"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "REPLACED_BY_FRAMEWORK",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/views.py",
+          "frontend/package.json",
+          "frontend/index.html"
+        ],
+        "reason": "Legacy UI templates and web pages modernized into target frontend SPA components or REST API service endpoints"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0028",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "/owners/new",
+    "component_id": "endpoint:GET:/owners/new",
+    "component_type": "ENDPOINT",
+    "original_responsibility": "API Route: GET /owners/new",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/views.py",
+      "app/urls.py",
+      "tests/test_api.py",
+      "frontend/src/components/OwnerList.tsx",
+      "frontend/src/services/api.ts"
+    ],
+    "target_symbols": [],
+    "target_routes": [
+      "GET /owners/new"
+    ],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/views.py",
+          "app/urls.py",
+          "tests/test_api.py",
+          "frontend/src/components/OwnerList.tsx",
+          "frontend/src/services/api.ts"
+        ],
+        "matched_pattern": "/owners/new"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0029",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "/owners/new",
+    "component_id": "endpoint:POST:/owners/new",
+    "component_type": "ENDPOINT",
+    "original_responsibility": "API Route: POST /owners/new",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/views.py",
+      "app/urls.py",
+      "tests/test_api.py",
+      "frontend/src/components/OwnerList.tsx",
+      "frontend/src/services/api.ts"
+    ],
+    "target_symbols": [],
+    "target_routes": [
+      "POST /owners/new"
+    ],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/views.py",
+          "app/urls.py",
+          "tests/test_api.py",
+          "frontend/src/components/OwnerList.tsx",
+          "frontend/src/services/api.ts"
+        ],
+        "matched_pattern": "/owners/new"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0030",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "/owners/find",
+    "component_id": "endpoint:GET:/owners/find",
+    "component_type": "ENDPOINT",
+    "original_responsibility": "API Route: GET /owners/find",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/views.py",
+      "app/urls.py",
+      "tests/test_api.py",
+      "frontend/src/services/api.ts"
+    ],
+    "target_symbols": [],
+    "target_routes": [
+      "GET /owners/find"
+    ],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/views.py",
+          "app/urls.py",
+          "tests/test_api.py",
+          "frontend/src/services/api.ts"
+        ],
+        "matched_pattern": "/owners/find"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0031",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "/owners",
+    "component_id": "endpoint:GET:/owners",
+    "component_type": "ENDPOINT",
+    "original_responsibility": "API Route: GET /owners",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/views.py",
+      "app/urls.py",
+      "tests/test_api.py",
+      "frontend/src/components/OwnerList.tsx",
+      "frontend/src/services/api.ts",
+      "database/schema.sql"
+    ],
+    "target_symbols": [],
+    "target_routes": [
+      "GET /owners"
+    ],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/views.py",
+          "app/urls.py",
+          "tests/test_api.py",
+          "frontend/src/components/OwnerList.tsx",
+          "frontend/src/services/api.ts",
+          "database/schema.sql"
+        ],
+        "matched_pattern": "/owners"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0032",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "/owners/{ownerId}/edit",
+    "component_id": "endpoint:GET:/owners/{ownerId}/edit",
+    "component_type": "ENDPOINT",
+    "original_responsibility": "API Route: GET /owners/{ownerId}/edit",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/views.py",
+      "tests/test_api.py",
+      "frontend/src/services/api.ts"
+    ],
+    "target_symbols": [],
+    "target_routes": [
+      "GET /owners/{ownerId}/edit"
+    ],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/views.py",
+          "tests/test_api.py",
+          "frontend/src/services/api.ts"
+        ],
+        "matched_pattern": "/owners/{ownerId}/edit"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0033",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "/owners/{ownerId}/edit",
+    "component_id": "endpoint:POST:/owners/{ownerId}/edit",
+    "component_type": "ENDPOINT",
+    "original_responsibility": "API Route: POST /owners/{ownerId}/edit",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/views.py",
+      "tests/test_api.py",
+      "frontend/src/services/api.ts"
+    ],
+    "target_symbols": [],
+    "target_routes": [
+      "POST /owners/{ownerId}/edit"
+    ],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/views.py",
+          "tests/test_api.py",
+          "frontend/src/services/api.ts"
+        ],
+        "matched_pattern": "/owners/{ownerId}/edit"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0034",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "/owners/{ownerId}",
+    "component_id": "endpoint:GET:/owners/{ownerId}",
+    "component_type": "ENDPOINT",
+    "original_responsibility": "API Route: GET /owners/{ownerId}",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/views.py",
+      "tests/test_api.py",
+      "frontend/src/services/api.ts"
+    ],
+    "target_symbols": [],
+    "target_routes": [
+      "GET /owners/{ownerId}"
+    ],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/views.py",
+          "tests/test_api.py",
+          "frontend/src/services/api.ts"
+        ],
+        "matched_pattern": "/owners/{ownerId}"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0035",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "/owners/{ownerId}/pets/new",
+    "component_id": "endpoint:GET:/owners/{ownerId}/pets/new",
+    "component_type": "ENDPOINT",
+    "original_responsibility": "API Route: GET /owners/{ownerId}/pets/new",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/views.py",
+      "tests/test_api.py",
+      "frontend/src/services/api.ts"
+    ],
+    "target_symbols": [],
+    "target_routes": [
+      "GET /owners/{ownerId}/pets/new"
+    ],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/views.py",
+          "tests/test_api.py",
+          "frontend/src/services/api.ts"
+        ],
+        "matched_pattern": "/owners/{ownerId}/pets/new"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0036",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "/owners/{ownerId}/pets/new",
+    "component_id": "endpoint:POST:/owners/{ownerId}/pets/new",
+    "component_type": "ENDPOINT",
+    "original_responsibility": "API Route: POST /owners/{ownerId}/pets/new",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/views.py",
+      "tests/test_api.py",
+      "frontend/src/services/api.ts"
+    ],
+    "target_symbols": [],
+    "target_routes": [
+      "POST /owners/{ownerId}/pets/new"
+    ],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/views.py",
+          "tests/test_api.py",
+          "frontend/src/services/api.ts"
+        ],
+        "matched_pattern": "/owners/{ownerId}/pets/new"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0037",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "/owners/{ownerId}/pets/{petId}/edit",
+    "component_id": "endpoint:GET:/owners/{ownerId}/pets/{petId}/edit",
+    "component_type": "ENDPOINT",
+    "original_responsibility": "API Route: GET /owners/{ownerId}/pets/{petId}/edit",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/views.py",
+      "tests/test_api.py",
+      "frontend/src/services/api.ts"
+    ],
+    "target_symbols": [],
+    "target_routes": [
+      "GET /owners/{ownerId}/pets/{petId}/edit"
+    ],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/views.py",
+          "tests/test_api.py",
+          "frontend/src/services/api.ts"
+        ],
+        "matched_pattern": "/owners/{ownerId}/pets/{petId}/edit"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0038",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "/owners/{ownerId}/pets/{petId}/edit",
+    "component_id": "endpoint:POST:/owners/{ownerId}/pets/{petId}/edit",
+    "component_type": "ENDPOINT",
+    "original_responsibility": "API Route: POST /owners/{ownerId}/pets/{petId}/edit",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/views.py",
+      "tests/test_api.py",
+      "frontend/src/services/api.ts"
+    ],
+    "target_symbols": [],
+    "target_routes": [
+      "POST /owners/{ownerId}/pets/{petId}/edit"
+    ],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/views.py",
+          "tests/test_api.py",
+          "frontend/src/services/api.ts"
+        ],
+        "matched_pattern": "/owners/{ownerId}/pets/{petId}/edit"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0039",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "/owners/{ownerId}/pets/{petId}/visits/new",
+    "component_id": "endpoint:GET:/owners/{ownerId}/pets/{petId}/visits/new",
+    "component_type": "ENDPOINT",
+    "original_responsibility": "API Route: GET /owners/{ownerId}/pets/{petId}/visits/new",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/views.py",
+      "tests/test_api.py",
+      "frontend/src/services/api.ts"
+    ],
+    "target_symbols": [],
+    "target_routes": [
+      "GET /owners/{ownerId}/pets/{petId}/visits/new"
+    ],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/views.py",
+          "tests/test_api.py",
+          "frontend/src/services/api.ts"
+        ],
+        "matched_pattern": "/owners/{ownerId}/pets/{petId}/visits/new"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0040",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "/owners/{ownerId}/pets/{petId}/visits/new",
+    "component_id": "endpoint:POST:/owners/{ownerId}/pets/{petId}/visits/new",
+    "component_type": "ENDPOINT",
+    "original_responsibility": "API Route: POST /owners/{ownerId}/pets/{petId}/visits/new",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/views.py",
+      "tests/test_api.py",
+      "frontend/src/services/api.ts"
+    ],
+    "target_symbols": [],
+    "target_routes": [
+      "POST /owners/{ownerId}/pets/{petId}/visits/new"
+    ],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/views.py",
+          "tests/test_api.py",
+          "frontend/src/services/api.ts"
+        ],
+        "matched_pattern": "/owners/{ownerId}/pets/{petId}/visits/new"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0041",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "/oups",
+    "component_id": "endpoint:GET:/oups",
+    "component_type": "ENDPOINT",
+    "original_responsibility": "API Route: GET /oups",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/views.py",
+      "app/urls.py",
+      "tests/test_api.py",
+      "frontend/src/services/api.ts"
+    ],
+    "target_symbols": [],
+    "target_routes": [
+      "GET /oups"
+    ],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/views.py",
+          "app/urls.py",
+          "tests/test_api.py",
+          "frontend/src/services/api.ts"
+        ],
+        "matched_pattern": "/oups"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0042",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "/",
+    "component_id": "endpoint:GET:/",
+    "component_type": "ENDPOINT",
+    "original_responsibility": "API Route: GET /",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "project_structure.json",
+      "app/views.py",
+      "app/urls.py",
+      "tests/test_api.py",
+      "manage.py",
+      "config/settings.py",
+      "config/urls.py",
+      "Dockerfile",
+      "docker-compose.yml",
+      "README.md",
+      ".env.example",
+      ".gitignore",
+      ".github/workflows/ci.yml",
+      "frontend/package.json",
+      "frontend/index.html",
+      "frontend/src/main.tsx",
+      "frontend/src/components/OwnerList.tsx",
+      "frontend/src/components/PetList.tsx",
+      "frontend/src/components/PettypeList.tsx",
+      "frontend/src/components/VisitList.tsx",
+      "frontend/src/components/SpecialtyList.tsx",
+      "frontend/src/components/VetList.tsx",
+      "frontend/src/App.tsx",
+      "frontend/src/services/api.ts",
+      "frontend/src/App.test.tsx",
+      "frontend/.gitignore",
+      "app/tests/test_views.py",
+      "source_to_target_mapping.json",
+      "traceability.json"
+    ],
+    "target_symbols": [],
+    "target_routes": [
+      "GET /"
+    ],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "project_structure.json",
+          "app/views.py",
+          "app/urls.py",
+          "tests/test_api.py",
+          "manage.py",
+          "config/settings.py",
+          "config/urls.py",
+          "Dockerfile",
+          "docker-compose.yml",
+          "README.md",
+          ".env.example",
+          ".gitignore",
+          ".github/workflows/ci.yml",
+          "frontend/package.json",
+          "frontend/index.html",
+          "frontend/src/main.tsx",
+          "frontend/src/components/OwnerList.tsx",
+          "frontend/src/components/PetList.tsx",
+          "frontend/src/components/PettypeList.tsx",
+          "frontend/src/components/VisitList.tsx",
+          "frontend/src/components/SpecialtyList.tsx",
+          "frontend/src/components/VetList.tsx",
+          "frontend/src/App.tsx",
+          "frontend/src/services/api.ts",
+          "frontend/src/App.test.tsx",
+          "frontend/.gitignore",
+          "app/tests/test_views.py",
+          "source_to_target_mapping.json",
+          "traceability.json"
+        ],
+        "matched_pattern": "/"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0043",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "/vets.html",
+    "component_id": "endpoint:GET:/vets.html",
+    "component_type": "ENDPOINT",
+    "original_responsibility": "API Route: GET /vets.html",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/views.py",
+      "app/urls.py",
+      "tests/test_api.py",
+      "frontend/src/services/api.ts"
+    ],
+    "target_symbols": [],
+    "target_routes": [
+      "GET /vets.html"
+    ],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/views.py",
+          "app/urls.py",
+          "tests/test_api.py",
+          "frontend/src/services/api.ts"
+        ],
+        "matched_pattern": "/vets.html"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0044",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "/vets",
+    "component_id": "endpoint:GET:/vets",
+    "component_type": "ENDPOINT",
+    "original_responsibility": "API Route: GET /vets",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/models.py",
+      "app/views.py",
+      "app/urls.py",
+      "app/migrations/0001_initial.py",
+      "tests/test_api.py",
+      "frontend/src/components/VetList.tsx",
+      "frontend/src/services/api.ts",
+      "database/schema.sql"
+    ],
+    "target_symbols": [],
+    "target_routes": [
+      "GET /vets"
+    ],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/models.py",
+          "app/views.py",
+          "app/urls.py",
+          "app/migrations/0001_initial.py",
+          "tests/test_api.py",
+          "frontend/src/components/VetList.tsx",
+          "frontend/src/services/api.ts",
+          "database/schema.sql"
+        ],
+        "matched_pattern": "/vets"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0045",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "C:/Users/admin/Downloads/Legacy_final/backend/media/uploads/1639f0c0-4f07-4c84-ac48-b607852ca66d/src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+    "component_id": "entity:Owner",
+    "component_type": "DATA_MODEL",
+    "original_responsibility": "Data entity and persistence model: Owner",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/models.py",
+      "tests/test_owner_model.py",
+      "frontend/src/types/owner.ts",
+      "frontend/src/components/OwnerList.tsx"
+    ],
+    "target_symbols": [
+      "Owner"
+    ],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/models.py",
+          "tests/test_owner_model.py",
+          "frontend/src/types/owner.ts",
+          "frontend/src/components/OwnerList.tsx"
+        ],
+        "entity": "Owner"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0046",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "C:/Users/admin/Downloads/Legacy_final/backend/media/uploads/1639f0c0-4f07-4c84-ac48-b607852ca66d/src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+    "component_id": "entity:Pet",
+    "component_type": "DATA_MODEL",
+    "original_responsibility": "Data entity and persistence model: Pet",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/models.py",
+      "tests/test_pet_model.py",
+      "tests/test_pettype_model.py",
+      "frontend/src/types/pet.ts",
+      "frontend/src/components/PetList.tsx",
+      "frontend/src/types/pettype.ts",
+      "frontend/src/components/PettypeList.tsx"
+    ],
+    "target_symbols": [
+      "Pet"
+    ],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/models.py",
+          "tests/test_pet_model.py",
+          "tests/test_pettype_model.py",
+          "frontend/src/types/pet.ts",
+          "frontend/src/components/PetList.tsx",
+          "frontend/src/types/pettype.ts",
+          "frontend/src/components/PettypeList.tsx"
+        ],
+        "entity": "Pet"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0047",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "C:/Users/admin/Downloads/Legacy_final/backend/media/uploads/1639f0c0-4f07-4c84-ac48-b607852ca66d/src/main/java/org/springframework/samples/petclinic/owner/PetType.java",
+    "component_id": "entity:PetType",
+    "component_type": "DATA_MODEL",
+    "original_responsibility": "Data entity and persistence model: PetType",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/models.py",
+      "tests/test_pettype_model.py",
+      "frontend/src/types/pettype.ts",
+      "frontend/src/components/PettypeList.tsx"
+    ],
+    "target_symbols": [
+      "PetType"
+    ],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/models.py",
+          "tests/test_pettype_model.py",
+          "frontend/src/types/pettype.ts",
+          "frontend/src/components/PettypeList.tsx"
+        ],
+        "entity": "PetType"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0048",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "C:/Users/admin/Downloads/Legacy_final/backend/media/uploads/1639f0c0-4f07-4c84-ac48-b607852ca66d/src/main/java/org/springframework/samples/petclinic/owner/Visit.java",
+    "component_id": "entity:Visit",
+    "component_type": "DATA_MODEL",
+    "original_responsibility": "Data entity and persistence model: Visit",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/models.py",
+      "tests/test_visit_model.py",
+      "frontend/src/types/visit.ts",
+      "frontend/src/components/VisitList.tsx"
+    ],
+    "target_symbols": [
+      "Visit"
+    ],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/models.py",
+          "tests/test_visit_model.py",
+          "frontend/src/types/visit.ts",
+          "frontend/src/components/VisitList.tsx"
+        ],
+        "entity": "Visit"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0049",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "C:/Users/admin/Downloads/Legacy_final/backend/media/uploads/1639f0c0-4f07-4c84-ac48-b607852ca66d/src/main/java/org/springframework/samples/petclinic/vet/Specialty.java",
+    "component_id": "entity:Specialty",
+    "component_type": "DATA_MODEL",
+    "original_responsibility": "Data entity and persistence model: Specialty",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/models.py",
+      "tests/test_specialty_model.py",
+      "frontend/src/types/specialty.ts",
+      "frontend/src/components/SpecialtyList.tsx"
+    ],
+    "target_symbols": [
+      "Specialty"
+    ],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/models.py",
+          "tests/test_specialty_model.py",
+          "frontend/src/types/specialty.ts",
+          "frontend/src/components/SpecialtyList.tsx"
+        ],
+        "entity": "Specialty"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0050",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "C:/Users/admin/Downloads/Legacy_final/backend/media/uploads/1639f0c0-4f07-4c84-ac48-b607852ca66d/src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+    "component_id": "entity:Vet",
+    "component_type": "DATA_MODEL",
+    "original_responsibility": "Data entity and persistence model: Vet",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/models.py",
+      "tests/test_vet_model.py",
+      "frontend/src/types/vet.ts",
+      "frontend/src/components/VetList.tsx"
+    ],
+    "target_symbols": [
+      "Vet"
+    ],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/models.py",
+          "tests/test_vet_model.py",
+          "frontend/src/types/vet.ts",
+          "frontend/src/components/VetList.tsx"
+        ],
+        "entity": "Vet"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0051",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "",
+    "component_id": "rule:RULE-001",
+    "component_type": "BUSINESS_RULE",
+    "original_responsibility": "Data Constraint @NotBlank in NamedEntity.java",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/services.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "MANY_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/services.py"
+        ],
+        "rule_id": "RULE-001",
+        "description": "Data Constraint @NotBlank in NamedEntity.java"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0052",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "",
+    "component_id": "rule:RULE-002",
+    "component_type": "BUSINESS_RULE",
+    "original_responsibility": "Data Constraint @Size in Person.java",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/services.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "MANY_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/services.py"
+        ],
+        "rule_id": "RULE-002",
+        "description": "Data Constraint @Size in Person.java"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0053",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "",
+    "component_id": "rule:RULE-003",
+    "component_type": "BUSINESS_RULE",
+    "original_responsibility": "Data Constraint @NotBlank in Person.java",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/services.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "MANY_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/services.py"
+        ],
+        "rule_id": "RULE-003",
+        "description": "Data Constraint @NotBlank in Person.java"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0054",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "",
+    "component_id": "rule:RULE-004",
+    "component_type": "BUSINESS_RULE",
+    "original_responsibility": "Data Constraint @Size in Person.java",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/services.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "MANY_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/services.py"
+        ],
+        "rule_id": "RULE-004",
+        "description": "Data Constraint @Size in Person.java"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0055",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "",
+    "component_id": "rule:RULE-005",
+    "component_type": "BUSINESS_RULE",
+    "original_responsibility": "Data Constraint @NotBlank in Person.java",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/services.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "MANY_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/services.py"
+        ],
+        "rule_id": "RULE-005",
+        "description": "Data Constraint @NotBlank in Person.java"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0056",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "",
+    "component_id": "rule:RULE-006",
+    "component_type": "BUSINESS_RULE",
+    "original_responsibility": "Data Constraint @NotBlank in Owner.java",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/services.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "MANY_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/services.py"
+        ],
+        "rule_id": "RULE-006",
+        "description": "Data Constraint @NotBlank in Owner.java"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0057",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "",
+    "component_id": "rule:RULE-007",
+    "component_type": "BUSINESS_RULE",
+    "original_responsibility": "Data Constraint @Size in Owner.java",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/services.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "MANY_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/services.py"
+        ],
+        "rule_id": "RULE-007",
+        "description": "Data Constraint @Size in Owner.java"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0058",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "",
+    "component_id": "rule:RULE-008",
+    "component_type": "BUSINESS_RULE",
+    "original_responsibility": "Data Constraint @NotBlank in Owner.java",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/services.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "MANY_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/services.py"
+        ],
+        "rule_id": "RULE-008",
+        "description": "Data Constraint @NotBlank in Owner.java"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0059",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "",
+    "component_id": "rule:RULE-009",
+    "component_type": "BUSINESS_RULE",
+    "original_responsibility": "Data Constraint @Size in Owner.java",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/services.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "MANY_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/services.py"
+        ],
+        "rule_id": "RULE-009",
+        "description": "Data Constraint @Size in Owner.java"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0060",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "",
+    "component_id": "rule:RULE-010",
+    "component_type": "BUSINESS_RULE",
+    "original_responsibility": "Data Constraint @NotBlank in Owner.java",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/services.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "MANY_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/services.py"
+        ],
+        "rule_id": "RULE-010",
+        "description": "Data Constraint @NotBlank in Owner.java"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0061",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "",
+    "component_id": "rule:RULE-011",
+    "component_type": "BUSINESS_RULE",
+    "original_responsibility": "Data Constraint @Pattern in Owner.java",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/services.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "MANY_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/services.py"
+        ],
+        "rule_id": "RULE-011",
+        "description": "Data Constraint @Pattern in Owner.java"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0062",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "",
+    "component_id": "rule:RULE-012",
+    "component_type": "BUSINESS_RULE",
+    "original_responsibility": "Data Constraint @NotBlank in Visit.java",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/services.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "MANY_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/services.py"
+        ],
+        "rule_id": "RULE-012",
+        "description": "Data Constraint @NotBlank in Visit.java"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0063",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "",
+    "component_id": "rule:RULE-013",
+    "component_type": "BUSINESS_RULE",
+    "original_responsibility": "Data Constraint @Size in Visit.java",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/services.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "MANY_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/services.py"
+        ],
+        "rule_id": "RULE-013",
+        "description": "Data Constraint @Size in Visit.java"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0064",
+    "source_repo_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+    "source_path": "",
+    "component_id": "rule:RULE-014",
+    "component_type": "BUSINESS_RULE",
+    "original_responsibility": "Validation Guard in VisitController.java",
+    "target_technology": "Django 5.0 / Python 3.11",
+    "target_artifacts": [
+      "app/services.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "MANY_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/services.py"
+        ],
+        "rule_id": "RULE-014",
+        "description": "Validation Guard in VisitController.java"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  }
+]

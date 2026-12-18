@@ -1,0 +1,8 @@
+graph TD
+  OrderController["OrderController"]
+  OrderService["OrderService"]
+  OrderController -->|invokes| OrderService
+  OrderRepository["OrderRepository"]
+  OrderService -->|uses| OrderRepository
+  PostgreSQL_Database_15["PostgreSQL Database 15"]
+  OrderRepository -->|queries / persists to| PostgreSQL_Database_15

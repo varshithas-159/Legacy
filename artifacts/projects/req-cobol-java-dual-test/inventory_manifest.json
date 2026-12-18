@@ -1,0 +1,139 @@
+{
+  "total_discovered_folders": 18,
+  "total_discovered_files": 22,
+  "included_files": 22,
+  "excluded_files_count": 0,
+  "unsupported_entries_count": 0,
+  "pruned_directories_count": 0,
+  "scan_status_counts": {
+    "SCANNED": 22
+  },
+  "unclassified_files_count": 0,
+  "line_counts_sampled_files": 0,
+  "total_lines": 4880,
+  "code_lines": 4377,
+  "source_code_lines": 3898,
+  "blank_lines": 433,
+  "comment_lines": 70,
+  "loc_definition": "code_lines = nonblank, non-comment lines in analysed (SCANNED) text files of any type. source_code_lines = code_lines restricted to SOURCE_CODE, SCRIPT, WEB_PAGE and FRONTEND_ASSET files. Binary, generated, unreadable and failed files are excluded. line_counts_sampled_files lists files over 1MB whose counts come from a sample.",
+  "entry_point_detection": "Detected 3 entry point(s): BANKMAIN (BANKMAIN.cbl:2), SEEDDATA (SEEDDATA.cbl:2), BankApplication.main (bank-modern/src/main/java/com/fnb/bank/BankApplication.java:8)",
+  "scan_completeness_percentage": 100.0,
+  "file_analysis_coverage_pct": 100.0,
+  "inventory_coverage_pct": 100.0,
+  "language_detection_coverage_pct": 100.0,
+  "parser_attempt_coverage_pct": 100.0,
+  "successful_parse_coverage_pct": 94.1,
+  "tree_sitter_parsing_coverage_pct": 94.1,
+  "symbol_extraction_coverage_pct": 100.0,
+  "semantic_analysis_coverage_pct": 0.0,
+  "manifest_completeness_pct": 100.0,
+  "technology_detection_confidence": 96.2,
+  "coverage_definitions": {
+    "inventory_coverage_pct": "files in inventory / total_discovered_files. Discovered = regular files and unsupported entries outside pruned directories.",
+    "language_detection_coverage_pct": "files with identified language / total included files. Measures how many files were classified by programming language or format.",
+    "parser_attempt_coverage_pct": "files where Tree-sitter parsing was attempted / eligible source files. Evaluates whether the parser was invoked for eligible code files.",
+    "successful_parse_coverage_pct": "files successfully parsed by Tree-sitter (without fatal parser failure) / eligible source files. Measures structural parsing success.",
+    "symbol_extraction_coverage_pct": "files yielding at least one symbol declaration / files successfully parsed. Distinguishes files with declarations from clean/empty files.",
+    "semantic_analysis_coverage_pct": "files semantically analyzed by LLM / eligible source files. None when no eligible files exist.",
+    "file_analysis_coverage_pct": "analysed / analysable text files (SCANNED / (SCANNED + UNREADABLE + FAILED)).",
+    "manifest_completeness_pct": "parsed supported manifests / (supported manifests found + unsupported manifests).",
+    "technology_detection_confidence": "mean confidence of detected frameworks, databases and build systems.",
+    "tree_sitter_parsing_coverage_pct": "percentage of eligible source code files successfully parsed by Tree-sitter."
+  },
+  "execution_status": "SUCCESS",
+  "status_policy": {
+    "SUCCESS": "Every required phase completed: inventory, classification, technology detection and dependency analysis of each supported manifest. No material loss.",
+    "PARTIAL": "A material loss of required analysis: unreadable or failed files, supported manifest parse error, or missing dependency parser.",
+    "FAILED": "The inventory could not be built, or a required phase raised an unhandled error.",
+    "NOT_MATERIAL": "Reported but does not change status: unresolved version expressions in parsed manifests, text formats with no content rule, lockfiles, optional capabilities marked NOT_IMPLEMENTED."
+  },
+  "status_reasons": [],
+  "manifest_report": {
+    "supported_manifests_found": [
+      "bank-modern/pom.xml"
+    ],
+    "parse_failures": [],
+    "partially_parsed_manifests": [],
+    "unsupported_manifests": [],
+    "lockfiles_not_parsed": [],
+    "build_structure_files": [],
+    "gradle_modules": [],
+    "local_dependencies": [],
+    "parser_limitations": []
+  },
+  "unsupported_entries": [],
+  "inventory_truncated": false,
+  "monorepo_info": {
+    "is_monorepo": true,
+    "project_layout": "MULTI_MODULE",
+    "detected_modules": [
+      "bank-modern"
+    ],
+    "build_systems_detected": [
+      "pom.xml"
+    ],
+    "has_frontend": false,
+    "has_backend": true
+  },
+  "exclusions_summary": {},
+  "tree_sitter_metrics": {
+    "files_eligible": 17,
+    "files_attempted": 17,
+    "files_parsed": 16,
+    "files_partially_parsed": 0,
+    "files_failed": 0,
+    "files_unsupported": 1,
+    "files_skipped": 5,
+    "files_with_syntax_errors": 0,
+    "total_symbols": 305,
+    "classes": 13,
+    "methods": 236,
+    "functions": 40,
+    "api_endpoints": 10,
+    "database_definitions": 3,
+    "active_grammars_count": 13,
+    "supported_languages": [
+      "python",
+      "java",
+      "csharp",
+      "javascript",
+      "typescript",
+      "tsx",
+      "c",
+      "cpp",
+      "go",
+      "php",
+      "kotlin",
+      "sql",
+      "cobol"
+    ]
+  },
+  "llm_metrics": {
+    "files_analyzed": 0,
+    "provider_status": {
+      "available": false,
+      "provider": "none",
+      "model": "none",
+      "cached_entries": 22,
+      "error": null
+    }
+  },
+  "confidence_breakdown": {
+    "execution_status": "SUCCESS",
+    "file_analysis_coverage_pct": 100.0,
+    "inventory_coverage_pct": 100.0,
+    "language_detection_coverage_pct": 100.0,
+    "parser_attempt_coverage_pct": 100.0,
+    "successful_parse_coverage_pct": 94.1,
+    "symbol_extraction_coverage_pct": 100.0,
+    "semantic_analysis_coverage_pct": 0.0,
+    "manifest_completeness_pct": 100.0,
+    "technology_detection_confidence": 96.2,
+    "overall_confidence": 91,
+    "file_analysis_factor": 1.0,
+    "manifest_factor": 1.0,
+    "technology_factor": 0.9625,
+    "parsing_factor": 0.941,
+    "overall_formula": "overall = 100 x file_analysis_factor x manifest_factor x technology_factor. file_analysis_factor = file_analysis_coverage_pct / 100 (0 when nothing is analysable). manifest_factor = manifest_completeness_pct / 100 (1.0 when no manifest is found or expected). technology_factor = mean confidence of detected frameworks, databases and build systems, or of detected languages when none of those are detected (0 when nothing is detected)."
+  }
+}

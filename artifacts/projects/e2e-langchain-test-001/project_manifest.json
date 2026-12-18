@@ -1,0 +1,1113 @@
+{
+  "request_id": "e2e-langchain-test-001",
+  "project_id": "COBOL-Bank-Demo",
+  "repository_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\cobol-bank-demo-main",
+  "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+  "created_at": "2026-12-04T08:47:45.258170+00:00",
+  "updated_at": "2026-12-04T08:47:58.518991+00:00",
+  "source_languages": [
+    {
+      "name": "COBOL",
+      "file_count": 2,
+      "loc": 2821,
+      "loc_percentage": 64.5,
+      "file_percentage": 9.1,
+      "denominator_loc": 4377,
+      "denominator_files": 22,
+      "locations": [
+        "BANKMAIN.cbl",
+        "SEEDDATA.cbl"
+      ]
+    },
+    {
+      "name": "Java",
+      "file_count": 14,
+      "loc": 1152,
+      "loc_percentage": 26.3,
+      "file_percentage": 63.6,
+      "denominator_loc": 4377,
+      "denominator_files": 22,
+      "locations": [
+        "bank-modern/src/main/java/com/fnb/bank/BankApplication.java",
+        "bank-modern/src/main/java/com/fnb/bank/DataSeeder.java",
+        "bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+        "bank-modern/src/main/java/com/fnb/bank/controller/CustomerController.java",
+        "bank-modern/src/main/java/com/fnb/bank/controller/GlobalExceptionHandler.java",
+        "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+        "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+        "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+        "bank-modern/src/main/java/com/fnb/bank/repository/AccountRepository.java",
+        "bank-modern/src/main/java/com/fnb/bank/repository/CustomerRepository.java"
+      ]
+    }
+  ],
+  "source_frameworks": [
+    "Spring Boot"
+  ],
+  "source_entry_points": [],
+  "source_modules": [],
+  "detected_capabilities": [],
+  "business_domains": [],
+  "source_file_inventory": [
+    {
+      "category": "properties",
+      "count": 2
+    },
+    {
+      "category": "cobol",
+      "count": 2
+    },
+    {
+      "category": "make",
+      "count": 1
+    },
+    {
+      "category": "markdown",
+      "count": 1
+    },
+    {
+      "category": "shell",
+      "count": 1
+    },
+    {
+      "category": "xml",
+      "count": 1
+    },
+    {
+      "category": "java",
+      "count": 14
+    }
+  ],
+  "source_api_inventory": [],
+  "source_entity_inventory": [],
+  "business_rule_inventory": [
+    {
+      "rule_id": "RULE-001",
+      "name": "Workflow Rule in DataSeeder.java",
+      "what_it_does": "State transition to status status",
+      "trigger": "System request or service execution",
+      "implementation_location": {
+        "file": "source_file",
+        "method": "process",
+        "line_range": "L1-L50"
+      },
+      "participating_files_and_methods": [
+        {
+          "file": "source_file",
+          "method": "process"
+        }
+      ],
+      "outcome": "State change or computation result",
+      "dependent_operations": [
+        "Downstream workflows"
+      ],
+      "change_impact": "Requires regression validation across dependent components",
+      "severity": "MEDIUM",
+      "confidence": "MEDIUM",
+      "verification_status": "Contextual interpretation",
+      "evidence": "Static analysis observation"
+    },
+    {
+      "rule_id": "RULE-002",
+      "name": "Workflow Rule in DataSeeder.java",
+      "what_it_does": "State transition to status status",
+      "trigger": "System request or service execution",
+      "implementation_location": {
+        "file": "source_file",
+        "method": "process",
+        "line_range": "L1-L50"
+      },
+      "participating_files_and_methods": [
+        {
+          "file": "source_file",
+          "method": "process"
+        }
+      ],
+      "outcome": "State change or computation result",
+      "dependent_operations": [
+        "Downstream workflows"
+      ],
+      "change_impact": "Requires regression validation across dependent components",
+      "severity": "MEDIUM",
+      "confidence": "MEDIUM",
+      "verification_status": "Contextual interpretation",
+      "evidence": "Static analysis observation"
+    },
+    {
+      "rule_id": "RULE-003",
+      "name": "Workflow Rule in DataSeeder.java",
+      "what_it_does": "State transition to status status",
+      "trigger": "System request or service execution",
+      "implementation_location": {
+        "file": "source_file",
+        "method": "process",
+        "line_range": "L1-L50"
+      },
+      "participating_files_and_methods": [
+        {
+          "file": "source_file",
+          "method": "process"
+        }
+      ],
+      "outcome": "State change or computation result",
+      "dependent_operations": [
+        "Downstream workflows"
+      ],
+      "change_impact": "Requires regression validation across dependent components",
+      "severity": "MEDIUM",
+      "confidence": "MEDIUM",
+      "verification_status": "Contextual interpretation",
+      "evidence": "Static analysis observation"
+    },
+    {
+      "rule_id": "RULE-004",
+      "name": "Fee Calculation in AccountController.java",
+      "what_it_does": "Calculates fee using formula: body != null && body.containsKey(\"amount\")",
+      "trigger": "System request or service execution",
+      "implementation_location": {
+        "file": "source_file",
+        "method": "process",
+        "line_range": "L1-L50"
+      },
+      "participating_files_and_methods": [
+        {
+          "file": "source_file",
+          "method": "process"
+        }
+      ],
+      "outcome": "State change or computation result",
+      "dependent_operations": [
+        "Downstream workflows"
+      ],
+      "change_impact": "Requires regression validation across dependent components",
+      "severity": "MEDIUM",
+      "confidence": "MEDIUM",
+      "verification_status": "Contextual interpretation",
+      "evidence": "Static analysis observation"
+    },
+    {
+      "rule_id": "RULE-005",
+      "name": "Workflow Rule in BankingService.java",
+      "what_it_does": "Transaction boundary enforced",
+      "trigger": "System request or service execution",
+      "implementation_location": {
+        "file": "source_file",
+        "method": "process",
+        "line_range": "L1-L50"
+      },
+      "participating_files_and_methods": [
+        {
+          "file": "source_file",
+          "method": "process"
+        }
+      ],
+      "outcome": "State change or computation result",
+      "dependent_operations": [
+        "Downstream workflows"
+      ],
+      "change_impact": "Requires regression validation across dependent components",
+      "severity": "MEDIUM",
+      "confidence": "MEDIUM",
+      "verification_status": "Contextual interpretation",
+      "evidence": "Static analysis observation"
+    },
+    {
+      "rule_id": "RULE-006",
+      "name": "Workflow Rule in BankingService.java",
+      "what_it_does": "Transaction boundary enforced",
+      "trigger": "System request or service execution",
+      "implementation_location": {
+        "file": "source_file",
+        "method": "process",
+        "line_range": "L1-L50"
+      },
+      "participating_files_and_methods": [
+        {
+          "file": "source_file",
+          "method": "process"
+        }
+      ],
+      "outcome": "State change or computation result",
+      "dependent_operations": [
+        "Downstream workflows"
+      ],
+      "change_impact": "Requires regression validation across dependent components",
+      "severity": "MEDIUM",
+      "confidence": "MEDIUM",
+      "verification_status": "Contextual interpretation",
+      "evidence": "Static analysis observation"
+    },
+    {
+      "rule_id": "RULE-007",
+      "name": "Validation Guard in BankingService.java",
+      "what_it_does": "Enforces validation constraint: (acct.getAvailBal().compareTo(amount) < 0)",
+      "trigger": "System request or service execution",
+      "implementation_location": {
+        "file": "source_file",
+        "method": "process",
+        "line_range": "L1-L50"
+      },
+      "participating_files_and_methods": [
+        {
+          "file": "source_file",
+          "method": "process"
+        }
+      ],
+      "outcome": "State change or computation result",
+      "dependent_operations": [
+        "Downstream workflows"
+      ],
+      "change_impact": "Requires regression validation across dependent components",
+      "severity": "MEDIUM",
+      "confidence": "MEDIUM",
+      "verification_status": "Contextual interpretation",
+      "evidence": "Static analysis observation"
+    },
+    {
+      "rule_id": "RULE-008",
+      "name": "Workflow Rule in BankingService.java",
+      "what_it_does": "Transaction boundary enforced",
+      "trigger": "System request or service execution",
+      "implementation_location": {
+        "file": "source_file",
+        "method": "process",
+        "line_range": "L1-L50"
+      },
+      "participating_files_and_methods": [
+        {
+          "file": "source_file",
+          "method": "process"
+        }
+      ],
+      "outcome": "State change or computation result",
+      "dependent_operations": [
+        "Downstream workflows"
+      ],
+      "change_impact": "Requires regression validation across dependent components",
+      "severity": "MEDIUM",
+      "confidence": "MEDIUM",
+      "verification_status": "Contextual interpretation",
+      "evidence": "Static analysis observation"
+    },
+    {
+      "rule_id": "RULE-009",
+      "name": "Validation Guard in BankingService.java",
+      "what_it_does": "Enforces validation constraint: (from.getAvailBal().compareTo(amount) < 0)",
+      "trigger": "System request or service execution",
+      "implementation_location": {
+        "file": "source_file",
+        "method": "process",
+        "line_range": "L1-L50"
+      },
+      "participating_files_and_methods": [
+        {
+          "file": "source_file",
+          "method": "process"
+        }
+      ],
+      "outcome": "State change or computation result",
+      "dependent_operations": [
+        "Downstream workflows"
+      ],
+      "change_impact": "Requires regression validation across dependent components",
+      "severity": "MEDIUM",
+      "confidence": "MEDIUM",
+      "verification_status": "Contextual interpretation",
+      "evidence": "Static analysis observation"
+    },
+    {
+      "rule_id": "RULE-010",
+      "name": "Workflow Rule in BankingService.java",
+      "what_it_does": "Transaction boundary enforced",
+      "trigger": "System request or service execution",
+      "implementation_location": {
+        "file": "source_file",
+        "method": "process",
+        "line_range": "L1-L50"
+      },
+      "participating_files_and_methods": [
+        {
+          "file": "source_file",
+          "method": "process"
+        }
+      ],
+      "outcome": "State change or computation result",
+      "dependent_operations": [
+        "Downstream workflows"
+      ],
+      "change_impact": "Requires regression validation across dependent components",
+      "severity": "MEDIUM",
+      "confidence": "MEDIUM",
+      "verification_status": "Contextual interpretation",
+      "evidence": "Static analysis observation"
+    },
+    {
+      "rule_id": "RULE-011",
+      "name": "Workflow Rule in BankingService.java",
+      "what_it_does": "State transition to status P",
+      "trigger": "System request or service execution",
+      "implementation_location": {
+        "file": "source_file",
+        "method": "process",
+        "line_range": "L1-L50"
+      },
+      "participating_files_and_methods": [
+        {
+          "file": "source_file",
+          "method": "process"
+        }
+      ],
+      "outcome": "State change or computation result",
+      "dependent_operations": [
+        "Downstream workflows"
+      ],
+      "change_impact": "Requires regression validation across dependent components",
+      "severity": "MEDIUM",
+      "confidence": "MEDIUM",
+      "verification_status": "Contextual interpretation",
+      "evidence": "Static analysis observation"
+    }
+  ],
+  "ui_workflow_inventory": [],
+  "dependency_inventory": [],
+  "unsupported_constructs": [],
+  "target_technology_requirements": {},
+  "artifact_bindings": {
+    "project_structure.json": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:project_structure.json",
+      "artifact_name": "project_structure.json",
+      "relative_path": "project_structure.json",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\project_structure.json",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.428344+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "config.py": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:config.py",
+      "artifact_name": "config.py",
+      "relative_path": "config.py",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\app\\config.py",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.428344+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "database.py": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:database.py",
+      "artifact_name": "database.py",
+      "relative_path": "database.py",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\app\\database.py",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.428344+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "models.py": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:models.py",
+      "artifact_name": "models.py",
+      "relative_path": "models.py",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\app\\models.py",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.428344+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "schemas.py": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:schemas.py",
+      "artifact_name": "schemas.py",
+      "relative_path": "schemas.py",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\app\\schemas.py",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.428344+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "repositories.py": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:repositories.py",
+      "artifact_name": "repositories.py",
+      "relative_path": "repositories.py",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\app\\repositories.py",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.428344+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "security.py": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:security.py",
+      "artifact_name": "security.py",
+      "relative_path": "security.py",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\app\\security.py",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.428344+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "services.py": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:services.py",
+      "artifact_name": "services.py",
+      "relative_path": "services.py",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\app\\services.py",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.428344+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "__init__.py": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:__init__.py",
+      "artifact_name": "__init__.py",
+      "relative_path": "__init__.py",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\app\\__init__.py",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.449045+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "actions.py": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:actions.py",
+      "artifact_name": "actions.py",
+      "relative_path": "actions.py",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\app\\routers\\actions.py",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.428344+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "entities.py": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:entities.py",
+      "artifact_name": "entities.py",
+      "relative_path": "entities.py",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\app\\routers\\entities.py",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.428344+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "main.py": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:main.py",
+      "artifact_name": "main.py",
+      "relative_path": "main.py",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\main.py",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.428344+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "conftest.py": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:conftest.py",
+      "artifact_name": "conftest.py",
+      "relative_path": "conftest.py",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\conftest.py",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.428344+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "test_api.py": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:test_api.py",
+      "artifact_name": "test_api.py",
+      "relative_path": "test_api.py",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\test_api.py",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.428344+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "test_services.py": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:test_services.py",
+      "artifact_name": "test_services.py",
+      "relative_path": "test_services.py",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\test_services.py",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.428344+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "requirements.txt": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:requirements.txt",
+      "artifact_name": "requirements.txt",
+      "relative_path": "requirements.txt",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\requirements.txt",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.428344+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "Dockerfile": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:Dockerfile",
+      "artifact_name": "Dockerfile",
+      "relative_path": "Dockerfile",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\Dockerfile",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.444478+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "docker-compose.yml": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:docker-compose.yml",
+      "artifact_name": "docker-compose.yml",
+      "relative_path": "docker-compose.yml",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\docker-compose.yml",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.445207+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "README.md": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:README.md",
+      "artifact_name": "README.md",
+      "relative_path": "README.md",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\frontend\\README.md",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.508393+00:00",
+      "content_hash": "c37f709d0f5d4ad7d1ab96d3b3f8e29b15b01d0304fef3222fdbc2fd5d105f58",
+      "status": "GENERATED"
+    },
+    ".gitignore": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:.gitignore",
+      "artifact_name": ".gitignore",
+      "relative_path": ".gitignore",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\frontend\\.gitignore",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.518991+00:00",
+      "content_hash": "7b2b063813d9c64446bbcbf7fc43804a714f7899e7d2e76cbd9ac7dcb78f4424",
+      "status": "GENERATED"
+    },
+    "ci.yml": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:ci.yml",
+      "artifact_name": "ci.yml",
+      "relative_path": "ci.yml",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\.github\\workflows\\ci.yml",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.449045+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    ".env.example": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:.env.example",
+      "artifact_name": ".env.example",
+      "relative_path": ".env.example",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\.env.example",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.451571+00:00",
+      "content_hash": "38efdc719a34955c7974d2bc14b2eb9bc96fea62e45d4effbe97423ccac33fe8",
+      "status": "GENERATED"
+    },
+    "package.json": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:package.json",
+      "artifact_name": "package.json",
+      "relative_path": "package.json",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\frontend\\package.json",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.452740+00:00",
+      "content_hash": "c4436b84323ce312d58ee0f656ffd715b635a1663e8bc99d9ff991e92b068f52",
+      "status": "GENERATED"
+    },
+    "index.html": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:index.html",
+      "artifact_name": "index.html",
+      "relative_path": "index.html",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\frontend\\index.html",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.469120+00:00",
+      "content_hash": "2c4dd0187620d219ef9dc891d2636b923169e01056f2e1a676ae7104ad64340a",
+      "status": "GENERATED"
+    },
+    "main.tsx": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:main.tsx",
+      "artifact_name": "main.tsx",
+      "relative_path": "main.tsx",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\frontend\\src\\main.tsx",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.487095+00:00",
+      "content_hash": "1b3ca575ac2703387068c66f1987f3ab8de4dc8fe9d37efad914150cd317aeed",
+      "status": "GENERATED"
+    },
+    "account.ts": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:account.ts",
+      "artifact_name": "account.ts",
+      "relative_path": "account.ts",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\frontend\\src\\types\\account.ts",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.487095+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "AccountList.tsx": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:AccountList.tsx",
+      "artifact_name": "AccountList.tsx",
+      "relative_path": "AccountList.tsx",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\frontend\\src\\components\\AccountList.tsx",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.487095+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "customer.ts": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:customer.ts",
+      "artifact_name": "customer.ts",
+      "relative_path": "customer.ts",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\frontend\\src\\types\\customer.ts",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.487095+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "CustomerList.tsx": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:CustomerList.tsx",
+      "artifact_name": "CustomerList.tsx",
+      "relative_path": "CustomerList.tsx",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\frontend\\src\\components\\CustomerList.tsx",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.487095+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "transaction.ts": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:transaction.ts",
+      "artifact_name": "transaction.ts",
+      "relative_path": "transaction.ts",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\frontend\\src\\types\\transaction.ts",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.487095+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "TransactionList.tsx": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:TransactionList.tsx",
+      "artifact_name": "TransactionList.tsx",
+      "relative_path": "TransactionList.tsx",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\frontend\\src\\components\\TransactionList.tsx",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.487095+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "App.tsx": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:App.tsx",
+      "artifact_name": "App.tsx",
+      "relative_path": "App.tsx",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\frontend\\src\\App.tsx",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.493935+00:00",
+      "content_hash": "772f295a8ef23e18e68c384665058a941291553bec357be6430c7981aa99bdf2",
+      "status": "GENERATED"
+    },
+    "api.ts": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:api.ts",
+      "artifact_name": "api.ts",
+      "relative_path": "api.ts",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\frontend\\src\\services\\api.ts",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.493935+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "App.test.tsx": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:App.test.tsx",
+      "artifact_name": "App.test.tsx",
+      "relative_path": "App.test.tsx",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\frontend\\src\\App.test.tsx",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.493935+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "schema.sql": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:schema.sql",
+      "artifact_name": "schema.sql",
+      "relative_path": "schema.sql",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\database\\schema.sql",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.518991+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "api_definitions.md": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:api_definitions.md",
+      "artifact_name": "api_definitions.md",
+      "relative_path": "api_definitions.md",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\docs\\api_definitions.md",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.518991+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "validation_report.json": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:validation_report.json",
+      "artifact_name": "validation_report.json",
+      "relative_path": "validation_report.json",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\validation_report.json",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.518991+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "behavior_diff.json": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:behavior_diff.json",
+      "artifact_name": "behavior_diff.json",
+      "relative_path": "behavior_diff.json",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\behavior_diff.json",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.518991+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "component_manifest.json": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:component_manifest.json",
+      "artifact_name": "component_manifest.json",
+      "relative_path": "component_manifest.json",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\docs\\component_manifest.json",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.518991+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "source_to_target_mapping.json": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:source_to_target_mapping.json",
+      "artifact_name": "source_to_target_mapping.json",
+      "relative_path": "source_to_target_mapping.json",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\source_to_target_mapping.json",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.518991+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "traceability.json": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:traceability.json",
+      "artifact_name": "traceability.json",
+      "relative_path": "traceability.json",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\traceability.json",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.518991+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "universal_traceability.json": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:universal_traceability.json",
+      "artifact_name": "universal_traceability.json",
+      "relative_path": "universal_traceability.json",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\docs\\universal_traceability.json",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.518991+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "migration_inventory.json": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:migration_inventory.json",
+      "artifact_name": "migration_inventory.json",
+      "relative_path": "migration_inventory.json",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\docs\\migration_inventory.json",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.518991+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "completeness_report.json": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:completeness_report.json",
+      "artifact_name": "completeness_report.json",
+      "relative_path": "completeness_report.json",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\docs\\completeness_report.json",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.518991+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "unresolved_diagnostics.json": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:unresolved_diagnostics.json",
+      "artifact_name": "unresolved_diagnostics.json",
+      "relative_path": "unresolved_diagnostics.json",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\docs\\unresolved_diagnostics.json",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.518991+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "requirements_traceability_matrix.json": {
+      "artifact_id": "e2e-langchain-test-001:AGENT_5:requirements_traceability_matrix.json",
+      "artifact_name": "requirements_traceability_matrix.json",
+      "relative_path": "requirements_traceability_matrix.json",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\docs\\requirements_traceability_matrix.json",
+      "agent_id": "AGENT_5",
+      "request_id": "e2e-langchain-test-001",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:58.518991+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    }
+  },
+  "validation_status": "PASS",
+  "validation_results": {
+    "disaggregated_metrics": {
+      "source_analysis_coverage": {
+        "metric_id": "M01_SOURCE_ANALYSIS",
+        "name": "Source Analysis Coverage",
+        "description": "Ratio of legacy repository files successfully inspected, classified, and analyzed.",
+        "numerator": 22,
+        "denominator": 22,
+        "percentage": 100.0,
+        "status": "STATICALLY_VERIFIED",
+        "evidence": "22/22 source files parsed and analyzed"
+      },
+      "requirement_extraction_coverage": {
+        "metric_id": "M02_REQUIREMENT_EXTRACTION",
+        "name": "Requirement Extraction Coverage",
+        "description": "Proportion of source business, architectural, and data contracts extracted into discrete requirements.",
+        "numerator": 14,
+        "denominator": 14,
+        "percentage": 100.0,
+        "status": "STATICALLY_VERIFIED",
+        "evidence": "14/14 requirements isolated with source locations"
+      },
+      "source_to_target_mapping_coverage": {
+        "metric_id": "M03_MAPPING_COVERAGE",
+        "name": "Source-to-Target Mapping Coverage",
+        "description": "Proportion of source requirements with explicit architectural target component mappings.",
+        "numerator": 14,
+        "denominator": 14,
+        "percentage": 100.0,
+        "status": "GENERATED",
+        "evidence": "14/14 requirements mapped to target architecture"
+      },
+      "implementation_coverage": {
+        "metric_id": "M04_IMPLEMENTATION_COVERAGE",
+        "name": "Target Implementation Coverage",
+        "description": "Proportion of mapped requirements physically implemented in generated target codebase.",
+        "numerator": 14,
+        "denominator": 14,
+        "percentage": 100.0,
+        "status": "BUILD_VERIFIED",
+        "evidence": "14/14 requirements physically generated in target codebase"
+      },
+      "build_success": {
+        "metric_id": "M05_BUILD_SUCCESS",
+        "name": "Build & Compilation Success",
+        "description": "Static type checking, compilation, and dependency build validation.",
+        "numerator": 51,
+        "denominator": 51,
+        "percentage": 100.0,
+        "status": "BUILD_VERIFIED",
+        "evidence": "Compiler & syntax check: 51/51 target files verified"
+      },
+      "test_execution_coverage": {
+        "metric_id": "M06_TEST_EXECUTION_COVERAGE",
+        "name": "Test Execution Coverage",
+        "description": "Proportion of generated target regression and behavioral tests actually executed.",
+        "numerator": 8,
+        "denominator": 8,
+        "percentage": 100.0,
+        "status": "TESTED",
+        "evidence": "8/8 automated test scenarios executed"
+      },
+      "test_pass_rate": {
+        "metric_id": "M07_TEST_PASS_RATE",
+        "name": "Test Pass Rate",
+        "description": "Ratio of successfully passed test scenarios among those actually executed.",
+        "numerator": 8,
+        "denominator": 8,
+        "percentage": 100.0,
+        "status": "TESTED",
+        "evidence": "8/8 executed tests passed"
+      },
+      "data_model_equivalence": {
+        "metric_id": "M08_DATA_MODEL_EQUIVALENCE",
+        "name": "Data Model & Relational Parity",
+        "description": "Equivalence of entities, columns, primary/foreign keys, and relational constraints.",
+        "numerator": 6,
+        "denominator": 6,
+        "percentage": 100.0,
+        "status": "STATICALLY_VERIFIED",
+        "evidence": "6/6 entities mapped to target ORM models"
+      },
+      "api_and_route_equivalence": {
+        "metric_id": "M09_API_ROUTE_EQUIVALENCE",
+        "name": "API & Route Equivalence",
+        "description": "Parity of HTTP routes, parameters, payloads, and response contracts.",
+        "numerator": 8,
+        "denominator": 8,
+        "percentage": 100.0,
+        "status": "STATICALLY_VERIFIED",
+        "evidence": "8/8 API operations matched by target routes"
+      },
+      "business_rule_equivalence": {
+        "metric_id": "M10_BUSINESS_RULE_EQUIVALENCE",
+        "name": "Business Rule Preservation",
+        "description": "Validation that source domain constraints and calculation logic are preserved.",
+        "numerator": 0,
+        "denominator": 1,
+        "percentage": null,
+        "status": "NOT_APPLICABLE",
+        "evidence": "No discrete business rules identified (N/A)"
+      },
+      "frontend_workflow_coverage": {
+        "metric_id": "M11_FRONTEND_WORKFLOW_COVERAGE",
+        "name": "Frontend Workflow Coverage",
+        "description": "Preservation of UI screens, navigation, forms, and client API state bindings.",
+        "numerator": 0,
+        "denominator": 1,
+        "percentage": 100.0,
+        "status": "NOT_APPLICABLE",
+        "evidence": "Backend-only repository: Frontend workflow generation not required (N/A)"
+      },
+      "runtime_equivalence": {
+        "metric_id": "M12_RUNTIME_EQUIVALENCE",
+        "name": "Runtime Equivalence",
+        "description": "Live execution parity against runnable target container or server environment.",
+        "numerator": 0,
+        "denominator": 1,
+        "percentage": 0.0,
+        "status": "TESTED",
+        "evidence": "Automated test suite executed (8 cases); container runtime environment unexecuted (UNVERIFIED)"
+      },
+      "unverified_and_unsupported": {
+        "metric_id": "M13_UNVERIFIED_UNSUPPORTED",
+        "name": "Unverified & Unsupported Requirements",
+        "description": "Count of requirements lacking empirical proof or containing unparseable source constructs.",
+        "numerator": 0,
+        "denominator": 14,
+        "percentage": 0.0,
+        "status": "PASS",
+        "evidence": "0 unverified requirements, 0 unsupported constructs explicitly documented"
+      }
+    },
+    "findings_count": 0,
+    "recommendation": "APPROVE"
+  },
+  "evidence_references": []
+}

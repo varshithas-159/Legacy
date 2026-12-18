@@ -1,0 +1,12 @@
+{
+  "request_id": "req-clean-001",
+  "status": "PARTIAL",
+  "summary": "Analysis in progress",
+  "overall_confidence": 97,
+  "visual_artifacts_count": 4,
+  "documentation_artifacts_count": 3,
+  "applications_count": 1,
+  "components_count": 3,
+  "services_count": 2,
+  "generated_at": "2026-12-04T08:52:37.024066+00:00"
+}

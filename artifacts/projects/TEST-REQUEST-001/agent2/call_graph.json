@@ -1,0 +1,1282 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:52:04.578543",
+  "request_id": "TEST-REQUEST-001",
+  "nodes": [
+    {
+      "id": "makeRequest",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\api_client.js"
+    },
+    {
+      "id": "xhr.open",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "xhr.setRequestHeader",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "JSON.parse",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "xhr.send",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "JSON.stringify",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "makeSecureRequest",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\api_client.js"
+    },
+    {
+      "id": "getSyncData",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\api_client.js"
+    },
+    {
+      "id": "processQueue",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\api_client.js"
+    },
+    {
+      "id": "requestQueue.shift",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "performAnalysis",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\api_client.js"
+    },
+    {
+      "id": "data.includes",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "attachEventListener",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\api_client.js"
+    },
+    {
+      "id": "document.getElementById",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "processPaymentInternal",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\payment_processor.java"
+    },
+    {
+      "id": "socket.getOutputStream",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "out.write",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "request.getBytes",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "out.flush",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "socket.getInputStream",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "in.read",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "socket.close",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "if",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\payment_processor.java"
+    },
+    {
+      "id": "processedPayments.add",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "out.println",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "e.getMessage",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "processBatch",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\payment_processor.java"
+    },
+    {
+      "id": "results.add",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "for",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\payment_processor.java"
+    },
+    {
+      "id": "result.toString",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "logToFile",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\payment_processor.java"
+    },
+    {
+      "id": "fw.write",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "getCardNumber",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\payment_processor.java"
+    },
+    {
+      "id": "processedPayments.size",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "processedPayments.get",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "_init_module",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py"
+    },
+    {
+      "id": "print",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "generate_sales_report",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "_fetch_data",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py"
+    },
+    {
+      "id": "append",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "generate_expense_report",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py"
+    },
+    {
+      "id": "connect",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "cursor",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "execute",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "fetchall",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "_archive_to_database",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "commit",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "close",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "open",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "write",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "export_to_pdf",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py"
+    },
+    {
+      "id": "PDFGenerator",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "set_font",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "save",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "send_report_email",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py"
+    },
+    {
+      "id": "SMTP",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "login",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "sendmail",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "quit",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "generate_and_archive",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py"
+    },
+    {
+      "id": "cleanup_temp_files",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py"
+    },
+    {
+      "id": "remove",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "read",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "add_text",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "str",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "init_db",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "get_user",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py"
+    },
+    {
+      "id": "fetchone",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "authenticate_user",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py"
+    },
+    {
+      "id": "hash_password",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py"
+    },
+    {
+      "id": "hexdigest",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "create_user",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py"
+    },
+    {
+      "id": "update_user_role",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py"
+    },
+    {
+      "id": "delete_user",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py"
+    },
+    {
+      "id": "get_all_users",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "export_users_to_file",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py"
+    },
+    {
+      "id": "sha1",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "encode",
+      "type": "function",
+      "file": null
+    }
+  ],
+  "edges": [
+    {
+      "caller": "makeRequest",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\api_client.js",
+      "callee": "xhr.open",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 27,
+      "evidence": "Line 27: call to xhr.open()"
+    },
+    {
+      "caller": "makeRequest",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\api_client.js",
+      "callee": "xhr.setRequestHeader",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 28,
+      "evidence": "Line 28: call to xhr.setRequestHeader()"
+    },
+    {
+      "caller": "makeRequest",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\api_client.js",
+      "callee": "JSON.parse",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 34,
+      "evidence": "Line 34: call to JSON.parse()"
+    },
+    {
+      "caller": "makeRequest",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\api_client.js",
+      "callee": "xhr.send",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 58,
+      "evidence": "Line 58: call to xhr.send()"
+    },
+    {
+      "caller": "makeRequest",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\api_client.js",
+      "callee": "JSON.stringify",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 58,
+      "evidence": "Line 58: call to JSON.stringify()"
+    },
+    {
+      "caller": "makeSecureRequest",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\api_client.js",
+      "callee": "xhr.open",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 66,
+      "evidence": "Line 66: call to xhr.open()"
+    },
+    {
+      "caller": "makeSecureRequest",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\api_client.js",
+      "callee": "xhr.setRequestHeader",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 67,
+      "evidence": "Line 67: call to xhr.setRequestHeader()"
+    },
+    {
+      "caller": "makeSecureRequest",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\api_client.js",
+      "callee": "xhr.setRequestHeader",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 68,
+      "evidence": "Line 68: call to xhr.setRequestHeader()"
+    },
+    {
+      "caller": "makeSecureRequest",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\api_client.js",
+      "callee": "JSON.parse",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 73,
+      "evidence": "Line 73: call to JSON.parse()"
+    },
+    {
+      "caller": "makeSecureRequest",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\api_client.js",
+      "callee": "xhr.send",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 87,
+      "evidence": "Line 87: call to xhr.send()"
+    },
+    {
+      "caller": "makeSecureRequest",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\api_client.js",
+      "callee": "JSON.stringify",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 87,
+      "evidence": "Line 87: call to JSON.stringify()"
+    },
+    {
+      "caller": "getSyncData",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\api_client.js",
+      "callee": "xhr.open",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 109,
+      "evidence": "Line 109: call to xhr.open()"
+    },
+    {
+      "caller": "getSyncData",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\api_client.js",
+      "callee": "xhr.send",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 110,
+      "evidence": "Line 110: call to xhr.send()"
+    },
+    {
+      "caller": "getSyncData",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\api_client.js",
+      "callee": "JSON.parse",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 113,
+      "evidence": "Line 113: call to JSON.parse()"
+    },
+    {
+      "caller": "processQueue",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\api_client.js",
+      "callee": "requestQueue.shift",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 127,
+      "evidence": "Line 127: call to requestQueue.shift()"
+    },
+    {
+      "caller": "performAnalysis",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\api_client.js",
+      "callee": "data.includes",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 158,
+      "evidence": "Line 158: call to data.includes()"
+    },
+    {
+      "caller": "attachEventListener",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\api_client.js",
+      "callee": "document.getElementById",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 201,
+      "evidence": "Line 201: call to document.getElementById()"
+    },
+    {
+      "caller": "processPaymentInternal",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\payment_processor.java",
+      "callee": "socket.getOutputStream",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 56,
+      "evidence": "Line 56: call to socket.getOutputStream()"
+    },
+    {
+      "caller": "processPaymentInternal",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\payment_processor.java",
+      "callee": "out.write",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 57,
+      "evidence": "Line 57: call to out.write()"
+    },
+    {
+      "caller": "processPaymentInternal",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\payment_processor.java",
+      "callee": "request.getBytes",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 57,
+      "evidence": "Line 57: call to request.getBytes()"
+    },
+    {
+      "caller": "processPaymentInternal",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\payment_processor.java",
+      "callee": "out.flush",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 58,
+      "evidence": "Line 58: call to out.flush()"
+    },
+    {
+      "caller": "processPaymentInternal",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\payment_processor.java",
+      "callee": "socket.getInputStream",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 61,
+      "evidence": "Line 61: call to socket.getInputStream()"
+    },
+    {
+      "caller": "processPaymentInternal",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\payment_processor.java",
+      "callee": "in.read",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 63,
+      "evidence": "Line 63: call to in.read()"
+    },
+    {
+      "caller": "processPaymentInternal",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\payment_processor.java",
+      "callee": "socket.close",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 65,
+      "evidence": "Line 65: call to socket.close()"
+    },
+    {
+      "caller": "if",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\payment_processor.java",
+      "callee": "processedPayments.add",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 71,
+      "evidence": "Line 71: call to processedPayments.add()"
+    },
+    {
+      "caller": "if",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\payment_processor.java",
+      "callee": "out.println",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 77,
+      "evidence": "Line 77: call to out.println()"
+    },
+    {
+      "caller": "if",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\payment_processor.java",
+      "callee": "e.getMessage",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 77,
+      "evidence": "Line 77: call to e.getMessage()"
+    },
+    {
+      "caller": "processBatch",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\payment_processor.java",
+      "callee": "results.add",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 90,
+      "evidence": "Line 90: call to results.add()"
+    },
+    {
+      "caller": "for",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\payment_processor.java",
+      "callee": "result.toString",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 98,
+      "evidence": "Line 98: call to result.toString()"
+    },
+    {
+      "caller": "logToFile",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\payment_processor.java",
+      "callee": "fw.write",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 111,
+      "evidence": "Line 111: call to fw.write()"
+    },
+    {
+      "caller": "getCardNumber",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\payment_processor.java",
+      "callee": "processedPayments.size",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 125,
+      "evidence": "Line 125: call to processedPayments.size()"
+    },
+    {
+      "caller": "getCardNumber",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\payment_processor.java",
+      "callee": "processedPayments.get",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 126,
+      "evidence": "Line 126: call to processedPayments.get()"
+    },
+    {
+      "caller": "_init_module",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py",
+      "callee": "print",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 231,
+      "evidence": "Line 231: call to print"
+    },
+    {
+      "caller": "generate_sales_report",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py",
+      "callee": "_fetch_data",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 32,
+      "evidence": "Line 32: call to _fetch_data"
+    },
+    {
+      "caller": "generate_sales_report",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py",
+      "callee": "append",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 56,
+      "evidence": "Line 56: call to append"
+    },
+    {
+      "caller": "generate_expense_report",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py",
+      "callee": "_fetch_data",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 63,
+      "evidence": "Line 63: call to _fetch_data"
+    },
+    {
+      "caller": "generate_expense_report",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py",
+      "callee": "append",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 82,
+      "evidence": "Line 82: call to append"
+    },
+    {
+      "caller": "_fetch_data",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py",
+      "callee": "connect",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 91,
+      "evidence": "Line 91: call to connect"
+    },
+    {
+      "caller": "_fetch_data",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py",
+      "callee": "cursor",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 97,
+      "evidence": "Line 97: call to cursor"
+    },
+    {
+      "caller": "_fetch_data",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py",
+      "callee": "execute",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 98,
+      "evidence": "Line 98: call to execute"
+    },
+    {
+      "caller": "_fetch_data",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py",
+      "callee": "fetchall",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 101,
+      "evidence": "Line 101: call to fetchall"
+    },
+    {
+      "caller": "_archive_to_database",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py",
+      "callee": "connect",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 216,
+      "evidence": "Line 216: call to connect"
+    },
+    {
+      "caller": "_archive_to_database",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py",
+      "callee": "cursor",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 221,
+      "evidence": "Line 221: call to cursor"
+    },
+    {
+      "caller": "_archive_to_database",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py",
+      "callee": "execute",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 222,
+      "evidence": "Line 222: call to execute"
+    },
+    {
+      "caller": "_archive_to_database",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py",
+      "callee": "commit",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 223,
+      "evidence": "Line 223: call to commit"
+    },
+    {
+      "caller": "_archive_to_database",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py",
+      "callee": "close",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 224,
+      "evidence": "Line 224: call to close"
+    },
+    {
+      "caller": "generate_sales_report",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py",
+      "callee": "open",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 52,
+      "evidence": "Line 52: call to open"
+    },
+    {
+      "caller": "generate_sales_report",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py",
+      "callee": "write",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 53,
+      "evidence": "Line 53: call to write"
+    },
+    {
+      "caller": "generate_expense_report",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py",
+      "callee": "open",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 78,
+      "evidence": "Line 78: call to open"
+    },
+    {
+      "caller": "generate_expense_report",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py",
+      "callee": "write",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 79,
+      "evidence": "Line 79: call to write"
+    },
+    {
+      "caller": "export_to_pdf",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py",
+      "callee": "PDFGenerator",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 125,
+      "evidence": "Line 125: call to PDFGenerator"
+    },
+    {
+      "caller": "export_to_pdf",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py",
+      "callee": "set_font",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 126,
+      "evidence": "Line 126: call to set_font"
+    },
+    {
+      "caller": "export_to_pdf",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py",
+      "callee": "save",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 136,
+      "evidence": "Line 136: call to save"
+    },
+    {
+      "caller": "send_report_email",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py",
+      "callee": "SMTP",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 182,
+      "evidence": "Line 182: call to SMTP"
+    },
+    {
+      "caller": "send_report_email",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py",
+      "callee": "login",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 185,
+      "evidence": "Line 185: call to login"
+    },
+    {
+      "caller": "send_report_email",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py",
+      "callee": "sendmail",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 189,
+      "evidence": "Line 189: call to sendmail"
+    },
+    {
+      "caller": "send_report_email",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py",
+      "callee": "quit",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 191,
+      "evidence": "Line 191: call to quit"
+    },
+    {
+      "caller": "generate_and_archive",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py",
+      "callee": "generate_sales_report",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 199,
+      "evidence": "Line 199: call to generate_sales_report"
+    },
+    {
+      "caller": "generate_and_archive",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py",
+      "callee": "_archive_to_database",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 210,
+      "evidence": "Line 210: call to _archive_to_database"
+    },
+    {
+      "caller": "export_to_pdf",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py",
+      "callee": "print",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 140,
+      "evidence": "Line 140: call to print"
+    },
+    {
+      "caller": "cleanup_temp_files",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py",
+      "callee": "remove",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 162,
+      "evidence": "Line 162: call to remove"
+    },
+    {
+      "caller": "send_report_email",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py",
+      "callee": "print",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 194,
+      "evidence": "Line 194: call to print"
+    },
+    {
+      "caller": "generate_and_archive",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py",
+      "callee": "open",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 206,
+      "evidence": "Line 206: call to open"
+    },
+    {
+      "caller": "generate_and_archive",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py",
+      "callee": "read",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 207,
+      "evidence": "Line 207: call to read"
+    },
+    {
+      "caller": "export_to_pdf",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py",
+      "callee": "add_text",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 131,
+      "evidence": "Line 131: call to add_text"
+    },
+    {
+      "caller": "export_to_pdf",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\report_generator.py",
+      "callee": "str",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 131,
+      "evidence": "Line 131: call to str"
+    },
+    {
+      "caller": "init_db",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "callee": "connect",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 17,
+      "evidence": "Line 17: call to connect"
+    },
+    {
+      "caller": "init_db",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "callee": "print",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 18,
+      "evidence": "Line 18: call to print"
+    },
+    {
+      "caller": "get_user",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "callee": "cursor",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 27,
+      "evidence": "Line 27: call to cursor"
+    },
+    {
+      "caller": "get_user",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "callee": "execute",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 28,
+      "evidence": "Line 28: call to execute"
+    },
+    {
+      "caller": "get_user",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "callee": "fetchone",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 29,
+      "evidence": "Line 29: call to fetchone"
+    },
+    {
+      "caller": "authenticate_user",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "callee": "cursor",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 38,
+      "evidence": "Line 38: call to cursor"
+    },
+    {
+      "caller": "authenticate_user",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "callee": "execute",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 39,
+      "evidence": "Line 39: call to execute"
+    },
+    {
+      "caller": "authenticate_user",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "callee": "fetchone",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 40,
+      "evidence": "Line 40: call to fetchone"
+    },
+    {
+      "caller": "hash_password",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "callee": "hexdigest",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 51,
+      "evidence": "Line 51: call to hexdigest"
+    },
+    {
+      "caller": "create_user",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "callee": "hash_password",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 55,
+      "evidence": "Line 55: call to hash_password"
+    },
+    {
+      "caller": "create_user",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "callee": "cursor",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 59,
+      "evidence": "Line 59: call to cursor"
+    },
+    {
+      "caller": "create_user",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "callee": "commit",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 67,
+      "evidence": "Line 67: call to commit"
+    },
+    {
+      "caller": "update_user_role",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "callee": "cursor",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 80,
+      "evidence": "Line 80: call to cursor"
+    },
+    {
+      "caller": "update_user_role",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "callee": "execute",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 81,
+      "evidence": "Line 81: call to execute"
+    },
+    {
+      "caller": "update_user_role",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "callee": "commit",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 82,
+      "evidence": "Line 82: call to commit"
+    },
+    {
+      "caller": "delete_user",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "callee": "cursor",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 89,
+      "evidence": "Line 89: call to cursor"
+    },
+    {
+      "caller": "delete_user",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "callee": "execute",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 90,
+      "evidence": "Line 90: call to execute"
+    },
+    {
+      "caller": "delete_user",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "callee": "commit",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 91,
+      "evidence": "Line 91: call to commit"
+    },
+    {
+      "caller": "get_all_users",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "callee": "cursor",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 96,
+      "evidence": "Line 96: call to cursor"
+    },
+    {
+      "caller": "get_all_users",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "callee": "execute",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 97,
+      "evidence": "Line 97: call to execute"
+    },
+    {
+      "caller": "get_all_users",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "callee": "fetchall",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 100,
+      "evidence": "Line 100: call to fetchall"
+    },
+    {
+      "caller": "get_user",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "callee": "init_db",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 23,
+      "evidence": "Line 23: call to init_db"
+    },
+    {
+      "caller": "get_user",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "callee": "str",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 26,
+      "evidence": "Line 26: call to str"
+    },
+    {
+      "caller": "create_user",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "callee": "execute",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 62,
+      "evidence": "Line 62: call to execute"
+    },
+    {
+      "caller": "update_user_role",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "callee": "str",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 79,
+      "evidence": "Line 79: call to str"
+    },
+    {
+      "caller": "delete_user",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "callee": "str",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 88,
+      "evidence": "Line 88: call to str"
+    },
+    {
+      "caller": "export_users_to_file",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "callee": "open",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 105,
+      "evidence": "Line 105: call to open"
+    },
+    {
+      "caller": "export_users_to_file",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "callee": "get_all_users",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 106,
+      "evidence": "Line 106: call to get_all_users"
+    },
+    {
+      "caller": "hash_password",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "callee": "sha1",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 51,
+      "evidence": "Line 51: call to sha1"
+    },
+    {
+      "caller": "export_users_to_file",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "callee": "write",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 108,
+      "evidence": "Line 108: call to write"
+    },
+    {
+      "caller": "hash_password",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "callee": "encode",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 51,
+      "evidence": "Line 51: call to encode"
+    },
+    {
+      "caller": "update_user_role",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\legacy_codebase\\user_service.py",
+      "callee": "str",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 79,
+      "evidence": "Line 79: call to str"
+    }
+  ],
+  "entry_points": []
+}

@@ -1,0 +1,27 @@
+graph TB
+  subgraph Entrypoints ["⚡ Entry Points & Request Routing"]
+    ep_ActionServlet["⚡ ActionServlet [*.do]"]
+    ep_UserActionPath["⚡ UserActionPath [/user.do]"]
+    comp_ActionServlet["🧭 ActionServlet (CONTROLLER)"]
+    comp_UserAction["🧭 UserAction (ACTION)"]
+    comp_UserActionPath["🧭 UserActionPath (CONTROLLER)"]
+  end
+
+  subgraph Application ["⚙️ Core Business Logic & Domain Services"]
+    comp_UserService["⚙️ UserService (Java)"]
+  end
+
+  subgraph Persistence ["💾 Data Access & Persistence"]
+    comp_UserDAO["💾 UserDAO (DAO)"]
+  end
+
+  subgraph Storage ["🗄️ Databases & Storage"]
+    db_H2[("🗄️ H2 Database 2.2.224")]
+  end
+
+  comp_ActionServlet -->|DISPATCHES_TO| comp_UserAction
+  comp_UserAction -->|CALLS| comp_UserService
+  comp_UserService -->|CALLS| comp_UserDAO
+  comp_UserDAO -->|QUERIES| db_H2
+  comp_ActionServlet -->|dispatches to| comp_UserActionPath
+  comp_UserActionPath -->|invokes| comp_UserService

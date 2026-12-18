@@ -1,0 +1,3156 @@
+{
+  "request_id": "test-java-e2e",
+  "repository_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master",
+  "timestamp": "2026-12-04T08:48:43.830659+00:00",
+  "summary": {
+    "total_folders": 19,
+    "total_files": 39,
+    "source_files": 14,
+    "code_lines": 618,
+    "parsing_metrics": {
+      "files_eligible": 14,
+      "files_attempted": 14,
+      "files_parsed": 7,
+      "files_partially_parsed": 0,
+      "files_failed": 0,
+      "files_unsupported": 7,
+      "files_skipped": 25,
+      "files_with_syntax_errors": 0,
+      "total_symbols": 26,
+      "classes_count": 5,
+      "methods_count": 17,
+      "functions_count": 0,
+      "api_endpoints_count": 2,
+      "database_definitions_count": 0,
+      "active_grammars_count": 13,
+      "supported_languages": [
+        "python",
+        "java",
+        "csharp",
+        "javascript",
+        "typescript",
+        "tsx",
+        "c",
+        "cpp",
+        "go",
+        "php",
+        "kotlin",
+        "sql",
+        "cobol"
+      ]
+    },
+    "semantic_metrics": {
+      "files_analyzed": 0,
+      "llm_available": false,
+      "provider_status": {
+        "available": false,
+        "provider": "none",
+        "model": "none",
+        "cached_entries": 60,
+        "error": null
+      }
+    }
+  },
+  "folder_tree": {
+    "name": "javaee-legacy-app-example-master",
+    "path": "",
+    "type": "directory",
+    "children": [
+      {
+        "name": "app-ear",
+        "path": "app-ear",
+        "type": "directory",
+        "children": [
+          {
+            "name": "META-INF",
+            "path": "app-ear/META-INF",
+            "type": "directory",
+            "children": [
+              {
+                "name": "application.xml",
+                "path": "app-ear/META-INF/application.xml",
+                "type": "file",
+                "file_type": "UNKNOWN",
+                "language": null,
+                "size": 568,
+                "lines": 13
+              }
+            ]
+          },
+          {
+            "name": ".project",
+            "path": "app-ear/.project",
+            "type": "file",
+            "file_type": "UNKNOWN",
+            "language": null,
+            "size": 680,
+            "lines": 25
+          }
+        ]
+      },
+      {
+        "name": "app-ejb",
+        "path": "app-ejb",
+        "type": "directory",
+        "children": [
+          {
+            "name": "src",
+            "path": "app-ejb/src",
+            "type": "directory",
+            "children": [
+              {
+                "name": "com",
+                "path": "app-ejb/src/com",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "example",
+                    "path": "app-ejb/src/com/example",
+                    "type": "directory",
+                    "children": [
+                      {
+                        "name": "jaas",
+                        "path": "app-ejb/src/com/example/jaas",
+                        "type": "directory",
+                        "children": [
+                          {
+                            "name": "MyLoginModule.java",
+                            "path": "app-ejb/src/com/example/jaas/MyLoginModule.java",
+                            "type": "file",
+                            "file_type": "UNKNOWN",
+                            "language": null,
+                            "size": 3790,
+                            "lines": 107
+                          },
+                          {
+                            "name": "MyPrincipal.java",
+                            "path": "app-ejb/src/com/example/jaas/MyPrincipal.java",
+                            "type": "file",
+                            "file_type": "UNKNOWN",
+                            "language": null,
+                            "size": 275,
+                            "lines": 12
+                          }
+                        ]
+                      },
+                      {
+                        "name": "RegistrationBean.java",
+                        "path": "app-ejb/src/com/example/RegistrationBean.java",
+                        "type": "file",
+                        "file_type": "UNKNOWN",
+                        "language": null,
+                        "size": 695,
+                        "lines": 19
+                      },
+                      {
+                        "name": "RegistrationEJB.java",
+                        "path": "app-ejb/src/com/example/RegistrationEJB.java",
+                        "type": "file",
+                        "file_type": "UNKNOWN",
+                        "language": null,
+                        "size": 228,
+                        "lines": 6
+                      },
+                      {
+                        "name": "RegistrationHome.java",
+                        "path": "app-ejb/src/com/example/RegistrationHome.java",
+                        "type": "file",
+                        "file_type": "UNKNOWN",
+                        "language": null,
+                        "size": 253,
+                        "lines": 7
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "META-INF",
+                "path": "app-ejb/src/META-INF",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "ejb-jar.xml",
+                    "path": "app-ejb/src/META-INF/ejb-jar.xml",
+                    "type": "file",
+                    "file_type": "UNKNOWN",
+                    "language": null,
+                    "size": 1339,
+                    "lines": 35
+                  },
+                  {
+                    "name": "jboss.xml",
+                    "path": "app-ejb/src/META-INF/jboss.xml",
+                    "type": "file",
+                    "file_type": "UNKNOWN",
+                    "language": null,
+                    "size": 466,
+                    "lines": 11
+                  },
+                  {
+                    "name": "MANIFEST.MF",
+                    "path": "app-ejb/src/META-INF/MANIFEST.MF",
+                    "type": "file",
+                    "file_type": "UNKNOWN",
+                    "language": null,
+                    "size": 39,
+                    "lines": 2
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": ".classpath",
+            "path": "app-ejb/.classpath",
+            "type": "file",
+            "file_type": "UNKNOWN",
+            "language": null,
+            "size": 782,
+            "lines": 16
+          },
+          {
+            "name": ".project",
+            "path": "app-ejb/.project",
+            "type": "file",
+            "file_type": "UNKNOWN",
+            "language": null,
+            "size": 852,
+            "lines": 30
+          }
+        ]
+      },
+      {
+        "name": "app-web",
+        "path": "app-web",
+        "type": "directory",
+        "children": [
+          {
+            "name": "src",
+            "path": "app-web/src",
+            "type": "directory",
+            "children": [
+              {
+                "name": "com",
+                "path": "app-web/src/com",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "example",
+                    "path": "app-web/src/com/example",
+                    "type": "directory",
+                    "children": [
+                      {
+                        "name": "RegisterAction.java",
+                        "path": "app-web/src/com/example/RegisterAction.java",
+                        "type": "file",
+                        "file_type": "UNKNOWN",
+                        "language": null,
+                        "size": 1105,
+                        "lines": 24
+                      },
+                      {
+                        "name": "SecureAction.java",
+                        "path": "app-web/src/com/example/SecureAction.java",
+                        "type": "file",
+                        "file_type": "UNKNOWN",
+                        "language": null,
+                        "size": 561,
+                        "lines": 13
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "WebRoot",
+            "path": "app-web/WebRoot",
+            "type": "directory",
+            "children": [
+              {
+                "name": "jaas",
+                "path": "app-web/WebRoot/jaas",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "login.jsp",
+                    "path": "app-web/WebRoot/jaas/login.jsp",
+                    "type": "file",
+                    "file_type": "UNKNOWN",
+                    "language": null,
+                    "size": 497,
+                    "lines": 18
+                  },
+                  {
+                    "name": "login_error.jsp",
+                    "path": "app-web/WebRoot/jaas/login_error.jsp",
+                    "type": "file",
+                    "file_type": "UNKNOWN",
+                    "language": null,
+                    "size": 311,
+                    "lines": 15
+                  },
+                  {
+                    "name": "logoff.jsp",
+                    "path": "app-web/WebRoot/jaas/logoff.jsp",
+                    "type": "file",
+                    "file_type": "UNKNOWN",
+                    "language": null,
+                    "size": 708,
+                    "lines": 21
+                  }
+                ]
+              },
+              {
+                "name": "META-INF",
+                "path": "app-web/WebRoot/META-INF",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "MANIFEST.MF",
+                    "path": "app-web/WebRoot/META-INF/MANIFEST.MF",
+                    "type": "file",
+                    "file_type": "UNKNOWN",
+                    "language": null,
+                    "size": 39,
+                    "lines": 2
+                  }
+                ]
+              },
+              {
+                "name": "secure",
+                "path": "app-web/WebRoot/secure",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "index.jsp",
+                    "path": "app-web/WebRoot/secure/index.jsp",
+                    "type": "file",
+                    "file_type": "UNKNOWN",
+                    "language": null,
+                    "size": 440,
+                    "lines": 18
+                  }
+                ]
+              },
+              {
+                "name": "WEB-INF",
+                "path": "app-web/WebRoot/WEB-INF",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "lib",
+                    "path": "app-web/WebRoot/WEB-INF/lib",
+                    "type": "directory",
+                    "children": [
+                      {
+                        "name": "commons-beanutils.jar",
+                        "path": "app-web/WebRoot/WEB-INF/lib/commons-beanutils.jar",
+                        "type": "file",
+                        "file_type": "UNKNOWN",
+                        "language": null,
+                        "size": 118726,
+                        "lines": 0
+                      },
+                      {
+                        "name": "commons-collections.jar",
+                        "path": "app-web/WebRoot/WEB-INF/lib/commons-collections.jar",
+                        "type": "file",
+                        "file_type": "UNKNOWN",
+                        "language": null,
+                        "size": 165119,
+                        "lines": 0
+                      },
+                      {
+                        "name": "commons-digester.jar",
+                        "path": "app-web/WebRoot/WEB-INF/lib/commons-digester.jar",
+                        "type": "file",
+                        "file_type": "UNKNOWN",
+                        "language": null,
+                        "size": 109096,
+                        "lines": 0
+                      },
+                      {
+                        "name": "commons-fileupload.jar",
+                        "path": "app-web/WebRoot/WEB-INF/lib/commons-fileupload.jar",
+                        "type": "file",
+                        "file_type": "UNKNOWN",
+                        "language": null,
+                        "size": 22379,
+                        "lines": 0
+                      },
+                      {
+                        "name": "commons-lang.jar",
+                        "path": "app-web/WebRoot/WEB-INF/lib/commons-lang.jar",
+                        "type": "file",
+                        "file_type": "UNKNOWN",
+                        "language": null,
+                        "size": 63980,
+                        "lines": 0
+                      },
+                      {
+                        "name": "commons-logging.jar",
+                        "path": "app-web/WebRoot/WEB-INF/lib/commons-logging.jar",
+                        "type": "file",
+                        "file_type": "UNKNOWN",
+                        "language": null,
+                        "size": 31605,
+                        "lines": 0
+                      },
+                      {
+                        "name": "commons-validator.jar",
+                        "path": "app-web/WebRoot/WEB-INF/lib/commons-validator.jar",
+                        "type": "file",
+                        "file_type": "UNKNOWN",
+                        "language": null,
+                        "size": 46865,
+                        "lines": 0
+                      },
+                      {
+                        "name": "jakarta-oro.jar",
+                        "path": "app-web/WebRoot/WEB-INF/lib/jakarta-oro.jar",
+                        "type": "file",
+                        "file_type": "UNKNOWN",
+                        "language": null,
+                        "size": 65368,
+                        "lines": 0
+                      },
+                      {
+                        "name": "struts-legacy.jar",
+                        "path": "app-web/WebRoot/WEB-INF/lib/struts-legacy.jar",
+                        "type": "file",
+                        "file_type": "UNKNOWN",
+                        "language": null,
+                        "size": 10518,
+                        "lines": 0
+                      },
+                      {
+                        "name": "struts.jar",
+                        "path": "app-web/WebRoot/WEB-INF/lib/struts.jar",
+                        "type": "file",
+                        "file_type": "UNKNOWN",
+                        "language": null,
+                        "size": 498051,
+                        "lines": 0
+                      }
+                    ]
+                  },
+                  {
+                    "name": "jboss-web.xml",
+                    "path": "app-web/WebRoot/WEB-INF/jboss-web.xml",
+                    "type": "file",
+                    "file_type": "UNKNOWN",
+                    "language": null,
+                    "size": 286,
+                    "lines": 5
+                  },
+                  {
+                    "name": "struts-config.xml",
+                    "path": "app-web/WebRoot/WEB-INF/struts-config.xml",
+                    "type": "file",
+                    "file_type": "UNKNOWN",
+                    "language": null,
+                    "size": 416,
+                    "lines": 9
+                  },
+                  {
+                    "name": "web.xml",
+                    "path": "app-web/WebRoot/WEB-INF/web.xml",
+                    "type": "file",
+                    "file_type": "UNKNOWN",
+                    "language": null,
+                    "size": 1724,
+                    "lines": 50
+                  }
+                ]
+              },
+              {
+                "name": "index.jsp",
+                "path": "app-web/WebRoot/index.jsp",
+                "type": "file",
+                "file_type": "UNKNOWN",
+                "language": null,
+                "size": 368,
+                "lines": 15
+              },
+              {
+                "name": "register.jsp",
+                "path": "app-web/WebRoot/register.jsp",
+                "type": "file",
+                "file_type": "UNKNOWN",
+                "language": null,
+                "size": 494,
+                "lines": 18
+              },
+              {
+                "name": "register_confirmation.jsp",
+                "path": "app-web/WebRoot/register_confirmation.jsp",
+                "type": "file",
+                "file_type": "UNKNOWN",
+                "language": null,
+                "size": 324,
+                "lines": 15
+              }
+            ]
+          },
+          {
+            "name": ".classpath",
+            "path": "app-web/.classpath",
+            "type": "file",
+            "file_type": "UNKNOWN",
+            "language": null,
+            "size": 1712,
+            "lines": 28
+          },
+          {
+            "name": ".project",
+            "path": "app-web/.project",
+            "type": "file",
+            "file_type": "UNKNOWN",
+            "language": null,
+            "size": 907,
+            "lines": 31
+          }
+        ]
+      },
+      {
+        "name": ".gitignore",
+        "path": ".gitignore",
+        "type": "file",
+        "file_type": "UNKNOWN",
+        "language": null,
+        "size": 74,
+        "lines": 5
+      },
+      {
+        "name": "README.md",
+        "path": "README.md",
+        "type": "file",
+        "file_type": "UNKNOWN",
+        "language": null,
+        "size": 2297,
+        "lines": 48
+      }
+    ]
+  },
+  "folders": [
+    {
+      "path": "",
+      "name": "javaee-legacy-app-example-master",
+      "subfolders": [
+        "app-ear",
+        "app-ejb",
+        "app-web"
+      ],
+      "files": [
+        ".gitignore",
+        "README.md"
+      ],
+      "file_count": 2,
+      "is_empty": false
+    },
+    {
+      "path": "app-ear",
+      "name": "app-ear",
+      "subfolders": [
+        "app-ear/META-INF"
+      ],
+      "files": [
+        "app-ear/.project"
+      ],
+      "file_count": 1,
+      "is_empty": false
+    },
+    {
+      "path": "app-ear/META-INF",
+      "name": "META-INF",
+      "subfolders": [],
+      "files": [
+        "app-ear/META-INF/application.xml"
+      ],
+      "file_count": 1,
+      "is_empty": false
+    },
+    {
+      "path": "app-ejb",
+      "name": "app-ejb",
+      "subfolders": [
+        "app-ejb/src"
+      ],
+      "files": [
+        "app-ejb/.classpath",
+        "app-ejb/.project"
+      ],
+      "file_count": 2,
+      "is_empty": false
+    },
+    {
+      "path": "app-ejb/src",
+      "name": "src",
+      "subfolders": [
+        "app-ejb/src/com",
+        "app-ejb/src/META-INF"
+      ],
+      "files": [],
+      "file_count": 0,
+      "is_empty": false
+    },
+    {
+      "path": "app-ejb/src/com",
+      "name": "com",
+      "subfolders": [
+        "app-ejb/src/com/example"
+      ],
+      "files": [],
+      "file_count": 0,
+      "is_empty": false
+    },
+    {
+      "path": "app-ejb/src/com/example",
+      "name": "example",
+      "subfolders": [
+        "app-ejb/src/com/example/jaas"
+      ],
+      "files": [
+        "app-ejb/src/com/example/RegistrationBean.java",
+        "app-ejb/src/com/example/RegistrationEJB.java",
+        "app-ejb/src/com/example/RegistrationHome.java"
+      ],
+      "file_count": 3,
+      "is_empty": false
+    },
+    {
+      "path": "app-ejb/src/com/example/jaas",
+      "name": "jaas",
+      "subfolders": [],
+      "files": [
+        "app-ejb/src/com/example/jaas/MyLoginModule.java",
+        "app-ejb/src/com/example/jaas/MyPrincipal.java"
+      ],
+      "file_count": 2,
+      "is_empty": false
+    },
+    {
+      "path": "app-ejb/src/META-INF",
+      "name": "META-INF",
+      "subfolders": [],
+      "files": [
+        "app-ejb/src/META-INF/ejb-jar.xml",
+        "app-ejb/src/META-INF/jboss.xml",
+        "app-ejb/src/META-INF/MANIFEST.MF"
+      ],
+      "file_count": 3,
+      "is_empty": false
+    },
+    {
+      "path": "app-web",
+      "name": "app-web",
+      "subfolders": [
+        "app-web/src",
+        "app-web/WebRoot"
+      ],
+      "files": [
+        "app-web/.classpath",
+        "app-web/.project"
+      ],
+      "file_count": 2,
+      "is_empty": false
+    },
+    {
+      "path": "app-web/src",
+      "name": "src",
+      "subfolders": [
+        "app-web/src/com"
+      ],
+      "files": [],
+      "file_count": 0,
+      "is_empty": false
+    },
+    {
+      "path": "app-web/src/com",
+      "name": "com",
+      "subfolders": [
+        "app-web/src/com/example"
+      ],
+      "files": [],
+      "file_count": 0,
+      "is_empty": false
+    },
+    {
+      "path": "app-web/src/com/example",
+      "name": "example",
+      "subfolders": [],
+      "files": [
+        "app-web/src/com/example/RegisterAction.java",
+        "app-web/src/com/example/SecureAction.java"
+      ],
+      "file_count": 2,
+      "is_empty": false
+    },
+    {
+      "path": "app-web/WebRoot",
+      "name": "WebRoot",
+      "subfolders": [
+        "app-web/WebRoot/jaas",
+        "app-web/WebRoot/META-INF",
+        "app-web/WebRoot/secure",
+        "app-web/WebRoot/WEB-INF"
+      ],
+      "files": [
+        "app-web/WebRoot/index.jsp",
+        "app-web/WebRoot/register.jsp",
+        "app-web/WebRoot/register_confirmation.jsp"
+      ],
+      "file_count": 3,
+      "is_empty": false
+    },
+    {
+      "path": "app-web/WebRoot/jaas",
+      "name": "jaas",
+      "subfolders": [],
+      "files": [
+        "app-web/WebRoot/jaas/login.jsp",
+        "app-web/WebRoot/jaas/login_error.jsp",
+        "app-web/WebRoot/jaas/logoff.jsp"
+      ],
+      "file_count": 3,
+      "is_empty": false
+    },
+    {
+      "path": "app-web/WebRoot/META-INF",
+      "name": "META-INF",
+      "subfolders": [],
+      "files": [
+        "app-web/WebRoot/META-INF/MANIFEST.MF"
+      ],
+      "file_count": 1,
+      "is_empty": false
+    },
+    {
+      "path": "app-web/WebRoot/secure",
+      "name": "secure",
+      "subfolders": [],
+      "files": [
+        "app-web/WebRoot/secure/index.jsp"
+      ],
+      "file_count": 1,
+      "is_empty": false
+    },
+    {
+      "path": "app-web/WebRoot/WEB-INF",
+      "name": "WEB-INF",
+      "subfolders": [
+        "app-web/WebRoot/WEB-INF/lib"
+      ],
+      "files": [
+        "app-web/WebRoot/WEB-INF/jboss-web.xml",
+        "app-web/WebRoot/WEB-INF/struts-config.xml",
+        "app-web/WebRoot/WEB-INF/web.xml"
+      ],
+      "file_count": 3,
+      "is_empty": false
+    },
+    {
+      "path": "app-web/WebRoot/WEB-INF/lib",
+      "name": "lib",
+      "subfolders": [],
+      "files": [
+        "app-web/WebRoot/WEB-INF/lib/commons-beanutils.jar",
+        "app-web/WebRoot/WEB-INF/lib/commons-collections.jar",
+        "app-web/WebRoot/WEB-INF/lib/commons-digester.jar",
+        "app-web/WebRoot/WEB-INF/lib/commons-fileupload.jar",
+        "app-web/WebRoot/WEB-INF/lib/commons-lang.jar",
+        "app-web/WebRoot/WEB-INF/lib/commons-logging.jar",
+        "app-web/WebRoot/WEB-INF/lib/commons-validator.jar",
+        "app-web/WebRoot/WEB-INF/lib/jakarta-oro.jar",
+        "app-web/WebRoot/WEB-INF/lib/struts-legacy.jar",
+        "app-web/WebRoot/WEB-INF/lib/struts.jar"
+      ],
+      "file_count": 10,
+      "is_empty": false
+    }
+  ],
+  "files": [
+    {
+      "path": ".gitignore",
+      "type": "CONFIGURATION",
+      "language": "properties",
+      "size": 74,
+      "hash": "bb6ec3d789bcfa09251ff5b6347a7ba3eabf39e0fd231703d56c24bd2f04cf67",
+      "lines_total": 6,
+      "lines_blank": 1,
+      "lines_comment": 0,
+      "lines_code": 5,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 90,
+      "tree_sitter_status": "SKIPPED_NON_SOURCE",
+      "llm_status": "SKIPPED_NON_SOURCE",
+      "purpose": "CONFIGURATION file: .gitignore.",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Non-source or configuration file excluded from AST code parsing"
+      ]
+    },
+    {
+      "path": "README.md",
+      "type": "DOCUMENTATION",
+      "language": "markdown",
+      "size": 2297,
+      "hash": "8f0d4e74003a04e7d04607a513aa7d65ec2c5af36ad45009aef9b54febfe9fc9",
+      "lines_total": 62,
+      "lines_blank": 14,
+      "lines_comment": 0,
+      "lines_code": 48,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "SKIPPED_NON_SOURCE",
+      "llm_status": "SKIPPED_NON_SOURCE",
+      "purpose": "DOCUMENTATION file: README.md.",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Non-source or configuration file excluded from AST code parsing"
+      ]
+    },
+    {
+      "path": "app-ear/.project",
+      "type": "CONFIGURATION",
+      "language": "xml",
+      "size": 680,
+      "hash": "10d1684ddb7638062a370b0aeb8d59d86e60ff796f3c27fe85d8d9c08e693628",
+      "lines_total": 25,
+      "lines_blank": 0,
+      "lines_comment": 0,
+      "lines_code": 25,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 85,
+      "tree_sitter_status": "SKIPPED_NON_SOURCE",
+      "llm_status": "SKIPPED_NON_SOURCE",
+      "purpose": "CONFIGURATION file: .project.",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Non-source or configuration file excluded from AST code parsing"
+      ]
+    },
+    {
+      "path": "app-ear/META-INF/application.xml",
+      "type": "CONFIGURATION",
+      "language": "xml",
+      "size": 568,
+      "hash": "f5529451cf3bcc9429ae2f28d9a1b658deb66993e778426aaa06d9c418b884f8",
+      "lines_total": 13,
+      "lines_blank": 0,
+      "lines_comment": 0,
+      "lines_code": 13,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 90,
+      "tree_sitter_status": "SKIPPED_NON_SOURCE",
+      "llm_status": "SKIPPED_NON_SOURCE",
+      "purpose": "CONFIGURATION file: application.xml.",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Non-source or configuration file excluded from AST code parsing"
+      ]
+    },
+    {
+      "path": "app-ejb/.classpath",
+      "type": "CONFIGURATION",
+      "language": "xml",
+      "size": 782,
+      "hash": "2bc7fd9ca8c8f3ca4e169ee94028cee48a0ff39d035d4bc793bda4953393ef6c",
+      "lines_total": 16,
+      "lines_blank": 0,
+      "lines_comment": 0,
+      "lines_code": 16,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 85,
+      "tree_sitter_status": "SKIPPED_NON_SOURCE",
+      "llm_status": "SKIPPED_NON_SOURCE",
+      "purpose": "CONFIGURATION file: .classpath.",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Non-source or configuration file excluded from AST code parsing"
+      ]
+    },
+    {
+      "path": "app-ejb/.project",
+      "type": "CONFIGURATION",
+      "language": "xml",
+      "size": 852,
+      "hash": "d75603c208b11bd357db0135a7c47c98c35f732120d3e737498f791e1e71d6d1",
+      "lines_total": 30,
+      "lines_blank": 0,
+      "lines_comment": 0,
+      "lines_code": 30,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 85,
+      "tree_sitter_status": "SKIPPED_NON_SOURCE",
+      "llm_status": "SKIPPED_NON_SOURCE",
+      "purpose": "CONFIGURATION file: .project.",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Non-source or configuration file excluded from AST code parsing"
+      ]
+    },
+    {
+      "path": "app-ejb/src/com/example/RegistrationBean.java",
+      "type": "SOURCE_CODE",
+      "language": "java",
+      "size": 695,
+      "hash": "2b9b268a855d0ac1bc81827a9dc13cfe7e5301b9a6221f94614bf3a301b86d32",
+      "lines_total": 29,
+      "lines_blank": 10,
+      "lines_comment": 0,
+      "lines_code": 19,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "PARSED",
+      "llm_status": "LLM_UNAVAILABLE",
+      "purpose": "java file. Defines class/type structure: RegistrationBean; implements 6 function/method declaration(s).",
+      "business_logic": [],
+      "classes_count": 1,
+      "methods_count": 6,
+      "functions_count": 0,
+      "symbols_count": 7,
+      "classes": [
+        {
+          "name": "RegistrationBean",
+          "kind": "class",
+          "start_line": 9,
+          "end_line": 29,
+          "start_col": 0,
+          "end_col": 1,
+          "superclasses": [],
+          "interfaces": [],
+          "annotations": [],
+          "fields": [],
+          "methods": [],
+          "docstring": null
+        }
+      ],
+      "functions": [],
+      "methods": [
+        {
+          "name": "register",
+          "kind": "method",
+          "start_line": 11,
+          "end_line": 13,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "RegistrationBean",
+          "parameters": [
+            {
+              "name": "username",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "password",
+              "type": "String",
+              "default_value": null
+            }
+          ],
+          "return_type": "String",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 3
+        },
+        {
+          "name": "ejbCreate",
+          "kind": "method",
+          "start_line": 15,
+          "end_line": 15,
+          "start_col": 1,
+          "end_col": 28,
+          "parent_class": "RegistrationBean",
+          "parameters": [],
+          "return_type": "void",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 1
+        },
+        {
+          "name": "ejbActivate",
+          "kind": "method",
+          "start_line": 17,
+          "end_line": 18,
+          "start_col": 1,
+          "end_col": 67,
+          "parent_class": "RegistrationBean",
+          "parameters": [],
+          "return_type": "void",
+          "annotations": [
+            "@Override"
+          ],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 2
+        },
+        {
+          "name": "ejbPassivate",
+          "kind": "method",
+          "start_line": 20,
+          "end_line": 21,
+          "start_col": 1,
+          "end_col": 68,
+          "parent_class": "RegistrationBean",
+          "parameters": [],
+          "return_type": "void",
+          "annotations": [
+            "@Override"
+          ],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 2
+        },
+        {
+          "name": "ejbRemove",
+          "kind": "method",
+          "start_line": 23,
+          "end_line": 24,
+          "start_col": 1,
+          "end_col": 65,
+          "parent_class": "RegistrationBean",
+          "parameters": [],
+          "return_type": "void",
+          "annotations": [
+            "@Override"
+          ],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 2
+        },
+        {
+          "name": "setSessionContext",
+          "kind": "method",
+          "start_line": 26,
+          "end_line": 27,
+          "start_col": 1,
+          "end_col": 92,
+          "parent_class": "RegistrationBean",
+          "parameters": [
+            {
+              "name": "arg0",
+              "type": "SessionContext",
+              "default_value": null
+            }
+          ],
+          "return_type": "void",
+          "annotations": [
+            "@Override"
+          ],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 2
+        }
+      ],
+      "imports": [
+        {
+          "module": "java.rmi.RemoteException",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 3,
+          "end_line": 3
+        },
+        {
+          "module": "javax.ejb.EJBException",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 5,
+          "end_line": 5
+        },
+        {
+          "module": "javax.ejb.SessionBean",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 6,
+          "end_line": 6
+        },
+        {
+          "module": "javax.ejb.SessionContext",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 7,
+          "end_line": 7
+        }
+      ],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [
+        "Imports java.rmi.RemoteException",
+        "Imports javax.ejb.EJBException",
+        "Imports javax.ejb.SessionBean",
+        "Imports javax.ejb.SessionContext"
+      ],
+      "syntax_errors": [],
+      "limitations": []
+    },
+    {
+      "path": "app-ejb/src/com/example/RegistrationEJB.java",
+      "type": "SOURCE_CODE",
+      "language": "java",
+      "size": 228,
+      "hash": "953c4510577a10716b3753b2329b6965dc0b3853fcc605227c232b3e998da9b1",
+      "lines_total": 11,
+      "lines_blank": 5,
+      "lines_comment": 0,
+      "lines_code": 6,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "PARSED",
+      "llm_status": "LLM_UNAVAILABLE",
+      "purpose": "java file. implements 1 function/method declaration(s).",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 1,
+      "functions_count": 0,
+      "symbols_count": 2,
+      "classes": [],
+      "functions": [],
+      "methods": [
+        {
+          "name": "register",
+          "kind": "method",
+          "start_line": 9,
+          "end_line": 9,
+          "start_col": 1,
+          "end_col": 74,
+          "parent_class": "RegistrationEJB",
+          "parameters": [
+            {
+              "name": "username",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "password",
+              "type": "String",
+              "default_value": null
+            }
+          ],
+          "return_type": "String",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 1
+        }
+      ],
+      "imports": [
+        {
+          "module": "java.rmi.RemoteException",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 3,
+          "end_line": 3
+        },
+        {
+          "module": "javax.ejb.EJBObject",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 5,
+          "end_line": 5
+        }
+      ],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [
+        "Imports java.rmi.RemoteException",
+        "Imports javax.ejb.EJBObject"
+      ],
+      "syntax_errors": [],
+      "limitations": []
+    },
+    {
+      "path": "app-ejb/src/com/example/RegistrationHome.java",
+      "type": "SOURCE_CODE",
+      "language": "java",
+      "size": 253,
+      "hash": "721b78f72e7ab1b12fcba2ac05297e783940de11e8b872b7ce78cbe4cf5c308e",
+      "lines_total": 12,
+      "lines_blank": 5,
+      "lines_comment": 0,
+      "lines_code": 7,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "PARSED",
+      "llm_status": "LLM_UNAVAILABLE",
+      "purpose": "java file. implements 1 function/method declaration(s).",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 1,
+      "functions_count": 0,
+      "symbols_count": 2,
+      "classes": [],
+      "functions": [],
+      "methods": [
+        {
+          "name": "create",
+          "kind": "method",
+          "start_line": 10,
+          "end_line": 10,
+          "start_col": 1,
+          "end_col": 66,
+          "parent_class": "RegistrationHome",
+          "parameters": [],
+          "return_type": "RegistrationEJB",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 1
+        }
+      ],
+      "imports": [
+        {
+          "module": "java.rmi.RemoteException",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 3,
+          "end_line": 3
+        },
+        {
+          "module": "javax.ejb.CreateException",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 5,
+          "end_line": 5
+        },
+        {
+          "module": "javax.ejb.EJBHome",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 6,
+          "end_line": 6
+        }
+      ],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [
+        "Imports java.rmi.RemoteException",
+        "Imports javax.ejb.CreateException",
+        "Imports javax.ejb.EJBHome"
+      ],
+      "syntax_errors": [],
+      "limitations": []
+    },
+    {
+      "path": "app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "type": "SOURCE_CODE",
+      "language": "java",
+      "size": 3790,
+      "hash": "1d90f85b1cd3ab96d4d9da5c5501b4097d6b5b95c1bace881bcf00a3608e3015",
+      "lines_total": 135,
+      "lines_blank": 27,
+      "lines_comment": 1,
+      "lines_code": 107,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "PARSED",
+      "llm_status": "LLM_UNAVAILABLE",
+      "purpose": "java file. Defines class/type structure: MyLoginModule; implements 6 function/method declaration(s).",
+      "business_logic": [],
+      "classes_count": 1,
+      "methods_count": 6,
+      "functions_count": 0,
+      "symbols_count": 12,
+      "classes": [
+        {
+          "name": "MyLoginModule",
+          "kind": "class",
+          "start_line": 22,
+          "end_line": 135,
+          "start_col": 0,
+          "end_col": 1,
+          "superclasses": [],
+          "interfaces": [],
+          "annotations": [],
+          "fields": [],
+          "methods": [],
+          "docstring": null
+        }
+      ],
+      "functions": [],
+      "methods": [
+        {
+          "name": "initialize",
+          "kind": "method",
+          "start_line": 30,
+          "end_line": 37,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "MyLoginModule",
+          "parameters": [
+            {
+              "name": "subject",
+              "type": "Subject",
+              "default_value": null
+            },
+            {
+              "name": "callbackHandler",
+              "type": "CallbackHandler",
+              "default_value": null
+            },
+            {
+              "name": "sharedState",
+              "type": "Map<String, ?>",
+              "default_value": null
+            },
+            {
+              "name": "options",
+              "type": "Map<String, ?>",
+              "default_value": null
+            }
+          ],
+          "return_type": "void",
+          "annotations": [
+            "@Override"
+          ],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 8
+        },
+        {
+          "name": "login",
+          "kind": "method",
+          "start_line": 39,
+          "end_line": 80,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "MyLoginModule",
+          "parameters": [],
+          "return_type": "boolean",
+          "annotations": [
+            "@Override"
+          ],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "println",
+            "handle",
+            "getName",
+            "getPassword",
+            "valueOf",
+            "isValidUser",
+            "printStackTrace"
+          ],
+          "docstring": null,
+          "complexity_lines": 42
+        },
+        {
+          "name": "isValidUser",
+          "kind": "method",
+          "start_line": 82,
+          "end_line": 88,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "MyLoginModule",
+          "parameters": [
+            {
+              "name": "username",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "password",
+              "type": "String",
+              "default_value": null
+            }
+          ],
+          "return_type": "boolean",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "equals"
+          ],
+          "docstring": null,
+          "complexity_lines": 7
+        },
+        {
+          "name": "commit",
+          "kind": "method",
+          "start_line": 90,
+          "end_line": 107,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "MyLoginModule",
+          "parameters": [],
+          "return_type": "boolean",
+          "annotations": [
+            "@Override"
+          ],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "println",
+            "contains",
+            "getPrincipals",
+            "add",
+            "addMember"
+          ],
+          "docstring": null,
+          "complexity_lines": 18
+        },
+        {
+          "name": "abort",
+          "kind": "method",
+          "start_line": 109,
+          "end_line": 113,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "MyLoginModule",
+          "parameters": [],
+          "return_type": "boolean",
+          "annotations": [
+            "@Override"
+          ],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "println",
+            "logout"
+          ],
+          "docstring": null,
+          "complexity_lines": 5
+        },
+        {
+          "name": "logout",
+          "kind": "method",
+          "start_line": 115,
+          "end_line": 133,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "MyLoginModule",
+          "parameters": [],
+          "return_type": "boolean",
+          "annotations": [
+            "@Override"
+          ],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "println",
+            "getName",
+            "getPrincipals",
+            "iterator",
+            "hasNext",
+            "next",
+            "remove"
+          ],
+          "docstring": null,
+          "complexity_lines": 19
+        }
+      ],
+      "imports": [
+        {
+          "module": "java.io.IOException",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 3,
+          "end_line": 3
+        },
+        {
+          "module": "java.security.Principal",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 4,
+          "end_line": 4
+        },
+        {
+          "module": "java.security.acl.Group",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 5,
+          "end_line": 5
+        },
+        {
+          "module": "java.util.Iterator",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 6,
+          "end_line": 6
+        },
+        {
+          "module": "java.util.Map",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 7,
+          "end_line": 7
+        },
+        {
+          "module": "java.util.Set",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 8,
+          "end_line": 8
+        },
+        {
+          "module": "javax.security.auth.Subject",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 10,
+          "end_line": 10
+        },
+        {
+          "module": "javax.security.auth.callback.Callback",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 11,
+          "end_line": 11
+        },
+        {
+          "module": "javax.security.auth.callback.CallbackHandler",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 12,
+          "end_line": 12
+        },
+        {
+          "module": "javax.security.auth.callback.NameCallback",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 13,
+          "end_line": 13
+        },
+        {
+          "module": "javax.security.auth.callback.PasswordCallback",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 14,
+          "end_line": 14
+        },
+        {
+          "module": "javax.security.auth.callback.UnsupportedCallbackException",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 15,
+          "end_line": 15
+        },
+        {
+          "module": "javax.security.auth.login.LoginException",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 16,
+          "end_line": 16
+        },
+        {
+          "module": "javax.security.auth.spi.LoginModule",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 17,
+          "end_line": 17
+        },
+        {
+          "module": "org.jboss.security.SimpleGroup",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 19,
+          "end_line": 19
+        },
+        {
+          "module": "org.jboss.security.SimplePrincipal",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 20,
+          "end_line": 20
+        }
+      ],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [
+        "Imports java.io.IOException",
+        "Imports java.security.Principal",
+        "Imports java.security.acl.Group",
+        "Imports java.util.Iterator",
+        "Imports java.util.Map",
+        "Imports java.util.Set",
+        "Imports javax.security.auth.Subject",
+        "Imports javax.security.auth.callback.Callback",
+        "Imports javax.security.auth.callback.CallbackHandler",
+        "Imports javax.security.auth.callback.NameCallback"
+      ],
+      "syntax_errors": [],
+      "limitations": []
+    },
+    {
+      "path": "app-ejb/src/com/example/jaas/MyPrincipal.java",
+      "type": "SOURCE_CODE",
+      "language": "java",
+      "size": 275,
+      "hash": "343a932a271329e783579d07a6515dd00a25273661d375c31f2d4d61cadd7872",
+      "lines_total": 18,
+      "lines_blank": 6,
+      "lines_comment": 0,
+      "lines_code": 12,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "PARSED",
+      "llm_status": "LLM_UNAVAILABLE",
+      "purpose": "java file. Defines class/type structure: MyPrincipal; implements 1 function/method declaration(s).",
+      "business_logic": [],
+      "classes_count": 1,
+      "methods_count": 1,
+      "functions_count": 0,
+      "symbols_count": 4,
+      "classes": [
+        {
+          "name": "MyPrincipal",
+          "kind": "class",
+          "start_line": 5,
+          "end_line": 18,
+          "start_col": 0,
+          "end_col": 1,
+          "superclasses": [],
+          "interfaces": [],
+          "annotations": [],
+          "fields": [],
+          "methods": [],
+          "docstring": null
+        }
+      ],
+      "functions": [],
+      "methods": [
+        {
+          "name": "getName",
+          "kind": "method",
+          "start_line": 13,
+          "end_line": 16,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "MyPrincipal",
+          "parameters": [],
+          "return_type": "String",
+          "annotations": [
+            "@Override"
+          ],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 4
+        }
+      ],
+      "imports": [
+        {
+          "module": "java.security.Principal",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 3,
+          "end_line": 3
+        }
+      ],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [
+        "Imports java.security.Principal"
+      ],
+      "syntax_errors": [],
+      "limitations": []
+    },
+    {
+      "path": "app-ejb/src/META-INF/ejb-jar.xml",
+      "type": "CONFIGURATION",
+      "language": "xml",
+      "size": 1339,
+      "hash": "ce60c3f345b086320d1e107fb44e0545f606e8de635afe18d77399d94ac14e28",
+      "lines_total": 40,
+      "lines_blank": 5,
+      "lines_comment": 0,
+      "lines_code": 35,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 90,
+      "tree_sitter_status": "SKIPPED_NON_SOURCE",
+      "llm_status": "SKIPPED_NON_SOURCE",
+      "purpose": "CONFIGURATION file: ejb-jar.xml.",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Non-source or configuration file excluded from AST code parsing"
+      ]
+    },
+    {
+      "path": "app-ejb/src/META-INF/jboss.xml",
+      "type": "CONFIGURATION",
+      "language": "xml",
+      "size": 466,
+      "hash": "dbf356e507fa93fedb1bb32ffe157f5b5d0a56bf05a326b4b7c1112ecc1fa032",
+      "lines_total": 14,
+      "lines_blank": 2,
+      "lines_comment": 1,
+      "lines_code": 11,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 90,
+      "tree_sitter_status": "SKIPPED_NON_SOURCE",
+      "llm_status": "SKIPPED_NON_SOURCE",
+      "purpose": "CONFIGURATION file: jboss.xml.",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Non-source or configuration file excluded from AST code parsing"
+      ]
+    },
+    {
+      "path": "app-ejb/src/META-INF/MANIFEST.MF",
+      "type": "UNKNOWN",
+      "language": null,
+      "size": 39,
+      "hash": "4acc9fa0930443bfb74044ff6a6ea7da767c0cf64c8d50e61105b97835733a2a",
+      "lines_total": 3,
+      "lines_blank": 1,
+      "lines_comment": 0,
+      "lines_code": 2,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 30,
+      "tree_sitter_status": "SKIPPED_NON_SOURCE",
+      "llm_status": "SKIPPED_NON_SOURCE",
+      "purpose": "UNKNOWN file: MANIFEST.MF.",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Non-source or configuration file excluded from AST code parsing"
+      ]
+    },
+    {
+      "path": "app-web/.classpath",
+      "type": "CONFIGURATION",
+      "language": "xml",
+      "size": 1712,
+      "hash": "99a67f802676a0fda23e5d1424542e157c5ce8e2b1f47bf3c5287eac79180259",
+      "lines_total": 28,
+      "lines_blank": 0,
+      "lines_comment": 0,
+      "lines_code": 28,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 85,
+      "tree_sitter_status": "SKIPPED_NON_SOURCE",
+      "llm_status": "SKIPPED_NON_SOURCE",
+      "purpose": "CONFIGURATION file: .classpath.",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Non-source or configuration file excluded from AST code parsing"
+      ]
+    },
+    {
+      "path": "app-web/.project",
+      "type": "CONFIGURATION",
+      "language": "xml",
+      "size": 907,
+      "hash": "1368e45d31bf2b00967cafbcd57eded0b0d44d6c667a829a2eed51ad14b43dfb",
+      "lines_total": 31,
+      "lines_blank": 0,
+      "lines_comment": 0,
+      "lines_code": 31,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 85,
+      "tree_sitter_status": "SKIPPED_NON_SOURCE",
+      "llm_status": "SKIPPED_NON_SOURCE",
+      "purpose": "CONFIGURATION file: .project.",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Non-source or configuration file excluded from AST code parsing"
+      ]
+    },
+    {
+      "path": "app-web/src/com/example/RegisterAction.java",
+      "type": "SOURCE_CODE",
+      "language": "java",
+      "size": 1105,
+      "hash": "afd96722cc38efd1bf68037eb89664aa475ee3573ae0e0d7d6f689a57d42cca0",
+      "lines_total": 31,
+      "lines_blank": 7,
+      "lines_comment": 0,
+      "lines_code": 24,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "PARSED",
+      "llm_status": "LLM_UNAVAILABLE",
+      "purpose": "java file. Defines class/type structure: RegisterAction; implements 1 function/method declaration(s); exposes 1 HTTP API endpoint(s).",
+      "business_logic": [],
+      "classes_count": 1,
+      "methods_count": 1,
+      "functions_count": 0,
+      "symbols_count": 3,
+      "classes": [
+        {
+          "name": "RegisterAction",
+          "kind": "class",
+          "start_line": 14,
+          "end_line": 31,
+          "start_col": 0,
+          "end_col": 1,
+          "superclasses": [
+            "Action"
+          ],
+          "interfaces": [],
+          "annotations": [],
+          "fields": [],
+          "methods": [],
+          "docstring": null
+        }
+      ],
+      "functions": [],
+      "methods": [
+        {
+          "name": "execute",
+          "kind": "method",
+          "start_line": 16,
+          "end_line": 29,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "RegisterAction",
+          "parameters": [
+            {
+              "name": "mapping",
+              "type": "ActionMapping",
+              "default_value": null
+            },
+            {
+              "name": "form",
+              "type": "ActionForm",
+              "default_value": null
+            },
+            {
+              "name": "request",
+              "type": "HttpServletRequest",
+              "default_value": null
+            },
+            {
+              "name": "response",
+              "type": "HttpServletResponse",
+              "default_value": null
+            }
+          ],
+          "return_type": "ActionForward",
+          "annotations": [
+            "@Override"
+          ],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "lookup",
+            "narrow",
+            "create",
+            "register",
+            "remove",
+            "println",
+            "findForward"
+          ],
+          "docstring": null,
+          "complexity_lines": 14
+        }
+      ],
+      "imports": [
+        {
+          "module": "javax.naming.Context",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 3,
+          "end_line": 3
+        },
+        {
+          "module": "javax.naming.InitialContext",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 4,
+          "end_line": 4
+        },
+        {
+          "module": "javax.rmi.PortableRemoteObject",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 5,
+          "end_line": 5
+        },
+        {
+          "module": "javax.servlet.http.HttpServletRequest",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 6,
+          "end_line": 6
+        },
+        {
+          "module": "javax.servlet.http.HttpServletResponse",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 7,
+          "end_line": 7
+        },
+        {
+          "module": "org.apache.struts.action.Action",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 9,
+          "end_line": 9
+        },
+        {
+          "module": "org.apache.struts.action.ActionForm",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 10,
+          "end_line": 10
+        },
+        {
+          "module": "org.apache.struts.action.ActionForward",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 11,
+          "end_line": 11
+        },
+        {
+          "module": "org.apache.struts.action.ActionMapping",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 12,
+          "end_line": 12
+        }
+      ],
+      "api_endpoints": [
+        {
+          "http_method": "ALL",
+          "path": "/RegisterAction.do",
+          "handler_name": "RegisterAction.execute",
+          "framework": "Struts",
+          "start_line": 16,
+          "end_line": 29
+        }
+      ],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [
+        "Imports javax.naming.Context",
+        "Imports javax.naming.InitialContext",
+        "Imports javax.rmi.PortableRemoteObject",
+        "Imports javax.servlet.http.HttpServletRequest",
+        "Imports javax.servlet.http.HttpServletResponse",
+        "Imports org.apache.struts.action.Action",
+        "Imports org.apache.struts.action.ActionForm",
+        "Imports org.apache.struts.action.ActionForward",
+        "Imports org.apache.struts.action.ActionMapping"
+      ],
+      "syntax_errors": [],
+      "limitations": []
+    },
+    {
+      "path": "app-web/src/com/example/SecureAction.java",
+      "type": "SOURCE_CODE",
+      "language": "java",
+      "size": 561,
+      "hash": "f6044f910ab66bd943e6ee4daffbf96ffa4e44864148260669b6b4ec96498c61",
+      "lines_total": 18,
+      "lines_blank": 5,
+      "lines_comment": 0,
+      "lines_code": 13,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "PARSED",
+      "llm_status": "LLM_UNAVAILABLE",
+      "purpose": "java file. Defines class/type structure: SecureAction; implements 1 function/method declaration(s); exposes 1 HTTP API endpoint(s).",
+      "business_logic": [],
+      "classes_count": 1,
+      "methods_count": 1,
+      "functions_count": 0,
+      "symbols_count": 3,
+      "classes": [
+        {
+          "name": "SecureAction",
+          "kind": "class",
+          "start_line": 11,
+          "end_line": 18,
+          "start_col": 0,
+          "end_col": 1,
+          "superclasses": [
+            "Action"
+          ],
+          "interfaces": [],
+          "annotations": [],
+          "fields": [],
+          "methods": [],
+          "docstring": null
+        }
+      ],
+      "functions": [],
+      "methods": [
+        {
+          "name": "execute",
+          "kind": "method",
+          "start_line": 13,
+          "end_line": 16,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "SecureAction",
+          "parameters": [
+            {
+              "name": "mapping",
+              "type": "ActionMapping",
+              "default_value": null
+            },
+            {
+              "name": "form",
+              "type": "ActionForm",
+              "default_value": null
+            },
+            {
+              "name": "request",
+              "type": "HttpServletRequest",
+              "default_value": null
+            },
+            {
+              "name": "response",
+              "type": "HttpServletResponse",
+              "default_value": null
+            }
+          ],
+          "return_type": "ActionForward",
+          "annotations": [
+            "@Override"
+          ],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "findForward"
+          ],
+          "docstring": null,
+          "complexity_lines": 4
+        }
+      ],
+      "imports": [
+        {
+          "module": "javax.servlet.http.HttpServletRequest",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 3,
+          "end_line": 3
+        },
+        {
+          "module": "javax.servlet.http.HttpServletResponse",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 4,
+          "end_line": 4
+        },
+        {
+          "module": "org.apache.struts.action.Action",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 6,
+          "end_line": 6
+        },
+        {
+          "module": "org.apache.struts.action.ActionForm",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 7,
+          "end_line": 7
+        },
+        {
+          "module": "org.apache.struts.action.ActionForward",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 8,
+          "end_line": 8
+        },
+        {
+          "module": "org.apache.struts.action.ActionMapping",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 9,
+          "end_line": 9
+        }
+      ],
+      "api_endpoints": [
+        {
+          "http_method": "ALL",
+          "path": "/SecureAction.do",
+          "handler_name": "SecureAction.execute",
+          "framework": "Struts",
+          "start_line": 13,
+          "end_line": 16
+        }
+      ],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [
+        "Imports javax.servlet.http.HttpServletRequest",
+        "Imports javax.servlet.http.HttpServletResponse",
+        "Imports org.apache.struts.action.Action",
+        "Imports org.apache.struts.action.ActionForm",
+        "Imports org.apache.struts.action.ActionForward",
+        "Imports org.apache.struts.action.ActionMapping"
+      ],
+      "syntax_errors": [],
+      "limitations": []
+    },
+    {
+      "path": "app-web/WebRoot/index.jsp",
+      "type": "WEB_PAGE",
+      "language": "jsp",
+      "size": 368,
+      "hash": "3f9875163302ba268ea6f9fd71aa3b19b28ccf828bdf251a2ccbd04401218e6c",
+      "lines_total": 15,
+      "lines_blank": 0,
+      "lines_comment": 0,
+      "lines_code": 15,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "UNSUPPORTED",
+      "llm_status": "LLM_UNAVAILABLE",
+      "purpose": "WEB_PAGE file (15 lines of code, language: jsp).",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Language 'jsp' has no compatible Tree-sitter grammar loaded."
+      ]
+    },
+    {
+      "path": "app-web/WebRoot/register.jsp",
+      "type": "WEB_PAGE",
+      "language": "jsp",
+      "size": 494,
+      "hash": "71d9c349345e0729de75da84368c9f6dee1148d5ec394413af918723361e1a8d",
+      "lines_total": 21,
+      "lines_blank": 3,
+      "lines_comment": 0,
+      "lines_code": 18,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "UNSUPPORTED",
+      "llm_status": "LLM_UNAVAILABLE",
+      "purpose": "WEB_PAGE file (18 lines of code, language: jsp).",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Language 'jsp' has no compatible Tree-sitter grammar loaded."
+      ]
+    },
+    {
+      "path": "app-web/WebRoot/register_confirmation.jsp",
+      "type": "WEB_PAGE",
+      "language": "jsp",
+      "size": 324,
+      "hash": "aea720ab39d042ba34306907a99017db70ece7329fea673f1a8088ad1b59b7ce",
+      "lines_total": 15,
+      "lines_blank": 0,
+      "lines_comment": 0,
+      "lines_code": 15,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "UNSUPPORTED",
+      "llm_status": "LLM_UNAVAILABLE",
+      "purpose": "WEB_PAGE file (15 lines of code, language: jsp).",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Language 'jsp' has no compatible Tree-sitter grammar loaded."
+      ]
+    },
+    {
+      "path": "app-web/WebRoot/jaas/login.jsp",
+      "type": "WEB_PAGE",
+      "language": "jsp",
+      "size": 497,
+      "hash": "ba64f427cf62811766bba2a59ad8163519a6571e0cd06382614702bc44666be7",
+      "lines_total": 21,
+      "lines_blank": 3,
+      "lines_comment": 0,
+      "lines_code": 18,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "UNSUPPORTED",
+      "llm_status": "LLM_UNAVAILABLE",
+      "purpose": "WEB_PAGE file (18 lines of code, language: jsp).",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Language 'jsp' has no compatible Tree-sitter grammar loaded."
+      ]
+    },
+    {
+      "path": "app-web/WebRoot/jaas/login_error.jsp",
+      "type": "WEB_PAGE",
+      "language": "jsp",
+      "size": 311,
+      "hash": "612865893f67a49a56745a919956199415e29143c7c03aa7027557c41926dee1",
+      "lines_total": 17,
+      "lines_blank": 2,
+      "lines_comment": 0,
+      "lines_code": 15,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "UNSUPPORTED",
+      "llm_status": "LLM_UNAVAILABLE",
+      "purpose": "WEB_PAGE file (15 lines of code, language: jsp).",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Language 'jsp' has no compatible Tree-sitter grammar loaded."
+      ]
+    },
+    {
+      "path": "app-web/WebRoot/jaas/logoff.jsp",
+      "type": "WEB_PAGE",
+      "language": "jsp",
+      "size": 708,
+      "hash": "7d58b99b15e4701cc503e4060cac004a694657dcfe02e9d778ad53bcc6cc1b52",
+      "lines_total": 21,
+      "lines_blank": 0,
+      "lines_comment": 0,
+      "lines_code": 21,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "UNSUPPORTED",
+      "llm_status": "LLM_UNAVAILABLE",
+      "purpose": "WEB_PAGE file (21 lines of code, language: jsp).",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Language 'jsp' has no compatible Tree-sitter grammar loaded."
+      ]
+    },
+    {
+      "path": "app-web/WebRoot/META-INF/MANIFEST.MF",
+      "type": "UNKNOWN",
+      "language": null,
+      "size": 39,
+      "hash": "4acc9fa0930443bfb74044ff6a6ea7da767c0cf64c8d50e61105b97835733a2a",
+      "lines_total": 3,
+      "lines_blank": 1,
+      "lines_comment": 0,
+      "lines_code": 2,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 30,
+      "tree_sitter_status": "SKIPPED_NON_SOURCE",
+      "llm_status": "SKIPPED_NON_SOURCE",
+      "purpose": "UNKNOWN file: MANIFEST.MF.",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Non-source or configuration file excluded from AST code parsing"
+      ]
+    },
+    {
+      "path": "app-web/WebRoot/secure/index.jsp",
+      "type": "WEB_PAGE",
+      "language": "jsp",
+      "size": 440,
+      "hash": "6be19a94c60918e5331da150014c6952590011e895e495bd975aa93bcc7c8950",
+      "lines_total": 18,
+      "lines_blank": 0,
+      "lines_comment": 0,
+      "lines_code": 18,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "UNSUPPORTED",
+      "llm_status": "LLM_UNAVAILABLE",
+      "purpose": "WEB_PAGE file (18 lines of code, language: jsp).",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Language 'jsp' has no compatible Tree-sitter grammar loaded."
+      ]
+    },
+    {
+      "path": "app-web/WebRoot/WEB-INF/jboss-web.xml",
+      "type": "CONFIGURATION",
+      "language": "xml",
+      "size": 286,
+      "hash": "7883146eec72360f5a2ca4b6c03aabe104bc0441d81d929fc98ac3c46cdbf44a",
+      "lines_total": 5,
+      "lines_blank": 0,
+      "lines_comment": 0,
+      "lines_code": 5,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 90,
+      "tree_sitter_status": "SKIPPED_NON_SOURCE",
+      "llm_status": "SKIPPED_NON_SOURCE",
+      "purpose": "CONFIGURATION file: jboss-web.xml.",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Non-source or configuration file excluded from AST code parsing"
+      ]
+    },
+    {
+      "path": "app-web/WebRoot/WEB-INF/struts-config.xml",
+      "type": "CONFIGURATION",
+      "language": "xml",
+      "size": 416,
+      "hash": "e34614830af5b86b7836cca34e4605766e9d67dd078d0e7cf7eec52ca496130e",
+      "lines_total": 9,
+      "lines_blank": 0,
+      "lines_comment": 0,
+      "lines_code": 9,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 90,
+      "tree_sitter_status": "SKIPPED_NON_SOURCE",
+      "llm_status": "SKIPPED_NON_SOURCE",
+      "purpose": "CONFIGURATION file: struts-config.xml.",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Non-source or configuration file excluded from AST code parsing"
+      ]
+    },
+    {
+      "path": "app-web/WebRoot/WEB-INF/web.xml",
+      "type": "CONFIGURATION",
+      "language": "xml",
+      "size": 1724,
+      "hash": "5ecb4a49baf7a13acfc8ec8b78f5b635c8582cea5806fb01c386627cd64ce00a",
+      "lines_total": 55,
+      "lines_blank": 5,
+      "lines_comment": 0,
+      "lines_code": 50,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "SKIPPED_NON_SOURCE",
+      "llm_status": "SKIPPED_NON_SOURCE",
+      "purpose": "CONFIGURATION file: web.xml.",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Non-source or configuration file excluded from AST code parsing"
+      ]
+    },
+    {
+      "path": "app-web/WebRoot/WEB-INF/lib/commons-beanutils.jar",
+      "type": "BINARY",
+      "language": null,
+      "size": 118726,
+      "hash": "52f60e615108940b706cfbe7291a2867049da6b00479acc1499fa4a5fe1288a2",
+      "lines_total": 0,
+      "lines_blank": 0,
+      "lines_comment": 0,
+      "lines_code": 0,
+      "scan_status": "BINARY",
+      "exclusion_reason": "BINARY_CONTENT",
+      "generated": false,
+      "binary": true,
+      "line_count_sampled": false,
+      "classification_confidence": 90,
+      "tree_sitter_status": "SKIPPED_BINARY",
+      "llm_status": "SKIPPED_NON_SOURCE",
+      "purpose": "Binary asset (.jar). Structural and semantic analysis skipped.",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Binary file excluded from code parsing"
+      ]
+    },
+    {
+      "path": "app-web/WebRoot/WEB-INF/lib/commons-collections.jar",
+      "type": "BINARY",
+      "language": null,
+      "size": 165119,
+      "hash": "443c2f6379ea2d9300af4733a3ad561032139c5a7890b5876c0b33212dd478f5",
+      "lines_total": 0,
+      "lines_blank": 0,
+      "lines_comment": 0,
+      "lines_code": 0,
+      "scan_status": "BINARY",
+      "exclusion_reason": "BINARY_CONTENT",
+      "generated": false,
+      "binary": true,
+      "line_count_sampled": false,
+      "classification_confidence": 90,
+      "tree_sitter_status": "SKIPPED_BINARY",
+      "llm_status": "SKIPPED_NON_SOURCE",
+      "purpose": "Binary asset (.jar). Structural and semantic analysis skipped.",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Binary file excluded from code parsing"
+      ]
+    },
+    {
+      "path": "app-web/WebRoot/WEB-INF/lib/commons-digester.jar",
+      "type": "BINARY",
+      "language": null,
+      "size": 109096,
+      "hash": "5b43bd226c9de50fc507a30f964a8d1725b0a3d0e90ea3a0fcaeb33e641b1fc3",
+      "lines_total": 0,
+      "lines_blank": 0,
+      "lines_comment": 0,
+      "lines_code": 0,
+      "scan_status": "BINARY",
+      "exclusion_reason": "BINARY_CONTENT",
+      "generated": false,
+      "binary": true,
+      "line_count_sampled": false,
+      "classification_confidence": 90,
+      "tree_sitter_status": "SKIPPED_BINARY",
+      "llm_status": "SKIPPED_NON_SOURCE",
+      "purpose": "Binary asset (.jar). Structural and semantic analysis skipped.",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Binary file excluded from code parsing"
+      ]
+    },
+    {
+      "path": "app-web/WebRoot/WEB-INF/lib/commons-fileupload.jar",
+      "type": "BINARY",
+      "language": null,
+      "size": 22379,
+      "hash": "5263c9d60a380e53d0d4a9598f7109141e5683cb08fe86fa3f48b03493716af6",
+      "lines_total": 0,
+      "lines_blank": 0,
+      "lines_comment": 0,
+      "lines_code": 0,
+      "scan_status": "BINARY",
+      "exclusion_reason": "BINARY_CONTENT",
+      "generated": false,
+      "binary": true,
+      "line_count_sampled": false,
+      "classification_confidence": 90,
+      "tree_sitter_status": "SKIPPED_BINARY",
+      "llm_status": "SKIPPED_NON_SOURCE",
+      "purpose": "Binary asset (.jar). Structural and semantic analysis skipped.",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Binary file excluded from code parsing"
+      ]
+    },
+    {
+      "path": "app-web/WebRoot/WEB-INF/lib/commons-lang.jar",
+      "type": "BINARY",
+      "language": null,
+      "size": 63980,
+      "hash": "6e0ae5ce27b8cea232ad5534bbfedf0804798c641d5e767e71da953bbcdf4fff",
+      "lines_total": 0,
+      "lines_blank": 0,
+      "lines_comment": 0,
+      "lines_code": 0,
+      "scan_status": "BINARY",
+      "exclusion_reason": "BINARY_CONTENT",
+      "generated": false,
+      "binary": true,
+      "line_count_sampled": false,
+      "classification_confidence": 90,
+      "tree_sitter_status": "SKIPPED_BINARY",
+      "llm_status": "SKIPPED_NON_SOURCE",
+      "purpose": "Binary asset (.jar). Structural and semantic analysis skipped.",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Binary file excluded from code parsing"
+      ]
+    },
+    {
+      "path": "app-web/WebRoot/WEB-INF/lib/commons-logging.jar",
+      "type": "BINARY",
+      "language": null,
+      "size": 31605,
+      "hash": "bcfa023daea8525d6db029ea82e8f58dbf1a06006db6526d9f984dbf215d8a75",
+      "lines_total": 0,
+      "lines_blank": 0,
+      "lines_comment": 0,
+      "lines_code": 0,
+      "scan_status": "BINARY",
+      "exclusion_reason": "BINARY_CONTENT",
+      "generated": false,
+      "binary": true,
+      "line_count_sampled": false,
+      "classification_confidence": 90,
+      "tree_sitter_status": "SKIPPED_BINARY",
+      "llm_status": "SKIPPED_NON_SOURCE",
+      "purpose": "Binary asset (.jar). Structural and semantic analysis skipped.",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Binary file excluded from code parsing"
+      ]
+    },
+    {
+      "path": "app-web/WebRoot/WEB-INF/lib/commons-validator.jar",
+      "type": "BINARY",
+      "language": null,
+      "size": 46865,
+      "hash": "139fa1f5d767ef7d84a886ceae919752e26bd3df09a08193f345b5404058aebb",
+      "lines_total": 0,
+      "lines_blank": 0,
+      "lines_comment": 0,
+      "lines_code": 0,
+      "scan_status": "BINARY",
+      "exclusion_reason": "BINARY_CONTENT",
+      "generated": false,
+      "binary": true,
+      "line_count_sampled": false,
+      "classification_confidence": 90,
+      "tree_sitter_status": "SKIPPED_BINARY",
+      "llm_status": "SKIPPED_NON_SOURCE",
+      "purpose": "Binary asset (.jar). Structural and semantic analysis skipped.",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Binary file excluded from code parsing"
+      ]
+    },
+    {
+      "path": "app-web/WebRoot/WEB-INF/lib/jakarta-oro.jar",
+      "type": "BINARY",
+      "language": null,
+      "size": 65368,
+      "hash": "07d1931eab4ffdea30e3fd10b1a2f527fc881789c0692d4cdfd158c623ec5ff7",
+      "lines_total": 0,
+      "lines_blank": 0,
+      "lines_comment": 0,
+      "lines_code": 0,
+      "scan_status": "BINARY",
+      "exclusion_reason": "BINARY_CONTENT",
+      "generated": false,
+      "binary": true,
+      "line_count_sampled": false,
+      "classification_confidence": 90,
+      "tree_sitter_status": "SKIPPED_BINARY",
+      "llm_status": "SKIPPED_NON_SOURCE",
+      "purpose": "Binary asset (.jar). Structural and semantic analysis skipped.",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Binary file excluded from code parsing"
+      ]
+    },
+    {
+      "path": "app-web/WebRoot/WEB-INF/lib/struts-legacy.jar",
+      "type": "BINARY",
+      "language": null,
+      "size": 10518,
+      "hash": "ddb1301080a7001f5c447cc7a6654e7b3f247e5de21e990dcf6af0e4c7895b1c",
+      "lines_total": 0,
+      "lines_blank": 0,
+      "lines_comment": 0,
+      "lines_code": 0,
+      "scan_status": "BINARY",
+      "exclusion_reason": "BINARY_CONTENT",
+      "generated": false,
+      "binary": true,
+      "line_count_sampled": false,
+      "classification_confidence": 90,
+      "tree_sitter_status": "SKIPPED_BINARY",
+      "llm_status": "SKIPPED_NON_SOURCE",
+      "purpose": "Binary asset (.jar). Structural and semantic analysis skipped.",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Binary file excluded from code parsing"
+      ]
+    },
+    {
+      "path": "app-web/WebRoot/WEB-INF/lib/struts.jar",
+      "type": "BINARY",
+      "language": null,
+      "size": 498051,
+      "hash": "76082426cdbacab2d9cce0088a35b4fc68a79c737d44d3dfae7effae1e221179",
+      "lines_total": 0,
+      "lines_blank": 0,
+      "lines_comment": 0,
+      "lines_code": 0,
+      "scan_status": "BINARY",
+      "exclusion_reason": "BINARY_CONTENT",
+      "generated": false,
+      "binary": true,
+      "line_count_sampled": false,
+      "classification_confidence": 90,
+      "tree_sitter_status": "SKIPPED_BINARY",
+      "llm_status": "SKIPPED_NON_SOURCE",
+      "purpose": "Binary asset (.jar). Structural and semantic analysis skipped.",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Binary file excluded from code parsing"
+      ]
+    }
+  ]
+}

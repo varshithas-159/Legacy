@@ -1,0 +1,379 @@
+{
+  "request_id": "e2e-reject-routing-001",
+  "project_id": "cobol-bank-demo-main",
+  "repository_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\cobol-bank-demo-main",
+  "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+  "created_at": "2026-12-04T08:47:59.116490+00:00",
+  "updated_at": "2026-12-04T08:48:00.730493+00:00",
+  "source_languages": [
+    {
+      "name": "COBOL",
+      "file_count": 2,
+      "loc": 2821,
+      "loc_percentage": 64.5,
+      "file_percentage": 9.1,
+      "denominator_loc": 4377,
+      "denominator_files": 22,
+      "locations": [
+        "BANKMAIN.cbl",
+        "SEEDDATA.cbl"
+      ]
+    },
+    {
+      "name": "Java",
+      "file_count": 14,
+      "loc": 1152,
+      "loc_percentage": 26.3,
+      "file_percentage": 63.6,
+      "denominator_loc": 4377,
+      "denominator_files": 22,
+      "locations": [
+        "bank-modern/src/main/java/com/fnb/bank/BankApplication.java",
+        "bank-modern/src/main/java/com/fnb/bank/DataSeeder.java",
+        "bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+        "bank-modern/src/main/java/com/fnb/bank/controller/CustomerController.java",
+        "bank-modern/src/main/java/com/fnb/bank/controller/GlobalExceptionHandler.java",
+        "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+        "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+        "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+        "bank-modern/src/main/java/com/fnb/bank/repository/AccountRepository.java",
+        "bank-modern/src/main/java/com/fnb/bank/repository/CustomerRepository.java"
+      ]
+    }
+  ],
+  "source_frameworks": [
+    "Spring Boot"
+  ],
+  "source_entry_points": [],
+  "source_modules": [],
+  "detected_capabilities": [],
+  "business_domains": [],
+  "source_file_inventory": [
+    {
+      "category": "properties",
+      "count": 2
+    },
+    {
+      "category": "cobol",
+      "count": 2
+    },
+    {
+      "category": "make",
+      "count": 1
+    },
+    {
+      "category": "markdown",
+      "count": 1
+    },
+    {
+      "category": "shell",
+      "count": 1
+    },
+    {
+      "category": "xml",
+      "count": 1
+    },
+    {
+      "category": "java",
+      "count": 14
+    }
+  ],
+  "source_api_inventory": [],
+  "source_entity_inventory": [],
+  "business_rule_inventory": [
+    {
+      "rule_id": "RULE-001",
+      "name": "Workflow Rule in DataSeeder.java",
+      "what_it_does": "State transition to status status",
+      "trigger": "System request or service execution",
+      "implementation_location": {
+        "file": "source_file",
+        "method": "process",
+        "line_range": "L1-L50"
+      },
+      "participating_files_and_methods": [
+        {
+          "file": "source_file",
+          "method": "process"
+        }
+      ],
+      "outcome": "State change or computation result",
+      "dependent_operations": [
+        "Downstream workflows"
+      ],
+      "change_impact": "Requires regression validation across dependent components",
+      "severity": "MEDIUM",
+      "confidence": "MEDIUM",
+      "verification_status": "Contextual interpretation",
+      "evidence": "Static analysis observation"
+    },
+    {
+      "rule_id": "RULE-002",
+      "name": "Workflow Rule in DataSeeder.java",
+      "what_it_does": "State transition to status status",
+      "trigger": "System request or service execution",
+      "implementation_location": {
+        "file": "source_file",
+        "method": "process",
+        "line_range": "L1-L50"
+      },
+      "participating_files_and_methods": [
+        {
+          "file": "source_file",
+          "method": "process"
+        }
+      ],
+      "outcome": "State change or computation result",
+      "dependent_operations": [
+        "Downstream workflows"
+      ],
+      "change_impact": "Requires regression validation across dependent components",
+      "severity": "MEDIUM",
+      "confidence": "MEDIUM",
+      "verification_status": "Contextual interpretation",
+      "evidence": "Static analysis observation"
+    },
+    {
+      "rule_id": "RULE-003",
+      "name": "Workflow Rule in DataSeeder.java",
+      "what_it_does": "State transition to status status",
+      "trigger": "System request or service execution",
+      "implementation_location": {
+        "file": "source_file",
+        "method": "process",
+        "line_range": "L1-L50"
+      },
+      "participating_files_and_methods": [
+        {
+          "file": "source_file",
+          "method": "process"
+        }
+      ],
+      "outcome": "State change or computation result",
+      "dependent_operations": [
+        "Downstream workflows"
+      ],
+      "change_impact": "Requires regression validation across dependent components",
+      "severity": "MEDIUM",
+      "confidence": "MEDIUM",
+      "verification_status": "Contextual interpretation",
+      "evidence": "Static analysis observation"
+    },
+    {
+      "rule_id": "RULE-004",
+      "name": "Fee Calculation in AccountController.java",
+      "what_it_does": "Calculates fee using formula: body != null && body.containsKey(\"amount\")",
+      "trigger": "System request or service execution",
+      "implementation_location": {
+        "file": "source_file",
+        "method": "process",
+        "line_range": "L1-L50"
+      },
+      "participating_files_and_methods": [
+        {
+          "file": "source_file",
+          "method": "process"
+        }
+      ],
+      "outcome": "State change or computation result",
+      "dependent_operations": [
+        "Downstream workflows"
+      ],
+      "change_impact": "Requires regression validation across dependent components",
+      "severity": "MEDIUM",
+      "confidence": "MEDIUM",
+      "verification_status": "Contextual interpretation",
+      "evidence": "Static analysis observation"
+    },
+    {
+      "rule_id": "RULE-005",
+      "name": "Workflow Rule in BankingService.java",
+      "what_it_does": "Transaction boundary enforced",
+      "trigger": "System request or service execution",
+      "implementation_location": {
+        "file": "source_file",
+        "method": "process",
+        "line_range": "L1-L50"
+      },
+      "participating_files_and_methods": [
+        {
+          "file": "source_file",
+          "method": "process"
+        }
+      ],
+      "outcome": "State change or computation result",
+      "dependent_operations": [
+        "Downstream workflows"
+      ],
+      "change_impact": "Requires regression validation across dependent components",
+      "severity": "MEDIUM",
+      "confidence": "MEDIUM",
+      "verification_status": "Contextual interpretation",
+      "evidence": "Static analysis observation"
+    },
+    {
+      "rule_id": "RULE-006",
+      "name": "Workflow Rule in BankingService.java",
+      "what_it_does": "Transaction boundary enforced",
+      "trigger": "System request or service execution",
+      "implementation_location": {
+        "file": "source_file",
+        "method": "process",
+        "line_range": "L1-L50"
+      },
+      "participating_files_and_methods": [
+        {
+          "file": "source_file",
+          "method": "process"
+        }
+      ],
+      "outcome": "State change or computation result",
+      "dependent_operations": [
+        "Downstream workflows"
+      ],
+      "change_impact": "Requires regression validation across dependent components",
+      "severity": "MEDIUM",
+      "confidence": "MEDIUM",
+      "verification_status": "Contextual interpretation",
+      "evidence": "Static analysis observation"
+    },
+    {
+      "rule_id": "RULE-007",
+      "name": "Validation Guard in BankingService.java",
+      "what_it_does": "Enforces validation constraint: (acct.getAvailBal().compareTo(amount) < 0)",
+      "trigger": "System request or service execution",
+      "implementation_location": {
+        "file": "source_file",
+        "method": "process",
+        "line_range": "L1-L50"
+      },
+      "participating_files_and_methods": [
+        {
+          "file": "source_file",
+          "method": "process"
+        }
+      ],
+      "outcome": "State change or computation result",
+      "dependent_operations": [
+        "Downstream workflows"
+      ],
+      "change_impact": "Requires regression validation across dependent components",
+      "severity": "MEDIUM",
+      "confidence": "MEDIUM",
+      "verification_status": "Contextual interpretation",
+      "evidence": "Static analysis observation"
+    },
+    {
+      "rule_id": "RULE-008",
+      "name": "Workflow Rule in BankingService.java",
+      "what_it_does": "Transaction boundary enforced",
+      "trigger": "System request or service execution",
+      "implementation_location": {
+        "file": "source_file",
+        "method": "process",
+        "line_range": "L1-L50"
+      },
+      "participating_files_and_methods": [
+        {
+          "file": "source_file",
+          "method": "process"
+        }
+      ],
+      "outcome": "State change or computation result",
+      "dependent_operations": [
+        "Downstream workflows"
+      ],
+      "change_impact": "Requires regression validation across dependent components",
+      "severity": "MEDIUM",
+      "confidence": "MEDIUM",
+      "verification_status": "Contextual interpretation",
+      "evidence": "Static analysis observation"
+    },
+    {
+      "rule_id": "RULE-009",
+      "name": "Validation Guard in BankingService.java",
+      "what_it_does": "Enforces validation constraint: (from.getAvailBal().compareTo(amount) < 0)",
+      "trigger": "System request or service execution",
+      "implementation_location": {
+        "file": "source_file",
+        "method": "process",
+        "line_range": "L1-L50"
+      },
+      "participating_files_and_methods": [
+        {
+          "file": "source_file",
+          "method": "process"
+        }
+      ],
+      "outcome": "State change or computation result",
+      "dependent_operations": [
+        "Downstream workflows"
+      ],
+      "change_impact": "Requires regression validation across dependent components",
+      "severity": "MEDIUM",
+      "confidence": "MEDIUM",
+      "verification_status": "Contextual interpretation",
+      "evidence": "Static analysis observation"
+    },
+    {
+      "rule_id": "RULE-010",
+      "name": "Workflow Rule in BankingService.java",
+      "what_it_does": "Transaction boundary enforced",
+      "trigger": "System request or service execution",
+      "implementation_location": {
+        "file": "source_file",
+        "method": "process",
+        "line_range": "L1-L50"
+      },
+      "participating_files_and_methods": [
+        {
+          "file": "source_file",
+          "method": "process"
+        }
+      ],
+      "outcome": "State change or computation result",
+      "dependent_operations": [
+        "Downstream workflows"
+      ],
+      "change_impact": "Requires regression validation across dependent components",
+      "severity": "MEDIUM",
+      "confidence": "MEDIUM",
+      "verification_status": "Contextual interpretation",
+      "evidence": "Static analysis observation"
+    },
+    {
+      "rule_id": "RULE-011",
+      "name": "Workflow Rule in BankingService.java",
+      "what_it_does": "State transition to status P",
+      "trigger": "System request or service execution",
+      "implementation_location": {
+        "file": "source_file",
+        "method": "process",
+        "line_range": "L1-L50"
+      },
+      "participating_files_and_methods": [
+        {
+          "file": "source_file",
+          "method": "process"
+        }
+      ],
+      "outcome": "State change or computation result",
+      "dependent_operations": [
+        "Downstream workflows"
+      ],
+      "change_impact": "Requires regression validation across dependent components",
+      "severity": "MEDIUM",
+      "confidence": "MEDIUM",
+      "verification_status": "Contextual interpretation",
+      "evidence": "Static analysis observation"
+    }
+  ],
+  "ui_workflow_inventory": [],
+  "dependency_inventory": [],
+  "unsupported_constructs": [],
+  "target_technology_requirements": {},
+  "artifact_bindings": {},
+  "validation_status": "PENDING",
+  "validation_results": {},
+  "evidence_references": []
+}

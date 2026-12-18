@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:48:01.659499+00:00",
+  "request_id": "e2e-reject-routing-001",
+  "applications": [
+    {
+      "app_id": "Application(app_id='app_001', name='Legacy software project cobol-bank-demo-', type='MONOLITH', purpose='Legacy application system', technology_stack=['markdown', 'COBOL', 'xml', 'Java', 'java', 'cobol', 'make', 'shell', 'properties'], entry_points=['BANKMAIN', 'SEEDDATA', 'BankApplication'], services=['BANKMAIN', 'SEEDDATA', 'BankApplication', 'DataSeeder'], databases=['H2 Database'], external_integrations=[], evidence=['Agent 1 technology profile', 'Agent 2 entry point analysis', 'Architecture model'], confidence=85)",
+      "name": "Application(app_id='app_001', name='Legacy software project cobol-bank-demo-', type='MONOLITH', purpose='Legacy application system', technology_stack=['markdown', 'COBOL', 'xml', 'Java', 'java', 'cobol', 'make', 'shell', 'properties'], entry_points=['BANKMAIN', 'SEEDDATA', 'BankApplication'], services=['BANKMAIN', 'SEEDDATA', 'BankApplication', 'DataSeeder'], databases=['H2 Database'], external_integrations=[], evidence=['Agent 1 technology profile', 'Agent 2 entry point analysis', 'Architecture model'], confidence=85)",
+      "type": "unknown"
+    }
+  ],
+  "total_applications": 1
+}

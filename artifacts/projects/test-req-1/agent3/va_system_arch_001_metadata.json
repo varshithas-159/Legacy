@@ -1,0 +1,695 @@
+{
+  "artifact_id": "va_system_arch_001",
+  "type": "VisualArtifactType.ARCHITECTURE",
+  "format": "MERMAID",
+  "title": "JavaEE Legacy App \u2014 Current Architecture Overview",
+  "description": "Evidence-based architecture of JavaEE Legacy App showing 9 components, 0 databases, and 0 external systems",
+  "scope": "VisualArtifactScope.SYSTEM",
+  "confidence": 65,
+  "nodes_count": 11,
+  "edges_count": 13,
+  "generated_at": "2026-12-04T08:48:43.454666+00:00",
+  "request_id": "test-req-1",
+  "architecture_model": {
+    "project": "JavaEE Legacy App",
+    "components": [
+      {
+        "id": "comp_action",
+        "name": "action",
+        "type": "CONTROLLER",
+        "layer": "Request Routing & Controllers",
+        "technology": "XML",
+        "path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-web/WebRoot/WEB-INF/web.xml",
+        "description": "CONTROLLER handling *.do",
+        "package": null,
+        "evidence": [
+          "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-web/WebRoot/WEB-INF/web.xml"
+        ],
+        "confidence": 80
+      },
+      {
+        "id": "comp_ActionServlet",
+        "name": "ActionServlet",
+        "type": "CONTROLLER",
+        "layer": "Request Routing & Controllers",
+        "technology": "XML",
+        "path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-web/WebRoot/WEB-INF/web.xml",
+        "description": "CONTROLLER handling *.do",
+        "package": null,
+        "evidence": [
+          "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-web/WebRoot/WEB-INF/web.xml"
+        ],
+        "confidence": 80
+      },
+      {
+        "id": "comp_RegisterAction",
+        "name": "RegisterAction",
+        "type": "CONTROLLER",
+        "layer": "Request Routing & Controllers",
+        "technology": "XML",
+        "path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-web/WebRoot/WEB-INF/struts-config.xml",
+        "description": "CONTROLLER handling /register",
+        "package": null,
+        "evidence": [
+          "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-web/WebRoot/WEB-INF/struts-config.xml"
+        ],
+        "confidence": 80
+      },
+      {
+        "id": "comp_RegistrationBean",
+        "name": "RegistrationBean",
+        "type": "SERVICE",
+        "layer": "Business Logic & Services",
+        "technology": "Java",
+        "path": "app-ejb/src/com/example/RegistrationBean.java",
+        "description": "SERVICE identified in symbol analysis",
+        "package": null,
+        "evidence": [
+          "app-ejb/src/com/example/RegistrationBean.java"
+        ],
+        "confidence": 80
+      },
+      {
+        "id": "comp_RegistrationEJB",
+        "name": "RegistrationEJB",
+        "type": "SERVICE",
+        "layer": "Business Logic & Services",
+        "technology": "Java",
+        "path": "app-ejb/src/com/example/RegistrationEJB.java",
+        "description": "SERVICE identified in symbol analysis",
+        "package": null,
+        "evidence": [
+          "app-ejb/src/com/example/RegistrationEJB.java"
+        ],
+        "confidence": 80
+      },
+      {
+        "id": "comp_RegistrationHome",
+        "name": "RegistrationHome",
+        "type": "Component",
+        "layer": "Application Components",
+        "technology": "Java",
+        "path": "app-ejb/src/com/example/RegistrationHome.java",
+        "description": "Component identified in symbol analysis",
+        "package": null,
+        "evidence": [
+          "app-ejb/src/com/example/RegistrationHome.java"
+        ],
+        "confidence": 80
+      },
+      {
+        "id": "comp_MyLoginModule",
+        "name": "MyLoginModule",
+        "type": "SECURITY",
+        "layer": "Security & Authentication",
+        "technology": "Java",
+        "path": "app-ejb/src/com/example/jaas/MyLoginModule.java",
+        "description": "SECURITY identified in symbol analysis",
+        "package": null,
+        "evidence": [
+          "app-ejb/src/com/example/jaas/MyLoginModule.java"
+        ],
+        "confidence": 80
+      },
+      {
+        "id": "comp_MyPrincipal",
+        "name": "MyPrincipal",
+        "type": "SECURITY",
+        "layer": "Security & Authentication",
+        "technology": "Java",
+        "path": "app-ejb/src/com/example/jaas/MyPrincipal.java",
+        "description": "SECURITY identified in symbol analysis",
+        "package": null,
+        "evidence": [
+          "app-ejb/src/com/example/jaas/MyPrincipal.java"
+        ],
+        "confidence": 80
+      },
+      {
+        "id": "comp_SecureAction",
+        "name": "SecureAction",
+        "type": "CONTROLLER",
+        "layer": "Request Routing & Controllers",
+        "technology": "Java",
+        "path": "app-web/src/com/example/SecureAction.java",
+        "description": "CONTROLLER identified in symbol analysis",
+        "package": null,
+        "evidence": [
+          "app-web/src/com/example/SecureAction.java"
+        ],
+        "confidence": 80
+      }
+    ],
+    "relationships": [
+      {
+        "source": "login",
+        "target": "out.println",
+        "relationship_id": "rel_login_out.println",
+        "type": "calls",
+        "description": "calls",
+        "relationship": "calls",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": "Line 41: call to out.println()",
+        "confidence": 85
+      },
+      {
+        "source": "login",
+        "target": "callbackHandler.handle",
+        "relationship_id": "rel_login_callbackhandler.handle",
+        "type": "calls",
+        "description": "calls",
+        "relationship": "calls",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": "Line 52: call to callbackHandler.handle()",
+        "confidence": 85
+      },
+      {
+        "source": "login",
+        "target": "nameCallback.getName",
+        "relationship_id": "rel_login_namecallback.getname",
+        "type": "calls",
+        "description": "calls",
+        "relationship": "calls",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": "Line 54: call to nameCallback.getName()",
+        "confidence": 85
+      },
+      {
+        "source": "login",
+        "target": "passwordCallback.getPassword",
+        "relationship_id": "rel_login_passwordcallback.getpassword",
+        "type": "calls",
+        "description": "calls",
+        "relationship": "calls",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": "Line 57: call to passwordCallback.getPassword()",
+        "confidence": 85
+      },
+      {
+        "source": "login",
+        "target": "String.valueOf",
+        "relationship_id": "rel_login_string.valueof",
+        "type": "calls",
+        "description": "calls",
+        "relationship": "calls",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": "Line 58: call to String.valueOf()",
+        "confidence": 85
+      },
+      {
+        "source": "login",
+        "target": "e.printStackTrace",
+        "relationship_id": "rel_login_e.printstacktrace",
+        "type": "calls",
+        "description": "calls",
+        "relationship": "calls",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": "Line 74: call to e.printStackTrace()",
+        "confidence": 85
+      },
+      {
+        "source": "isValidUser",
+        "target": "username.equals",
+        "relationship_id": "rel_isvaliduser_username.equals",
+        "type": "calls",
+        "description": "calls",
+        "relationship": "calls",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": "Line 83: call to username.equals()",
+        "confidence": 85
+      },
+      {
+        "source": "isValidUser",
+        "target": "password.equals",
+        "relationship_id": "rel_isvaliduser_password.equals",
+        "type": "calls",
+        "description": "calls",
+        "relationship": "calls",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": "Line 83: call to password.equals()",
+        "confidence": 85
+      },
+      {
+        "source": "commit",
+        "target": "out.println",
+        "relationship_id": "rel_commit_out.println",
+        "type": "calls",
+        "description": "calls",
+        "relationship": "calls",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": "Line 92: call to out.println()",
+        "confidence": 85
+      },
+      {
+        "source": "commit",
+        "target": "subject.getPrincipals",
+        "relationship_id": "rel_commit_subject.getprincipals",
+        "type": "calls",
+        "description": "calls",
+        "relationship": "calls",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": "Line 98: call to subject.getPrincipals()",
+        "confidence": 85
+      },
+      {
+        "source": "abort",
+        "target": "out.println",
+        "relationship_id": "rel_abort_out.println",
+        "type": "calls",
+        "description": "calls",
+        "relationship": "calls",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": "Line 111: call to out.println()",
+        "confidence": 85
+      },
+      {
+        "source": "logout",
+        "target": "out.println",
+        "relationship_id": "rel_logout_out.println",
+        "type": "calls",
+        "description": "calls",
+        "relationship": "calls",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": "Line 117: call to out.println()",
+        "confidence": 85
+      },
+      {
+        "source": "action",
+        "target": "ActionServlet",
+        "relationship_id": "rel_action_actionservlet",
+        "type": "routes to",
+        "description": "routes to",
+        "relationship": "routes to",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "Entry point configuration: *.do"
+        ],
+        "confidence": 90
+      },
+      {
+        "source": "ActionServlet",
+        "target": "action",
+        "relationship_id": "rel_actionservlet_action",
+        "type": "dispatches to",
+        "description": "dispatches to",
+        "relationship": "dispatches to",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "Servlet mapping configuration"
+        ],
+        "confidence": 85
+      },
+      {
+        "source": "ActionServlet",
+        "target": "RegisterAction",
+        "relationship_id": "rel_actionservlet_registeraction",
+        "type": "dispatches to",
+        "description": "dispatches to",
+        "relationship": "dispatches to",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "Servlet mapping configuration"
+        ],
+        "confidence": 85
+      },
+      {
+        "source": "ActionServlet",
+        "target": "SecureAction",
+        "relationship_id": "rel_actionservlet_secureaction",
+        "type": "dispatches to",
+        "description": "dispatches to",
+        "relationship": "dispatches to",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "Servlet mapping configuration"
+        ],
+        "confidence": 85
+      },
+      {
+        "source": "action",
+        "target": "RegistrationBean",
+        "relationship_id": "rel_action_registrationbean",
+        "type": "invokes",
+        "description": "invokes",
+        "relationship": "invokes",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "Controller service invocation"
+        ],
+        "confidence": 80
+      },
+      {
+        "source": "action",
+        "target": "RegistrationEJB",
+        "relationship_id": "rel_action_registrationejb",
+        "type": "invokes",
+        "description": "invokes",
+        "relationship": "invokes",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "Controller service invocation"
+        ],
+        "confidence": 80
+      },
+      {
+        "source": "action",
+        "target": "MyLoginModule",
+        "relationship_id": "rel_action_myloginmodule",
+        "type": "authenticates with",
+        "description": "authenticates with",
+        "relationship": "authenticates with",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "Security authentication module"
+        ],
+        "confidence": 80
+      },
+      {
+        "source": "action",
+        "target": "MyPrincipal",
+        "relationship_id": "rel_action_myprincipal",
+        "type": "authenticates with",
+        "description": "authenticates with",
+        "relationship": "authenticates with",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "Security authentication module"
+        ],
+        "confidence": 80
+      },
+      {
+        "source": "RegisterAction",
+        "target": "RegistrationBean",
+        "relationship_id": "rel_registeraction_registrationbean",
+        "type": "invokes",
+        "description": "invokes",
+        "relationship": "invokes",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "Controller service invocation"
+        ],
+        "confidence": 80
+      },
+      {
+        "source": "RegisterAction",
+        "target": "RegistrationEJB",
+        "relationship_id": "rel_registeraction_registrationejb",
+        "type": "invokes",
+        "description": "invokes",
+        "relationship": "invokes",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "Controller service invocation"
+        ],
+        "confidence": 80
+      },
+      {
+        "source": "RegisterAction",
+        "target": "MyLoginModule",
+        "relationship_id": "rel_registeraction_myloginmodule",
+        "type": "authenticates with",
+        "description": "authenticates with",
+        "relationship": "authenticates with",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "Security authentication module"
+        ],
+        "confidence": 80
+      },
+      {
+        "source": "RegisterAction",
+        "target": "MyPrincipal",
+        "relationship_id": "rel_registeraction_myprincipal",
+        "type": "authenticates with",
+        "description": "authenticates with",
+        "relationship": "authenticates with",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "Security authentication module"
+        ],
+        "confidence": 80
+      },
+      {
+        "source": "SecureAction",
+        "target": "RegistrationBean",
+        "relationship_id": "rel_secureaction_registrationbean",
+        "type": "invokes",
+        "description": "invokes",
+        "relationship": "invokes",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "Controller service invocation"
+        ],
+        "confidence": 80
+      },
+      {
+        "source": "SecureAction",
+        "target": "RegistrationEJB",
+        "relationship_id": "rel_secureaction_registrationejb",
+        "type": "invokes",
+        "description": "invokes",
+        "relationship": "invokes",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "Controller service invocation"
+        ],
+        "confidence": 80
+      },
+      {
+        "source": "SecureAction",
+        "target": "MyLoginModule",
+        "relationship_id": "rel_secureaction_myloginmodule",
+        "type": "authenticates with",
+        "description": "authenticates with",
+        "relationship": "authenticates with",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "Security authentication module"
+        ],
+        "confidence": 80
+      },
+      {
+        "source": "SecureAction",
+        "target": "MyPrincipal",
+        "relationship_id": "rel_secureaction_myprincipal",
+        "type": "authenticates with",
+        "description": "authenticates with",
+        "relationship": "authenticates with",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "Security authentication module"
+        ],
+        "confidence": 80
+      }
+    ],
+    "external_systems": [],
+    "databases": [],
+    "apis": [],
+    "entrypoints": [
+      {
+        "id": "ep_action",
+        "name": "action",
+        "path": "*.do",
+        "type": "SERVLET",
+        "handler": "org.apache.struts.action.ActionServlet",
+        "evidence": [
+          "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-web/WebRoot/WEB-INF/web.xml"
+        ],
+        "confidence": 85
+      },
+      {
+        "id": "ep_RegisterAction",
+        "name": "RegisterAction",
+        "path": "/register",
+        "type": "STRUTS_ACTION",
+        "handler": "com.example.RegisterAction",
+        "evidence": [
+          "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master\\app-web/WebRoot/WEB-INF/struts-config.xml"
+        ],
+        "confidence": 85
+      }
+    ],
+    "deployment_components": [],
+    "technology_boundaries": [
+      "Apache Struts",
+      "JSP",
+      "Java",
+      "Markdown",
+      "Properties / Config",
+      "Servlet API",
+      "XML",
+      "jsp"
+    ],
+    "layers": {
+      "Request Routing & Controllers": [
+        "action",
+        "ActionServlet",
+        "RegisterAction",
+        "SecureAction"
+      ],
+      "Business Logic & Services": [
+        "RegistrationBean",
+        "RegistrationEJB"
+      ],
+      "Application Components": [
+        "RegistrationHome"
+      ],
+      "Security & Authentication": [
+        "MyLoginModule",
+        "MyPrincipal"
+      ]
+    },
+    "architectural_risks": [
+      {
+        "risk_id": "risk_001",
+        "category": "LEGACY_FRAMEWORK",
+        "description": "Apache Struts is a legacy framework",
+        "severity": "MEDIUM",
+        "title": "Legacy Technology: Apache Struts is a legacy framework",
+        "affected_components": [],
+        "classification": "OBSERVED",
+        "evidence": [
+          {
+            "source": "agent1",
+            "reference": "project manifests",
+            "reason": "Agent 1 legacy indicator: Apache Struts is a legacy framework"
+          },
+          {
+            "source": "agent1",
+            "reference": "None",
+            "reason": "Manifest / intake evidence"
+          }
+        ],
+        "source_agent": "agent1",
+        "confidence": 90
+      },
+      {
+        "risk_id": "risk_002",
+        "category": "ARCHITECTURAL_SMELL",
+        "description": "Component 'MyLoginModule.java' directly depends on 14 distinct external components. High fan-out makes the class fragile to changes across the codebase.",
+        "severity": "HIGH",
+        "title": "Architectural Smell: Architectural Smell",
+        "affected_components": [],
+        "classification": "OBSERVED",
+        "evidence": [
+          {
+            "source": "agent2",
+            "reference": "dependency graph",
+            "reason": "Dependency/Architecture smell: Component 'MyLoginModule.java' directly depends on 14 distinct external components. High fan-out makes the class fragile to changes across the codebase."
+          }
+        ],
+        "source_agent": "agent2",
+        "confidence": 85
+      },
+      {
+        "risk_id": "risk_003",
+        "category": "ARCHITECTURAL_SMELL",
+        "description": "The system has 35 call graph edges indicating complex inter-component dependencies.",
+        "severity": "LOW",
+        "title": "Architectural Smell: Architectural Smell",
+        "affected_components": [],
+        "classification": "OBSERVED",
+        "evidence": [
+          {
+            "source": "agent2",
+            "reference": "dependency graph",
+            "reason": "Dependency/Architecture smell: The system has 35 call graph edges indicating complex inter-component dependencies."
+          }
+        ],
+        "source_agent": "agent2",
+        "confidence": 85
+      },
+      {
+        "risk_id": "risk_004",
+        "category": "ARCHITECTURAL_SMELL",
+        "description": "Identified 2 entry points (main, endpoints, handlers) that serve as system interfaces.",
+        "severity": "LOW",
+        "title": "Architectural Smell: Architectural Smell",
+        "affected_components": [],
+        "classification": "OBSERVED",
+        "evidence": [
+          {
+            "source": "agent2",
+            "reference": "dependency graph",
+            "reason": "Dependency/Architecture smell: Identified 2 entry points (main, endpoints, handlers) that serve as system interfaces."
+          }
+        ],
+        "source_agent": "agent2",
+        "confidence": 85
+      }
+    ],
+    "total_files": 39,
+    "source_files": 14,
+    "estimated_loc": 618,
+    "code_lines": 618,
+    "comment_lines": 2,
+    "blank_lines": 102,
+    "languages": [
+      {
+        "name": "XML",
+        "file_count": 11,
+        "loc": 253,
+        "loc_percentage": 41.2,
+        "file_percentage": 40.7
+      },
+      {
+        "name": "Java",
+        "file_count": 7,
+        "loc": 188,
+        "loc_percentage": 30.6,
+        "file_percentage": 25.9
+      },
+      {
+        "name": "JSP",
+        "file_count": 7,
+        "loc": 120,
+        "loc_percentage": 19.5,
+        "file_percentage": 25.9
+      },
+      {
+        "name": "Markdown",
+        "file_count": 1,
+        "loc": 48,
+        "loc_percentage": 7.8,
+        "file_percentage": 3.7
+      },
+      {
+        "name": "Properties / Config",
+        "file_count": 1,
+        "loc": 5,
+        "loc_percentage": 0.8,
+        "file_percentage": 3.7
+      }
+    ],
+    "database_interactions": 0,
+    "confidence": 65
+  }
+}

@@ -1,0 +1,7 @@
+graph TB
+  comp_OrderController["OrderController [CONTROLLER]"]
+  comp_OrderService["OrderService [SERVICE]"]
+  comp_OrderRepository["OrderRepository [REPOSITORY]"]
+
+  comp_OrderController -->|invokes| comp_OrderService
+  comp_OrderService -->|uses| comp_OrderRepository

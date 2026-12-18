@@ -1,0 +1,10 @@
+graph LR
+  df_entry["⚡ Input: ActionServlet"]
+  df_comp_ActionServlet["⚙️ Process: ActionServlet"]
+  df_comp_UserAction["⚙️ Process: UserAction"]
+  df_comp_UserService["⚙️ Process: UserService"]
+  df_store[("🗄️ Store: H2 Database 2.2.224")]
+  df_entry --> df_comp_ActionServlet
+  df_comp_ActionServlet --> df_comp_UserAction
+  df_comp_UserAction --> df_comp_UserService
+  df_comp_UserService --> df_store

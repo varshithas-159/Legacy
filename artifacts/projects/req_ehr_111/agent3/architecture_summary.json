@@ -1,0 +1,8 @@
+{
+  "domain": "Healthcare",
+  "compliance": "HIPAA",
+  "classes": [
+    "PatientService",
+    "MedicalRecord"
+  ]
+}

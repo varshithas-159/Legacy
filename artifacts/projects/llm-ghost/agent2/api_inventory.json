@@ -1,0 +1,25 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:52:23.528253",
+  "request_id": "llm-ghost",
+  "endpoints": [
+    {
+      "file_path": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_llm_security_finding_citi0\\vuln_repo\\svc\\auth.py",
+      "line_number": 3,
+      "symbol_name": "<external_service>",
+      "endpoint_type": "AWS_SDK",
+      "method": null,
+      "path_or_uri": null,
+      "evidence": "ADMIN_PASSWORD = \"s3cr3t-value-77\"",
+      "confidence": 65,
+      "handler_behavior": null
+    }
+  ],
+  "statistics": {
+    "total_endpoints": 1,
+    "endpoint_types": {
+      "AWS_SDK": 1
+    },
+    "external_integrations": 1
+  }
+}

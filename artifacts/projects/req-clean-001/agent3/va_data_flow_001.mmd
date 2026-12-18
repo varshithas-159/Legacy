@@ -1,0 +1,8 @@
+graph LR
+  df_comp_OrderController["⚙️ Process: OrderController"]
+  df_comp_OrderService["⚙️ Process: OrderService"]
+  df_comp_OrderRepository["⚙️ Process: OrderRepository"]
+  df_store[("🗄️ Store: PostgreSQL Database 15")]
+  df_comp_OrderController --> df_comp_OrderService
+  df_comp_OrderService --> df_comp_OrderRepository
+  df_comp_OrderRepository --> df_store

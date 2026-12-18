@@ -1,0 +1,12 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:52:37.670922+00:00",
+  "request_id": "run-flask-001",
+  "components": [
+    "Component(component_id='comp_InventoryRoutes', name='InventoryRoutes', type='Flask Blueprint', purpose='Handles inventory HTTP endpoints', technology='Python/Flask', responsibility='Operates within Application Components', location='src/routes/inventory.py', layer=None, dependencies=['InventoryService', 'SQLite Database'], implements_rules=[], evidence=['src/routes/inventory.py'], confidence=80)",
+    "Component(component_id='comp_InventoryService', name='InventoryService', type='Service', purpose='Business logic for inventory tracking', technology='Python', responsibility='Operates within Business Logic & Services', location='src/services/inventory_service.py', layer=None, dependencies=['ProductRepository', 'SQLite Database'], implements_rules=[], evidence=['src/services/inventory_service.py'], confidence=80)",
+    "Component(component_id='comp_ProductRepository', name='ProductRepository', type='Repository', purpose='Direct DB operations for products', technology='Python/SQLAlchemy', responsibility='Operates within Data Access & Persistence', location='src/db/product_repo.py', layer=None, dependencies=['SQLite Database'], implements_rules=[], evidence=['src/db/product_repo.py'], confidence=80)",
+    "Component(component_id='comp_FlaskWSGIApp', name='FlaskWSGIApp', type='Component', purpose='Component handling FlaskWSGIApp', technology='Python', responsibility='Operates within Application Components', location='src/app.py', layer=None, dependencies=['InventoryRoutes', 'SQLite Database'], implements_rules=[], evidence=['src/app.py'], confidence=80)"
+  ],
+  "total_components": 4
+}

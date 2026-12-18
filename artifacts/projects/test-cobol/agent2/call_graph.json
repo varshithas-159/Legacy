@@ -1,0 +1,29 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:52:05.141058",
+  "request_id": "test-cobol",
+  "nodes": [
+    {
+      "id": "PROCEDURE-DIVISION",
+      "type": "function",
+      "file": "C:\\Users\\admin\\AppData\\Local\\Temp\\tmpuom_s_fm\\test.cob"
+    },
+    {
+      "id": "MAIN-LOGIC",
+      "type": "function",
+      "file": null
+    }
+  ],
+  "edges": [
+    {
+      "caller": "PROCEDURE-DIVISION",
+      "caller_file": "C:\\Users\\admin\\AppData\\Local\\Temp\\tmpuom_s_fm\\test.cob",
+      "callee": "MAIN-LOGIC",
+      "callee_file": null,
+      "call_type": "perform",
+      "line_number": 10,
+      "evidence": "PERFORM MAIN-LOGIC."
+    }
+  ],
+  "entry_points": []
+}

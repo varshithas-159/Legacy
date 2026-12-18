@@ -1,0 +1,10 @@
+graph LR
+  df_entry["⚡ Input: BANKMAIN"]
+  df_comp_BANKMAIN["⚙️ Process: BANKMAIN"]
+  df_comp_SEEDDATA["⚙️ Process: SEEDDATA"]
+  df_comp_BankApplication["⚙️ Process: BankApplication"]
+  df_store[("🗄️ Store: H2 Database")]
+  df_entry --> df_comp_BANKMAIN
+  df_comp_BANKMAIN --> df_comp_SEEDDATA
+  df_comp_SEEDDATA --> df_comp_BankApplication
+  df_comp_BankApplication --> df_store

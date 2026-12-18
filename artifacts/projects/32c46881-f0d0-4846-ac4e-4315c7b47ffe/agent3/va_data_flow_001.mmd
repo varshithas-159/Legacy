@@ -1,0 +1,8 @@
+graph LR
+  df_entry["⚡ Input: API_0"]
+  df_comp_for["⚙️ Process: for"]
+  df_comp_BaseEntity["⚙️ Process: BaseEntity"]
+  df_comp_NamedEntity["⚙️ Process: NamedEntity"]
+  df_entry --> df_comp_for
+  df_comp_for --> df_comp_BaseEntity
+  df_comp_BaseEntity --> df_comp_NamedEntity

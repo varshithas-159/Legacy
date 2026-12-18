@@ -1,0 +1,10 @@
+graph TD
+  ActionServlet["ActionServlet"]
+  UserAction["UserAction"]
+  ActionServlet -->|DISPATCHES_TO| UserAction
+  UserService["UserService"]
+  UserAction -->|CALLS| UserService
+  UserDAO["UserDAO"]
+  UserService -->|CALLS| UserDAO
+  H2_Database["H2 Database"]
+  UserDAO -->|QUERIES| H2_Database

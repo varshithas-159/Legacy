@@ -1,0 +1,387 @@
+{
+  "artifact_id": "va_component_graph_001",
+  "type": "VisualArtifactType.COMPONENT_GRAPH",
+  "format": "MERMAID",
+  "title": "Legacy Java Struts Application \u2014 Component Interaction Graph",
+  "description": "Interactions and dependencies between verified application components",
+  "scope": "VisualArtifactScope.APPLICATION",
+  "confidence": 80,
+  "nodes_count": 5,
+  "edges_count": 5,
+  "generated_at": "2026-12-04T08:52:36.110207+00:00",
+  "request_id": "req-struts-001",
+  "architecture_model": {
+    "project": "Legacy Java Struts Application",
+    "components": [
+      {
+        "id": "comp_ActionServlet",
+        "name": "ActionServlet",
+        "type": "CONTROLLER",
+        "layer": "Request Routing & Controllers",
+        "technology": "Struts",
+        "path": "web.xml",
+        "description": "Front controller routing Struts actions",
+        "package": null,
+        "evidence": [
+          "web.xml"
+        ],
+        "confidence": 80
+      },
+      {
+        "id": "comp_UserAction",
+        "name": "UserAction",
+        "type": "ACTION",
+        "layer": "Request Routing & Controllers",
+        "technology": "Struts",
+        "path": "src/com/example/action/UserAction.java",
+        "description": "Processes user management requests",
+        "package": null,
+        "evidence": [
+          "src/com/example/action/UserAction.java"
+        ],
+        "confidence": 80
+      },
+      {
+        "id": "comp_UserService",
+        "name": "UserService",
+        "type": "SERVICE",
+        "layer": "Business Logic & Services",
+        "technology": "Java",
+        "path": "src/com/example/service/UserService.java",
+        "description": "Business logic for user operations",
+        "package": null,
+        "evidence": [
+          "src/com/example/service/UserService.java"
+        ],
+        "confidence": 80
+      },
+      {
+        "id": "comp_UserDAO",
+        "name": "UserDAO",
+        "type": "DAO",
+        "layer": "Data Access & Persistence",
+        "technology": "JDBC / H2",
+        "path": "src/com/example/dao/UserDAO.java",
+        "description": "JDBC queries and updates for users",
+        "package": null,
+        "evidence": [
+          "src/com/example/dao/UserDAO.java"
+        ],
+        "confidence": 80
+      },
+      {
+        "id": "comp_UserActionPath",
+        "name": "UserActionPath",
+        "type": "CONTROLLER",
+        "layer": "Request Routing & Controllers",
+        "technology": "Java",
+        "path": "/user.do",
+        "description": "CONTROLLER handling UserActionPath",
+        "package": null,
+        "evidence": [
+          "/user.do"
+        ],
+        "confidence": 80
+      }
+    ],
+    "relationships": [
+      {
+        "source": "ActionServlet",
+        "target": "UserAction",
+        "relationship_id": "rel_actionservlet_useraction",
+        "type": "DISPATCHES_TO",
+        "description": "DISPATCHES_TO",
+        "relationship": "DISPATCHES_TO",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "dependency_graph[0]"
+        ],
+        "confidence": 85
+      },
+      {
+        "source": "UserAction",
+        "target": "UserService",
+        "relationship_id": "rel_useraction_userservice",
+        "type": "CALLS",
+        "description": "CALLS",
+        "relationship": "CALLS",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "dependency_graph[1]"
+        ],
+        "confidence": 85
+      },
+      {
+        "source": "UserService",
+        "target": "UserDAO",
+        "relationship_id": "rel_userservice_userdao",
+        "type": "CALLS",
+        "description": "CALLS",
+        "relationship": "CALLS",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "dependency_graph[2]"
+        ],
+        "confidence": 85
+      },
+      {
+        "source": "UserDAO",
+        "target": "H2 Database",
+        "relationship_id": "rel_userdao_h2_database",
+        "type": "QUERIES",
+        "description": "QUERIES",
+        "relationship": "QUERIES",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "dependency_graph[3]"
+        ],
+        "confidence": 85
+      },
+      {
+        "source": "ActionServlet",
+        "target": "UserAction",
+        "relationship_id": "rel_actionservlet_useraction",
+        "type": "dispatches to",
+        "description": "dispatches to",
+        "relationship": "dispatches to",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "Servlet mapping configuration"
+        ],
+        "confidence": 85
+      },
+      {
+        "source": "ActionServlet",
+        "target": "UserActionPath",
+        "relationship_id": "rel_actionservlet_useractionpath",
+        "type": "dispatches to",
+        "description": "dispatches to",
+        "relationship": "dispatches to",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "Servlet mapping configuration"
+        ],
+        "confidence": 85
+      },
+      {
+        "source": "UserAction",
+        "target": "UserService",
+        "relationship_id": "rel_useraction_userservice",
+        "type": "invokes",
+        "description": "invokes",
+        "relationship": "invokes",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "Controller service invocation"
+        ],
+        "confidence": 80
+      },
+      {
+        "source": "UserActionPath",
+        "target": "UserService",
+        "relationship_id": "rel_useractionpath_userservice",
+        "type": "invokes",
+        "description": "invokes",
+        "relationship": "invokes",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "Controller service invocation"
+        ],
+        "confidence": 80
+      },
+      {
+        "source": "UserService",
+        "target": "UserDAO",
+        "relationship_id": "rel_userservice_userdao",
+        "type": "uses",
+        "description": "uses",
+        "relationship": "uses",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "Service repository access"
+        ],
+        "confidence": 80
+      },
+      {
+        "source": "UserDAO",
+        "target": "H2 Database 2.2.224",
+        "relationship_id": "rel_userdao_h2_database_2.2.224",
+        "type": "queries / persists to",
+        "description": "queries / persists to",
+        "relationship": "queries / persists to",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "Database access: H2 Database 2.2.224"
+        ],
+        "confidence": 85
+      }
+    ],
+    "external_systems": [],
+    "databases": [
+      {
+        "id": "db_H2",
+        "name": "H2 Database 2.2.224",
+        "version": "2.2.224",
+        "type": "H2",
+        "tables": [
+          "USERS",
+          "ROLES",
+          "AUDIT_LOG"
+        ],
+        "evidence": [
+          "Agent 1 database detection: H2",
+          "Version: 2.2.224",
+          "Agent 2 interaction: DB interaction on USERS",
+          "Agent 2 interaction: DB interaction on ROLES",
+          "Agent 2 interaction: DB interaction on AUDIT_LOG"
+        ],
+        "confidence": 95
+      }
+    ],
+    "apis": [],
+    "entrypoints": [
+      {
+        "id": "ep_ActionServlet",
+        "name": "ActionServlet",
+        "path": "*.do",
+        "type": "Servlet",
+        "handler": "",
+        "evidence": [
+          "entry_points[0]"
+        ],
+        "confidence": 85
+      },
+      {
+        "id": "ep_UserActionPath",
+        "name": "UserActionPath",
+        "path": "/user.do",
+        "type": "Struts Action",
+        "handler": "",
+        "evidence": [
+          "entry_points[1]"
+        ],
+        "confidence": 85
+      }
+    ],
+    "deployment_components": [],
+    "technology_boundaries": [
+      "H2",
+      "H2 Database",
+      "JDBC / H2",
+      "JSP",
+      "Java",
+      "Struts",
+      "Struts 1.3"
+    ],
+    "layers": {
+      "Request Routing & Controllers": [
+        "ActionServlet",
+        "UserAction",
+        "UserActionPath"
+      ],
+      "Business Logic & Services": [
+        "UserService"
+      ],
+      "Data Access & Persistence": [
+        "UserDAO"
+      ],
+      "Databases & Storage": [
+        "H2 Database 2.2.224"
+      ]
+    },
+    "architectural_risks": [
+      {
+        "risk_id": "risk_001",
+        "category": "LEGACY_FRAMEWORK",
+        "description": "Struts 1.3 is end-of-life and contains known architectural risks",
+        "severity": "HIGH",
+        "title": "Legacy Legacy Framework",
+        "affected_components": [],
+        "classification": "OBSERVED",
+        "evidence": [
+          {
+            "source": "agent1",
+            "reference": "project manifests",
+            "reason": "Agent 1 legacy indicator: Struts 1.3 is end-of-life and contains known architectural risks"
+          }
+        ],
+        "source_agent": "agent1",
+        "confidence": 90
+      },
+      {
+        "risk_id": "risk_002",
+        "category": "TIGHT_COUPLING",
+        "description": "UserAction has tight coupling with presentation HTTP request/response objects",
+        "severity": "HIGH",
+        "title": "Architecture Debt: Tight Coupling",
+        "affected_components": [
+          "UserAction"
+        ],
+        "classification": "OBSERVED",
+        "evidence": [
+          {
+            "source": "agent2",
+            "reference": "src/com/example/action/UserAction.java",
+            "reason": "AST Analysis: UserAction has tight coupling with presentation HTTP request/response objects"
+          }
+        ],
+        "source_agent": "agent2",
+        "confidence": 85
+      },
+      {
+        "risk_id": "risk_003",
+        "category": "LEGACY_ARCHITECTURE_PATTERN",
+        "description": "Struts 1 Action instances are singletons and subject to multithreading concurrency risks",
+        "severity": "HIGH",
+        "title": "Legacy Pattern: Struts 1 Action Statefulness",
+        "affected_components": [
+          "src/com/example/action/UserAction.java"
+        ],
+        "classification": "OBSERVED",
+        "evidence": [
+          {
+            "source": "agent2",
+            "reference": "src/com/example/action/UserAction.java",
+            "reason": "Code pattern detector: Struts 1 Action instances are singletons and subject to multithreading concurrency risks"
+          }
+        ],
+        "source_agent": "agent2",
+        "confidence": 80
+      }
+    ],
+    "total_files": 49,
+    "source_files": 35,
+    "estimated_loc": 4200,
+    "code_lines": 0,
+    "comment_lines": 0,
+    "blank_lines": 0,
+    "languages": [
+      {
+        "name": "Java",
+        "file_count": 35,
+        "loc": 0,
+        "loc_percentage": null,
+        "file_percentage": null
+      },
+      {
+        "name": "JSP",
+        "file_count": 10,
+        "loc": 0,
+        "loc_percentage": null,
+        "file_percentage": null
+      }
+    ],
+    "database_interactions": 4,
+    "confidence": 85
+  }
+}

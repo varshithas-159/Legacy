@@ -1,0 +1,39 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:46:39.302932",
+  "request_id": "5a06a951-2647-440e-a8a4-6284e76d388b",
+  "nodes": [
+    {
+      "id": "main",
+      "type": "function",
+      "file": "C:\\Users\\admin\\AppData\\Local\\Temp\\tmppwwwx4g6\\main.py"
+    },
+    {
+      "id": "print",
+      "type": "function",
+      "file": null
+    }
+  ],
+  "edges": [
+    {
+      "caller": "main",
+      "caller_file": "C:\\Users\\admin\\AppData\\Local\\Temp\\tmppwwwx4g6\\main.py",
+      "callee": "print",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 2,
+      "evidence": "Line 2: call to print"
+    }
+  ],
+  "entry_points": [
+    {
+      "caller": "main",
+      "caller_file": "C:\\Users\\admin\\AppData\\Local\\Temp\\tmppwwwx4g6\\main.py",
+      "callee": "print",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 2,
+      "evidence": "Line 2: call to print"
+    }
+  ]
+}

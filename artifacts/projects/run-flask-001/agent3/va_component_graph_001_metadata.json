@@ -1,0 +1,246 @@
+{
+  "artifact_id": "va_component_graph_001",
+  "type": "VisualArtifactType.COMPONENT_GRAPH",
+  "format": "MERMAID",
+  "title": "FlaskInventoryApp \u2014 Component Interaction Graph",
+  "description": "Interactions and dependencies between verified application components",
+  "scope": "VisualArtifactScope.APPLICATION",
+  "confidence": 80,
+  "nodes_count": 4,
+  "edges_count": 3,
+  "generated_at": "2026-12-04T08:52:37.647292+00:00",
+  "request_id": "run-flask-001",
+  "architecture_model": {
+    "project": "FlaskInventoryApp",
+    "components": [
+      {
+        "id": "comp_InventoryRoutes",
+        "name": "InventoryRoutes",
+        "type": "Flask Blueprint",
+        "layer": "Application Components",
+        "technology": "Python/Flask",
+        "path": "src/routes/inventory.py",
+        "description": "Handles inventory HTTP endpoints",
+        "package": null,
+        "evidence": [
+          "src/routes/inventory.py"
+        ],
+        "confidence": 80
+      },
+      {
+        "id": "comp_InventoryService",
+        "name": "InventoryService",
+        "type": "Service",
+        "layer": "Business Logic & Services",
+        "technology": "Python",
+        "path": "src/services/inventory_service.py",
+        "description": "Business logic for inventory tracking",
+        "package": null,
+        "evidence": [
+          "src/services/inventory_service.py"
+        ],
+        "confidence": 80
+      },
+      {
+        "id": "comp_ProductRepository",
+        "name": "ProductRepository",
+        "type": "Repository",
+        "layer": "Data Access & Persistence",
+        "technology": "Python/SQLAlchemy",
+        "path": "src/db/product_repo.py",
+        "description": "Direct DB operations for products",
+        "package": null,
+        "evidence": [
+          "src/db/product_repo.py"
+        ],
+        "confidence": 80
+      },
+      {
+        "id": "comp_FlaskWSGIApp",
+        "name": "FlaskWSGIApp",
+        "type": "Component",
+        "layer": "Application Components",
+        "technology": "Python",
+        "path": "src/app.py",
+        "description": "Component handling FlaskWSGIApp",
+        "package": null,
+        "evidence": [
+          "src/app.py"
+        ],
+        "confidence": 80
+      }
+    ],
+    "relationships": [
+      {
+        "source": "FlaskWSGIApp",
+        "target": "InventoryRoutes",
+        "relationship_id": "rel_flaskwsgiapp_inventoryroutes",
+        "type": "registers",
+        "description": "registers",
+        "relationship": "registers",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "dependency_graph[0]"
+        ],
+        "confidence": 85
+      },
+      {
+        "source": "InventoryRoutes",
+        "target": "InventoryService",
+        "relationship_id": "rel_inventoryroutes_inventoryservice",
+        "type": "calls",
+        "description": "calls",
+        "relationship": "calls",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "dependency_graph[1]"
+        ],
+        "confidence": 85
+      },
+      {
+        "source": "InventoryService",
+        "target": "ProductRepository",
+        "relationship_id": "rel_inventoryservice_productrepository",
+        "type": "uses",
+        "description": "uses",
+        "relationship": "uses",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "dependency_graph[2]"
+        ],
+        "confidence": 85
+      },
+      {
+        "source": "InventoryRoutes",
+        "target": "SQLite Database",
+        "relationship_id": "rel_inventoryroutes_sqlite_database",
+        "type": "queries / persists to",
+        "description": "queries / persists to",
+        "relationship": "queries / persists to",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "Database access: SQLite Database"
+        ],
+        "confidence": 85
+      },
+      {
+        "source": "InventoryService",
+        "target": "SQLite Database",
+        "relationship_id": "rel_inventoryservice_sqlite_database",
+        "type": "queries / persists to",
+        "description": "queries / persists to",
+        "relationship": "queries / persists to",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "Database access: SQLite Database"
+        ],
+        "confidence": 85
+      },
+      {
+        "source": "ProductRepository",
+        "target": "SQLite Database",
+        "relationship_id": "rel_productrepository_sqlite_database",
+        "type": "queries / persists to",
+        "description": "queries / persists to",
+        "relationship": "queries / persists to",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "Database access: SQLite Database"
+        ],
+        "confidence": 85
+      },
+      {
+        "source": "FlaskWSGIApp",
+        "target": "SQLite Database",
+        "relationship_id": "rel_flaskwsgiapp_sqlite_database",
+        "type": "queries / persists to",
+        "description": "queries / persists to",
+        "relationship": "queries / persists to",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "Database access: SQLite Database"
+        ],
+        "confidence": 85
+      }
+    ],
+    "external_systems": [],
+    "databases": [
+      {
+        "id": "db_SQLite",
+        "name": "SQLite Database",
+        "version": null,
+        "type": "SQLite",
+        "tables": [
+          "products",
+          "categories"
+        ],
+        "evidence": [
+          "Agent 2 database interaction in source"
+        ],
+        "confidence": 85
+      }
+    ],
+    "apis": [],
+    "entrypoints": [
+      {
+        "id": "ep_FlaskWSGIApp",
+        "name": "FlaskWSGIApp",
+        "path": "src/app.py",
+        "type": "Flask App",
+        "handler": "",
+        "evidence": [
+          "entry_points[0]"
+        ],
+        "confidence": 85
+      }
+    ],
+    "deployment_components": [],
+    "technology_boundaries": [
+      "Flask",
+      "Python",
+      "Python/Flask",
+      "Python/SQLAlchemy",
+      "SQLite"
+    ],
+    "layers": {
+      "Application Components": [
+        "InventoryRoutes",
+        "FlaskWSGIApp"
+      ],
+      "Business Logic & Services": [
+        "InventoryService"
+      ],
+      "Data Access & Persistence": [
+        "ProductRepository"
+      ],
+      "Databases & Storage": [
+        "SQLite Database"
+      ]
+    },
+    "architectural_risks": [],
+    "total_files": 0,
+    "source_files": 0,
+    "estimated_loc": 0,
+    "code_lines": 0,
+    "comment_lines": 0,
+    "blank_lines": 0,
+    "languages": [
+      {
+        "name": "Python",
+        "file_count": 95,
+        "loc": 0,
+        "loc_percentage": null,
+        "file_percentage": null
+      }
+    ],
+    "database_interactions": 1,
+    "confidence": 85
+  }
+}

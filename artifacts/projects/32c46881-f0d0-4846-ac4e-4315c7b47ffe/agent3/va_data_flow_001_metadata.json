@@ -1,0 +1,14 @@
+{
+  "artifact_id": "va_data_flow_001",
+  "type": "VisualArtifactType.DATA_FLOW",
+  "format": "MERMAID",
+  "title": "Spring PetClinic Modernization \u2014 System Data Flow",
+  "description": "Data movement through verified entry points, processing components, and persistence stores",
+  "scope": "VisualArtifactScope.SYSTEM",
+  "confidence": 60,
+  "nodes_count": 4,
+  "edges_count": 3,
+  "generated_at": "2026-12-04T08:41:42.544223+00:00",
+  "request_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+  "architecture_model": null
+}

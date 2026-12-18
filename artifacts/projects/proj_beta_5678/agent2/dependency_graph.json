@@ -1,0 +1,22 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:48:46.849651",
+  "request_id": "proj_beta_5678",
+  "nodes": [
+    {
+      "id": "PaymentGateway",
+      "type": "unknown"
+    }
+  ],
+  "edges": [
+    {
+      "source": "CartController",
+      "target": "PaymentGateway"
+    }
+  ],
+  "statistics": {
+    "total_nodes": 1,
+    "total_edges": 1,
+    "external_dependencies": 0
+  }
+}

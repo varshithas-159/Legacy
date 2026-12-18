@@ -1,0 +1,9 @@
+graph TB
+  comp_InventoryRoutes["InventoryRoutes [Flask Blueprint]"]
+  comp_InventoryService["InventoryService [Service]"]
+  comp_ProductRepository["ProductRepository [Repository]"]
+  comp_FlaskWSGIApp["FlaskWSGIApp [Component]"]
+
+  comp_FlaskWSGIApp -->|registers| comp_InventoryRoutes
+  comp_InventoryRoutes -->|calls| comp_InventoryService
+  comp_InventoryService -->|uses| comp_ProductRepository

@@ -1,0 +1,1543 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:12:38.599257",
+  "request_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+  "nodes": [
+    {
+      "id": "src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java",
+      "type": "file"
+    },
+    {
+      "id": "java.io.Serializable",
+      "type": "module"
+    },
+    {
+      "id": "jakarta.persistence.GeneratedValue",
+      "type": "module"
+    },
+    {
+      "id": "jakarta.persistence.GenerationType",
+      "type": "module"
+    },
+    {
+      "id": "jakarta.persistence.Id",
+      "type": "module"
+    },
+    {
+      "id": "jakarta.persistence.MappedSuperclass",
+      "type": "module"
+    },
+    {
+      "id": "src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java",
+      "type": "file"
+    },
+    {
+      "id": "jakarta.persistence.Column",
+      "type": "module"
+    },
+    {
+      "id": "jakarta.validation.constraints.NotBlank",
+      "type": "module"
+    },
+    {
+      "id": "src/main/java/org/springframework/samples/petclinic/model/Person.java",
+      "type": "file"
+    },
+    {
+      "id": "jakarta.validation.constraints.Size",
+      "type": "module"
+    },
+    {
+      "id": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+      "type": "file"
+    },
+    {
+      "id": "java.util.ArrayList",
+      "type": "module"
+    },
+    {
+      "id": "java.util.List",
+      "type": "module"
+    },
+    {
+      "id": "java.util.Objects",
+      "type": "module"
+    },
+    {
+      "id": "org.springframework.core.style.ToStringCreator",
+      "type": "module"
+    },
+    {
+      "id": "org.springframework.samples.petclinic.model.Person",
+      "type": "module"
+    },
+    {
+      "id": "org.springframework.util.Assert",
+      "type": "module"
+    },
+    {
+      "id": "jakarta.persistence.CascadeType",
+      "type": "module"
+    },
+    {
+      "id": "jakarta.persistence.Entity",
+      "type": "module"
+    },
+    {
+      "id": "jakarta.persistence.FetchType",
+      "type": "module"
+    },
+    {
+      "id": "jakarta.persistence.JoinColumn",
+      "type": "module"
+    },
+    {
+      "id": "jakarta.persistence.OneToMany",
+      "type": "module"
+    },
+    {
+      "id": "jakarta.persistence.OrderBy",
+      "type": "module"
+    },
+    {
+      "id": "jakarta.persistence.Table",
+      "type": "module"
+    },
+    {
+      "id": "jakarta.validation.constraints.Pattern",
+      "type": "module"
+    },
+    {
+      "id": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "type": "file"
+    },
+    {
+      "id": "java.util.Optional",
+      "type": "module"
+    },
+    {
+      "id": "org.springframework.data.domain.Page",
+      "type": "module"
+    },
+    {
+      "id": "org.springframework.data.domain.PageRequest",
+      "type": "module"
+    },
+    {
+      "id": "org.springframework.data.domain.Pageable",
+      "type": "module"
+    },
+    {
+      "id": "org.springframework.stereotype.Controller",
+      "type": "module"
+    },
+    {
+      "id": "org.springframework.ui.Model",
+      "type": "module"
+    },
+    {
+      "id": "org.springframework.validation.BindingResult",
+      "type": "module"
+    },
+    {
+      "id": "org.springframework.web.bind.WebDataBinder",
+      "type": "module"
+    },
+    {
+      "id": "org.springframework.web.bind.annotation.GetMapping",
+      "type": "module"
+    },
+    {
+      "id": "org.springframework.web.bind.annotation.InitBinder",
+      "type": "module"
+    },
+    {
+      "id": "org.springframework.web.bind.annotation.ModelAttribute",
+      "type": "module"
+    },
+    {
+      "id": "org.springframework.web.bind.annotation.PathVariable",
+      "type": "module"
+    },
+    {
+      "id": "org.springframework.web.bind.annotation.PostMapping",
+      "type": "module"
+    },
+    {
+      "id": "org.springframework.web.bind.annotation.RequestParam",
+      "type": "module"
+    },
+    {
+      "id": "org.springframework.web.servlet.ModelAndView",
+      "type": "module"
+    },
+    {
+      "id": "jakarta.validation.Valid",
+      "type": "module"
+    },
+    {
+      "id": "org.springframework.web.servlet.mvc.support.RedirectAttributes",
+      "type": "module"
+    },
+    {
+      "id": "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+      "type": "file"
+    },
+    {
+      "id": "java.time.LocalDate",
+      "type": "module"
+    },
+    {
+      "id": "java.util.Collection",
+      "type": "module"
+    },
+    {
+      "id": "java.util.LinkedHashSet",
+      "type": "module"
+    },
+    {
+      "id": "java.util.Set",
+      "type": "module"
+    },
+    {
+      "id": "org.springframework.format.annotation.DateTimeFormat",
+      "type": "module"
+    },
+    {
+      "id": "org.springframework.samples.petclinic.model.NamedEntity",
+      "type": "module"
+    },
+    {
+      "id": "jakarta.persistence.ManyToOne",
+      "type": "module"
+    },
+    {
+      "id": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "type": "file"
+    },
+    {
+      "id": "org.springframework.dao.DataIntegrityViolationException",
+      "type": "module"
+    },
+    {
+      "id": "org.springframework.ui.ModelMap",
+      "type": "module"
+    },
+    {
+      "id": "org.springframework.util.StringUtils",
+      "type": "module"
+    },
+    {
+      "id": "org.springframework.web.bind.annotation.RequestMapping",
+      "type": "module"
+    },
+    {
+      "id": "src/main/java/org/springframework/samples/petclinic/owner/PetType.java",
+      "type": "file"
+    },
+    {
+      "id": "src/main/java/org/springframework/samples/petclinic/owner/Visit.java",
+      "type": "file"
+    },
+    {
+      "id": "org.springframework.samples.petclinic.model.BaseEntity",
+      "type": "module"
+    },
+    {
+      "id": "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+      "type": "file"
+    },
+    {
+      "id": "java.util.Map",
+      "type": "module"
+    },
+    {
+      "id": "src/main/java/org/springframework/samples/petclinic/system/CrashController.java",
+      "type": "file"
+    },
+    {
+      "id": "src/main/java/org/springframework/samples/petclinic/system/WelcomeController.java",
+      "type": "file"
+    },
+    {
+      "id": "src/main/java/org/springframework/samples/petclinic/vet/Specialty.java",
+      "type": "file"
+    },
+    {
+      "id": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+      "type": "file"
+    },
+    {
+      "id": "java.util.Comparator",
+      "type": "module"
+    },
+    {
+      "id": "java.util.HashSet",
+      "type": "module"
+    },
+    {
+      "id": "java.util.stream.Collectors",
+      "type": "module"
+    },
+    {
+      "id": "jakarta.persistence.JoinTable",
+      "type": "module"
+    },
+    {
+      "id": "jakarta.persistence.ManyToMany",
+      "type": "module"
+    },
+    {
+      "id": "jakarta.xml.bind.annotation.XmlElement",
+      "type": "module"
+    },
+    {
+      "id": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+      "type": "file"
+    },
+    {
+      "id": "org.springframework.web.bind.annotation.ResponseBody",
+      "type": "module"
+    }
+  ],
+  "edges": [
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java",
+      "source_type": "file",
+      "target": "java.io.Serializable",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 17: import java.io.Serializable",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java",
+      "source_type": "file",
+      "target": "jakarta.persistence.GeneratedValue",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 19: import jakarta.persistence.GeneratedValue",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java",
+      "source_type": "file",
+      "target": "jakarta.persistence.GenerationType",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 21: import jakarta.persistence.GenerationType",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java",
+      "source_type": "file",
+      "target": "jakarta.persistence.Id",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 22: import jakarta.persistence.Id",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java",
+      "source_type": "file",
+      "target": "jakarta.persistence.MappedSuperclass",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 23: import jakarta.persistence.MappedSuperclass",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java",
+      "source_type": "file",
+      "target": "jakarta.persistence.Column",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 17: import jakarta.persistence.Column",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java",
+      "source_type": "file",
+      "target": "jakarta.persistence.MappedSuperclass",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 19: import jakarta.persistence.MappedSuperclass",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java",
+      "source_type": "file",
+      "target": "jakarta.validation.constraints.NotBlank",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 20: import jakarta.validation.constraints.NotBlank",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/model/Person.java",
+      "source_type": "file",
+      "target": "jakarta.persistence.Column",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 17: import jakarta.persistence.Column",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/model/Person.java",
+      "source_type": "file",
+      "target": "jakarta.persistence.MappedSuperclass",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 19: import jakarta.persistence.MappedSuperclass",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/model/Person.java",
+      "source_type": "file",
+      "target": "jakarta.validation.constraints.NotBlank",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 20: import jakarta.validation.constraints.NotBlank",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/model/Person.java",
+      "source_type": "file",
+      "target": "jakarta.validation.constraints.Size",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 21: import jakarta.validation.constraints.Size",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+      "source_type": "file",
+      "target": "java.util.ArrayList",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 17: import java.util.ArrayList",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+      "source_type": "file",
+      "target": "java.util.List",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 19: import java.util.List",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+      "source_type": "file",
+      "target": "java.util.Objects",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 20: import java.util.Objects",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+      "source_type": "file",
+      "target": "org.springframework.core.style.ToStringCreator",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 21: import org.springframework.core.style.ToStringCreator",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+      "source_type": "file",
+      "target": "org.springframework.samples.petclinic.model.Person",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 23: import org.springframework.samples.petclinic.model.Person",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+      "source_type": "file",
+      "target": "org.springframework.util.Assert",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 24: import org.springframework.util.Assert",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+      "source_type": "file",
+      "target": "jakarta.persistence.CascadeType",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 25: import jakarta.persistence.CascadeType",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+      "source_type": "file",
+      "target": "jakarta.persistence.Column",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 27: import jakarta.persistence.Column",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+      "source_type": "file",
+      "target": "jakarta.persistence.Entity",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 28: import jakarta.persistence.Entity",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+      "source_type": "file",
+      "target": "jakarta.persistence.FetchType",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 29: import jakarta.persistence.FetchType",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+      "source_type": "file",
+      "target": "jakarta.persistence.JoinColumn",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 30: import jakarta.persistence.JoinColumn",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+      "source_type": "file",
+      "target": "jakarta.persistence.OneToMany",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 31: import jakarta.persistence.OneToMany",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+      "source_type": "file",
+      "target": "jakarta.persistence.OrderBy",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 32: import jakarta.persistence.OrderBy",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+      "source_type": "file",
+      "target": "jakarta.persistence.Table",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 33: import jakarta.persistence.Table",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+      "source_type": "file",
+      "target": "jakarta.validation.constraints.NotBlank",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 34: import jakarta.validation.constraints.NotBlank",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+      "source_type": "file",
+      "target": "jakarta.validation.constraints.Pattern",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 35: import jakarta.validation.constraints.Pattern",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+      "source_type": "file",
+      "target": "jakarta.validation.constraints.Size",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 36: import jakarta.validation.constraints.Size",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "source_type": "file",
+      "target": "java.util.List",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 17: import java.util.List",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "source_type": "file",
+      "target": "java.util.Objects",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 19: import java.util.Objects",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "source_type": "file",
+      "target": "java.util.Optional",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 20: import java.util.Optional",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "source_type": "file",
+      "target": "org.springframework.data.domain.Page",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 21: import org.springframework.data.domain.Page",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "source_type": "file",
+      "target": "org.springframework.data.domain.PageRequest",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 23: import org.springframework.data.domain.PageRequest",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "source_type": "file",
+      "target": "org.springframework.data.domain.Pageable",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 24: import org.springframework.data.domain.Pageable",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "source_type": "file",
+      "target": "org.springframework.stereotype.Controller",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 25: import org.springframework.stereotype.Controller",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "source_type": "file",
+      "target": "org.springframework.ui.Model",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 26: import org.springframework.ui.Model",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "source_type": "file",
+      "target": "org.springframework.validation.BindingResult",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 27: import org.springframework.validation.BindingResult",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "source_type": "file",
+      "target": "org.springframework.web.bind.WebDataBinder",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 28: import org.springframework.web.bind.WebDataBinder",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "source_type": "file",
+      "target": "org.springframework.web.bind.annotation.GetMapping",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 29: import org.springframework.web.bind.annotation.GetMapping",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "source_type": "file",
+      "target": "org.springframework.web.bind.annotation.InitBinder",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 30: import org.springframework.web.bind.annotation.InitBinder",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "source_type": "file",
+      "target": "org.springframework.web.bind.annotation.ModelAttribute",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 31: import org.springframework.web.bind.annotation.ModelAttribute",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "source_type": "file",
+      "target": "org.springframework.web.bind.annotation.PathVariable",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 32: import org.springframework.web.bind.annotation.PathVariable",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "source_type": "file",
+      "target": "org.springframework.web.bind.annotation.PostMapping",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 33: import org.springframework.web.bind.annotation.PostMapping",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "source_type": "file",
+      "target": "org.springframework.web.bind.annotation.RequestParam",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 34: import org.springframework.web.bind.annotation.RequestParam",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "source_type": "file",
+      "target": "org.springframework.web.servlet.ModelAndView",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 35: import org.springframework.web.servlet.ModelAndView",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "source_type": "file",
+      "target": "jakarta.validation.Valid",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 36: import jakarta.validation.Valid",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "source_type": "file",
+      "target": "org.springframework.web.servlet.mvc.support.RedirectAttributes",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 38: import org.springframework.web.servlet.mvc.support.RedirectAttributes",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+      "source_type": "file",
+      "target": "java.time.LocalDate",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 17: import java.time.LocalDate",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+      "source_type": "file",
+      "target": "java.util.Collection",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 19: import java.util.Collection",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+      "source_type": "file",
+      "target": "java.util.LinkedHashSet",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 20: import java.util.LinkedHashSet",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+      "source_type": "file",
+      "target": "java.util.Set",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 21: import java.util.Set",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+      "source_type": "file",
+      "target": "org.springframework.format.annotation.DateTimeFormat",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 22: import org.springframework.format.annotation.DateTimeFormat",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+      "source_type": "file",
+      "target": "org.springframework.samples.petclinic.model.NamedEntity",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 24: import org.springframework.samples.petclinic.model.NamedEntity",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+      "source_type": "file",
+      "target": "jakarta.persistence.CascadeType",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 25: import jakarta.persistence.CascadeType",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+      "source_type": "file",
+      "target": "jakarta.persistence.Column",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 27: import jakarta.persistence.Column",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+      "source_type": "file",
+      "target": "jakarta.persistence.Entity",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 28: import jakarta.persistence.Entity",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+      "source_type": "file",
+      "target": "jakarta.persistence.FetchType",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 29: import jakarta.persistence.FetchType",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+      "source_type": "file",
+      "target": "jakarta.persistence.JoinColumn",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 30: import jakarta.persistence.JoinColumn",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+      "source_type": "file",
+      "target": "jakarta.persistence.ManyToOne",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 31: import jakarta.persistence.ManyToOne",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+      "source_type": "file",
+      "target": "jakarta.persistence.OneToMany",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 32: import jakarta.persistence.OneToMany",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+      "source_type": "file",
+      "target": "jakarta.persistence.OrderBy",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 33: import jakarta.persistence.OrderBy",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+      "source_type": "file",
+      "target": "jakarta.persistence.Table",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 34: import jakarta.persistence.Table",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "source_type": "file",
+      "target": "java.time.LocalDate",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 17: import java.time.LocalDate",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "source_type": "file",
+      "target": "java.util.Collection",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 19: import java.util.Collection",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "source_type": "file",
+      "target": "java.util.Objects",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 20: import java.util.Objects",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "source_type": "file",
+      "target": "java.util.Optional",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 21: import java.util.Optional",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "source_type": "file",
+      "target": "org.springframework.dao.DataIntegrityViolationException",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 22: import org.springframework.dao.DataIntegrityViolationException",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "source_type": "file",
+      "target": "org.springframework.stereotype.Controller",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 24: import org.springframework.stereotype.Controller",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "source_type": "file",
+      "target": "org.springframework.ui.ModelMap",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 25: import org.springframework.ui.ModelMap",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "source_type": "file",
+      "target": "org.springframework.util.Assert",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 26: import org.springframework.util.Assert",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "source_type": "file",
+      "target": "org.springframework.util.StringUtils",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 27: import org.springframework.util.StringUtils",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "source_type": "file",
+      "target": "org.springframework.validation.BindingResult",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 28: import org.springframework.validation.BindingResult",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "source_type": "file",
+      "target": "org.springframework.web.bind.WebDataBinder",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 29: import org.springframework.web.bind.WebDataBinder",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "source_type": "file",
+      "target": "org.springframework.web.bind.annotation.GetMapping",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 30: import org.springframework.web.bind.annotation.GetMapping",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "source_type": "file",
+      "target": "org.springframework.web.bind.annotation.InitBinder",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 31: import org.springframework.web.bind.annotation.InitBinder",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "source_type": "file",
+      "target": "org.springframework.web.bind.annotation.ModelAttribute",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 32: import org.springframework.web.bind.annotation.ModelAttribute",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "source_type": "file",
+      "target": "org.springframework.web.bind.annotation.PathVariable",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 33: import org.springframework.web.bind.annotation.PathVariable",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "source_type": "file",
+      "target": "org.springframework.web.bind.annotation.PostMapping",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 34: import org.springframework.web.bind.annotation.PostMapping",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "source_type": "file",
+      "target": "org.springframework.web.bind.annotation.RequestMapping",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 35: import org.springframework.web.bind.annotation.RequestMapping",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "source_type": "file",
+      "target": "jakarta.validation.Valid",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 36: import jakarta.validation.Valid",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "source_type": "file",
+      "target": "org.springframework.web.servlet.mvc.support.RedirectAttributes",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 38: import org.springframework.web.servlet.mvc.support.RedirectAttributes",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/PetType.java",
+      "source_type": "file",
+      "target": "org.springframework.samples.petclinic.model.NamedEntity",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 17: import org.springframework.samples.petclinic.model.NamedEntity",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/PetType.java",
+      "source_type": "file",
+      "target": "jakarta.persistence.Entity",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 19: import jakarta.persistence.Entity",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/PetType.java",
+      "source_type": "file",
+      "target": "jakarta.persistence.Table",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 21: import jakarta.persistence.Table",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/Visit.java",
+      "source_type": "file",
+      "target": "java.time.LocalDate",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 17: import java.time.LocalDate",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/Visit.java",
+      "source_type": "file",
+      "target": "org.springframework.format.annotation.DateTimeFormat",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 19: import org.springframework.format.annotation.DateTimeFormat",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/Visit.java",
+      "source_type": "file",
+      "target": "org.springframework.samples.petclinic.model.BaseEntity",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 21: import org.springframework.samples.petclinic.model.BaseEntity",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/Visit.java",
+      "source_type": "file",
+      "target": "jakarta.persistence.Column",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 22: import jakarta.persistence.Column",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/Visit.java",
+      "source_type": "file",
+      "target": "jakarta.persistence.Entity",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 24: import jakarta.persistence.Entity",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/Visit.java",
+      "source_type": "file",
+      "target": "jakarta.persistence.Table",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 25: import jakarta.persistence.Table",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/Visit.java",
+      "source_type": "file",
+      "target": "jakarta.validation.constraints.NotBlank",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 26: import jakarta.validation.constraints.NotBlank",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/Visit.java",
+      "source_type": "file",
+      "target": "jakarta.validation.constraints.Size",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 27: import jakarta.validation.constraints.Size",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+      "source_type": "file",
+      "target": "java.time.LocalDate",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 17: import java.time.LocalDate",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+      "source_type": "file",
+      "target": "java.util.Map",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 19: import java.util.Map",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+      "source_type": "file",
+      "target": "java.util.Optional",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 20: import java.util.Optional",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+      "source_type": "file",
+      "target": "org.springframework.stereotype.Controller",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 21: import org.springframework.stereotype.Controller",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+      "source_type": "file",
+      "target": "org.springframework.validation.BindingResult",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 23: import org.springframework.validation.BindingResult",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+      "source_type": "file",
+      "target": "org.springframework.web.bind.WebDataBinder",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 24: import org.springframework.web.bind.WebDataBinder",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+      "source_type": "file",
+      "target": "org.springframework.web.bind.annotation.GetMapping",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 25: import org.springframework.web.bind.annotation.GetMapping",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+      "source_type": "file",
+      "target": "org.springframework.web.bind.annotation.InitBinder",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 26: import org.springframework.web.bind.annotation.InitBinder",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+      "source_type": "file",
+      "target": "org.springframework.web.bind.annotation.ModelAttribute",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 27: import org.springframework.web.bind.annotation.ModelAttribute",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+      "source_type": "file",
+      "target": "org.springframework.web.bind.annotation.PathVariable",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 28: import org.springframework.web.bind.annotation.PathVariable",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+      "source_type": "file",
+      "target": "org.springframework.web.bind.annotation.PostMapping",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 29: import org.springframework.web.bind.annotation.PostMapping",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+      "source_type": "file",
+      "target": "jakarta.validation.Valid",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 30: import jakarta.validation.Valid",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+      "source_type": "file",
+      "target": "org.springframework.web.servlet.mvc.support.RedirectAttributes",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 32: import org.springframework.web.servlet.mvc.support.RedirectAttributes",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/system/CrashController.java",
+      "source_type": "file",
+      "target": "org.springframework.stereotype.Controller",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 17: import org.springframework.stereotype.Controller",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/system/CrashController.java",
+      "source_type": "file",
+      "target": "org.springframework.web.bind.annotation.GetMapping",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 19: import org.springframework.web.bind.annotation.GetMapping",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/system/WelcomeController.java",
+      "source_type": "file",
+      "target": "org.springframework.stereotype.Controller",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 18: import org.springframework.stereotype.Controller",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/system/WelcomeController.java",
+      "source_type": "file",
+      "target": "org.springframework.web.bind.annotation.GetMapping",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 20: import org.springframework.web.bind.annotation.GetMapping",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/vet/Specialty.java",
+      "source_type": "file",
+      "target": "org.springframework.samples.petclinic.model.NamedEntity",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 17: import org.springframework.samples.petclinic.model.NamedEntity",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/vet/Specialty.java",
+      "source_type": "file",
+      "target": "jakarta.persistence.Entity",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 19: import jakarta.persistence.Entity",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/vet/Specialty.java",
+      "source_type": "file",
+      "target": "jakarta.persistence.Table",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 21: import jakarta.persistence.Table",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+      "source_type": "file",
+      "target": "java.util.Comparator",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 17: import java.util.Comparator",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+      "source_type": "file",
+      "target": "java.util.HashSet",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 19: import java.util.HashSet",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+      "source_type": "file",
+      "target": "java.util.List",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 20: import java.util.List",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+      "source_type": "file",
+      "target": "java.util.Set",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 21: import java.util.Set",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+      "source_type": "file",
+      "target": "java.util.stream.Collectors",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 22: import java.util.stream.Collectors",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+      "source_type": "file",
+      "target": "org.springframework.samples.petclinic.model.NamedEntity",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 23: import org.springframework.samples.petclinic.model.NamedEntity",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+      "source_type": "file",
+      "target": "org.springframework.samples.petclinic.model.Person",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 25: import org.springframework.samples.petclinic.model.Person",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+      "source_type": "file",
+      "target": "jakarta.persistence.Entity",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 26: import jakarta.persistence.Entity",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+      "source_type": "file",
+      "target": "jakarta.persistence.FetchType",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 28: import jakarta.persistence.FetchType",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+      "source_type": "file",
+      "target": "jakarta.persistence.JoinColumn",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 29: import jakarta.persistence.JoinColumn",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+      "source_type": "file",
+      "target": "jakarta.persistence.JoinTable",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 30: import jakarta.persistence.JoinTable",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+      "source_type": "file",
+      "target": "jakarta.persistence.ManyToMany",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 31: import jakarta.persistence.ManyToMany",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+      "source_type": "file",
+      "target": "jakarta.persistence.Table",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 32: import jakarta.persistence.Table",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+      "source_type": "file",
+      "target": "jakarta.xml.bind.annotation.XmlElement",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 33: import jakarta.xml.bind.annotation.XmlElement",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+      "source_type": "file",
+      "target": "java.util.List",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 17: import java.util.List",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+      "source_type": "file",
+      "target": "org.springframework.data.domain.Page",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 19: import org.springframework.data.domain.Page",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+      "source_type": "file",
+      "target": "org.springframework.data.domain.PageRequest",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 21: import org.springframework.data.domain.PageRequest",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+      "source_type": "file",
+      "target": "org.springframework.data.domain.Pageable",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 22: import org.springframework.data.domain.Pageable",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+      "source_type": "file",
+      "target": "org.springframework.stereotype.Controller",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 23: import org.springframework.stereotype.Controller",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+      "source_type": "file",
+      "target": "org.springframework.ui.Model",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 24: import org.springframework.ui.Model",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+      "source_type": "file",
+      "target": "org.springframework.web.bind.annotation.GetMapping",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 25: import org.springframework.web.bind.annotation.GetMapping",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+      "source_type": "file",
+      "target": "org.springframework.web.bind.annotation.RequestParam",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 26: import org.springframework.web.bind.annotation.RequestParam",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+      "source_type": "file",
+      "target": "org.springframework.web.bind.annotation.ResponseBody",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 27: import org.springframework.web.bind.annotation.ResponseBody",
+      "confidence": 90
+    },
+    {
+      "source_file": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+      "source_type": "file",
+      "target": "org.springframework.web.servlet.mvc.support.RedirectAttributes",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 28: import org.springframework.web.servlet.mvc.support.RedirectAttributes",
+      "confidence": 90
+    }
+  ],
+  "statistics": {
+    "total_nodes": 15,
+    "total_edges": 137,
+    "external_dependencies": 137
+  }
+}

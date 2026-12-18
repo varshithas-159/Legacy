@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:52:35.333692+00:00",
+  "request_id": "req-zero-db",
+  "applications": [
+    {
+      "app_id": "Application(app_id='app_001', name='BillingEnterpriseService', type='MONOLITH', purpose='Generate monthly invoices', technology_stack=['XML', 'Java', 'Spring Boot'], entry_points=['API_0'], services=['BillingController', 'BillingService', 'BillingRepository'], databases=[], external_integrations=[], evidence=['Agent 1 technology profile', 'Agent 2 entry point analysis', 'Architecture model'], confidence=85)",
+      "name": "Application(app_id='app_001', name='BillingEnterpriseService', type='MONOLITH', purpose='Generate monthly invoices', technology_stack=['XML', 'Java', 'Spring Boot'], entry_points=['API_0'], services=['BillingController', 'BillingService', 'BillingRepository'], databases=[], external_integrations=[], evidence=['Agent 1 technology profile', 'Agent 2 entry point analysis', 'Architecture model'], confidence=85)",
+      "type": "unknown"
+    }
+  ],
+  "total_applications": 1
+}

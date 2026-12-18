@@ -1,0 +1,19 @@
+graph TB
+  comp_action["action [CONTROLLER]"]
+  comp_ActionServlet["ActionServlet [CONTROLLER]"]
+  comp_RegisterAction["RegisterAction [CONTROLLER]"]
+  comp_RegistrationBean["RegistrationBean [SERVICE]"]
+  comp_RegistrationEJB["RegistrationEJB [SERVICE]"]
+  comp_RegistrationHome["RegistrationHome [Component]"]
+  comp_MyLoginModule["MyLoginModule [SECURITY]"]
+  comp_MyPrincipal["MyPrincipal [SECURITY]"]
+  comp_SecureAction["SecureAction [CONTROLLER]"]
+
+  comp_action -->|routes to| comp_ActionServlet
+  comp_ActionServlet -->|dispatches to| comp_action
+  comp_ActionServlet -->|dispatches to| comp_RegisterAction
+  comp_ActionServlet -->|dispatches to| comp_SecureAction
+  comp_action -->|invokes| comp_RegistrationBean
+  comp_action -->|invokes| comp_RegistrationEJB
+  comp_action -->|authenticates with| comp_MyLoginModule
+  comp_action -->|authenticates with| comp_MyPrincipal

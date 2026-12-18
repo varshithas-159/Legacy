@@ -1,0 +1,243 @@
+{
+  "request_id": "req-cobol-java-dual-test",
+  "dependency_graph": {
+    "nodes": [
+      {
+        "id": ".gitignore",
+        "type": "file",
+        "language": "properties",
+        "symbols_count": 0
+      },
+      {
+        "id": "BANKMAIN.cbl",
+        "type": "file",
+        "language": "cobol",
+        "symbols_count": 37
+      },
+      {
+        "id": "Makefile",
+        "type": "file",
+        "language": "make",
+        "symbols_count": 0
+      },
+      {
+        "id": "README.md",
+        "type": "file",
+        "language": "markdown",
+        "symbols_count": 0
+      },
+      {
+        "id": "SEEDDATA.cbl",
+        "type": "file",
+        "language": "cobol",
+        "symbols_count": 5
+      },
+      {
+        "id": "test.sh",
+        "type": "file",
+        "language": "shell",
+        "symbols_count": 0
+      },
+      {
+        "id": "bank-modern/pom.xml",
+        "type": "file",
+        "language": "xml",
+        "symbols_count": 0
+      },
+      {
+        "id": "bank-modern/src/main/java/com/fnb/bank/BankApplication.java",
+        "type": "file",
+        "language": "java",
+        "symbols_count": 2
+      },
+      {
+        "id": "bank-modern/src/main/java/com/fnb/bank/DataSeeder.java",
+        "type": "file",
+        "language": "java",
+        "symbols_count": 12
+      },
+      {
+        "id": "bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+        "type": "file",
+        "language": "java",
+        "symbols_count": 19
+      },
+      {
+        "id": "bank-modern/src/main/java/com/fnb/bank/controller/CustomerController.java",
+        "type": "file",
+        "language": "java",
+        "symbols_count": 7
+      },
+      {
+        "id": "bank-modern/src/main/java/com/fnb/bank/controller/GlobalExceptionHandler.java",
+        "type": "file",
+        "language": "java",
+        "symbols_count": 3
+      },
+      {
+        "id": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+        "type": "file",
+        "language": "java",
+        "symbols_count": 101
+      },
+      {
+        "id": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+        "type": "file",
+        "language": "java",
+        "symbols_count": 86
+      },
+      {
+        "id": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+        "type": "file",
+        "language": "java",
+        "symbols_count": 65
+      },
+      {
+        "id": "bank-modern/src/main/java/com/fnb/bank/repository/AccountRepository.java",
+        "type": "file",
+        "language": "java",
+        "symbols_count": 5
+      },
+      {
+        "id": "bank-modern/src/main/java/com/fnb/bank/repository/CustomerRepository.java",
+        "type": "file",
+        "language": "java",
+        "symbols_count": 5
+      },
+      {
+        "id": "bank-modern/src/main/java/com/fnb/bank/repository/TransactionRepository.java",
+        "type": "file",
+        "language": "java",
+        "symbols_count": 5
+      },
+      {
+        "id": "bank-modern/src/main/java/com/fnb/bank/service/BankingService.java",
+        "type": "file",
+        "language": "java",
+        "symbols_count": 18
+      },
+      {
+        "id": "bank-modern/src/main/resources/application.properties",
+        "type": "file",
+        "language": "properties",
+        "symbols_count": 0
+      },
+      {
+        "id": "bank-modern/src/test/java/com/fnb/bank/ApiTest.java",
+        "type": "file",
+        "language": "java",
+        "symbols_count": 12
+      },
+      {
+        "id": "bank-modern/src/test/java/com/fnb/bank/BankingServiceTest.java",
+        "type": "file",
+        "language": "java",
+        "symbols_count": 20
+      }
+    ],
+    "edges": [
+      {
+        "source": "bank-modern/src/main/java/com/fnb/bank/DataSeeder.java",
+        "target": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+        "type": "imports",
+        "start_line": 3
+      },
+      {
+        "source": "bank-modern/src/main/java/com/fnb/bank/DataSeeder.java",
+        "target": "bank-modern/src/main/java/com/fnb/bank/repository/CustomerRepository.java",
+        "type": "imports",
+        "start_line": 4
+      },
+      {
+        "source": "bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+        "target": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+        "type": "imports",
+        "start_line": 3
+      },
+      {
+        "source": "bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+        "target": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+        "type": "imports",
+        "start_line": 4
+      },
+      {
+        "source": "bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+        "target": "bank-modern/src/main/java/com/fnb/bank/service/BankingService.java",
+        "type": "imports",
+        "start_line": 5
+      },
+      {
+        "source": "bank-modern/src/main/java/com/fnb/bank/controller/CustomerController.java",
+        "target": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+        "type": "imports",
+        "start_line": 3
+      },
+      {
+        "source": "bank-modern/src/main/java/com/fnb/bank/controller/CustomerController.java",
+        "target": "bank-modern/src/main/java/com/fnb/bank/service/BankingService.java",
+        "type": "imports",
+        "start_line": 4
+      },
+      {
+        "source": "bank-modern/src/main/java/com/fnb/bank/repository/AccountRepository.java",
+        "target": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+        "type": "imports",
+        "start_line": 3
+      },
+      {
+        "source": "bank-modern/src/main/java/com/fnb/bank/repository/CustomerRepository.java",
+        "target": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+        "type": "imports",
+        "start_line": 3
+      },
+      {
+        "source": "bank-modern/src/main/java/com/fnb/bank/repository/TransactionRepository.java",
+        "target": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+        "type": "imports",
+        "start_line": 3
+      },
+      {
+        "source": "bank-modern/src/main/java/com/fnb/bank/service/BankingService.java",
+        "target": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+        "type": "imports",
+        "start_line": 3
+      },
+      {
+        "source": "bank-modern/src/main/java/com/fnb/bank/service/BankingService.java",
+        "target": "bank-modern/src/main/java/com/fnb/bank/repository/CustomerRepository.java",
+        "type": "imports",
+        "start_line": 4
+      },
+      {
+        "source": "bank-modern/src/test/java/com/fnb/bank/BankingServiceTest.java",
+        "target": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+        "type": "imports",
+        "start_line": 3
+      },
+      {
+        "source": "bank-modern/src/test/java/com/fnb/bank/BankingServiceTest.java",
+        "target": "bank-modern/src/main/java/com/fnb/bank/service/BankingService.java",
+        "type": "imports",
+        "start_line": 4
+      }
+    ],
+    "external_dependencies": [
+      {
+        "name": "spring-boot-starter-web",
+        "version": null
+      },
+      {
+        "name": "spring-boot-starter-data-jpa",
+        "version": null
+      },
+      {
+        "name": "h2",
+        "version": null
+      },
+      {
+        "name": "spring-boot-starter-test",
+        "version": null
+      }
+    ]
+  }
+}

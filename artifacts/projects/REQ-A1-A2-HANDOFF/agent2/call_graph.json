@@ -1,0 +1,99 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:52:01.490073",
+  "request_id": "REQ-A1-A2-HANDOFF",
+  "nodes": [
+    {
+      "id": "main",
+      "type": "function",
+      "file": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_agent1_agent2_complete_ha0\\project\\src/controllers/user_controller.py"
+    },
+    {
+      "id": "UserController",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "print",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "get_user",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "User",
+      "type": "function",
+      "file": null
+    }
+  ],
+  "edges": [
+    {
+      "caller": "main",
+      "caller_file": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_agent1_agent2_complete_ha0\\project\\src/controllers/user_controller.py",
+      "callee": "UserController",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 9,
+      "evidence": "Line 9: call to UserController"
+    },
+    {
+      "caller": "main",
+      "caller_file": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_agent1_agent2_complete_ha0\\project\\src/controllers/user_controller.py",
+      "callee": "print",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 10,
+      "evidence": "Line 10: call to print"
+    },
+    {
+      "caller": "get_user",
+      "caller_file": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_agent1_agent2_complete_ha0\\project\\src/controllers/user_controller.py",
+      "callee": "User",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 6,
+      "evidence": "Line 6: call to User"
+    },
+    {
+      "caller": "main",
+      "caller_file": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_agent1_agent2_complete_ha0\\project\\src/controllers/user_controller.py",
+      "callee": "get_user",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 10,
+      "evidence": "Line 10: call to get_user"
+    }
+  ],
+  "entry_points": [
+    {
+      "caller": "main",
+      "caller_file": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_agent1_agent2_complete_ha0\\project\\src/controllers/user_controller.py",
+      "callee": "UserController",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 9,
+      "evidence": "Line 9: call to UserController"
+    },
+    {
+      "caller": "main",
+      "caller_file": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_agent1_agent2_complete_ha0\\project\\src/controllers/user_controller.py",
+      "callee": "print",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 10,
+      "evidence": "Line 10: call to print"
+    },
+    {
+      "caller": "main",
+      "caller_file": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_agent1_agent2_complete_ha0\\project\\src/controllers/user_controller.py",
+      "callee": "get_user",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 10,
+      "evidence": "Line 10: call to get_user"
+    }
+  ]
+}

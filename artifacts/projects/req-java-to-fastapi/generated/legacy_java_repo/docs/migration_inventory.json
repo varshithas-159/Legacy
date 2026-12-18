@@ -1,0 +1,15 @@
+[
+  {
+    "item_id": "file:PaymentService.java",
+    "component_type": "FILE",
+    "source_path": "PaymentService.java",
+    "name": "PaymentService.java",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  }
+]

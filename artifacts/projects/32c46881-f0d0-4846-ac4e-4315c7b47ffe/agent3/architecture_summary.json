@@ -1,0 +1,29 @@
+{
+  "overview": "Current-state architecture of the legacy system",
+  "structure": "System comprises 11 components organized in 3 architectural layers: Application Components, Data Access & Persistence, Request Routing & Controllers",
+  "technology_composition": "Technology stack: Java, HTML, Text, Properties / Config, Markdown",
+  "deployment_model": "Deployment model unknown - likely traditional on-premises or cloud VM",
+  "metrics": {
+    "total_files": 27,
+    "source_files": 24,
+    "estimated_loc": 1319,
+    "databases": 0,
+    "database_interactions": 12,
+    "components": 11,
+    "architectural_risks": 9,
+    "layers": 3
+  },
+  "confidence": 89,
+  "confidence_factors": {
+    "agent1_evidence_coverage": 1.0,
+    "agent2_evidence_coverage": 1.0,
+    "entity_traceability": 1.0,
+    "relationship_coverage": 1.0,
+    "database_verification": 0.9,
+    "entrypoint_verification": 0.0,
+    "upstream_agreement": 1.0,
+    "contradictions_penalty": 0.0,
+    "missing_evidence_penalty": 0.0,
+    "overall_score": 89
+  }
+}

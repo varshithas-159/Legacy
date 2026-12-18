@@ -1,0 +1,261 @@
+{
+  "artifact_id": "va_component_graph_001",
+  "type": "VisualArtifactType.COMPONENT_GRAPH",
+  "format": "MERMAID",
+  "title": "Test System \u2014 Component Interaction Graph",
+  "description": "Interactions and dependencies between verified application components",
+  "scope": "VisualArtifactScope.APPLICATION",
+  "confidence": 80,
+  "nodes_count": 4,
+  "edges_count": 1,
+  "generated_at": "2026-12-04T08:52:33.547586+00:00",
+  "request_id": "test-request-12345",
+  "architecture_model": {
+    "project": "Test System",
+    "components": [
+      {
+        "id": "comp_AuthService",
+        "name": "AuthService",
+        "type": "SECURITY",
+        "layer": "Security & Authentication",
+        "technology": "Python",
+        "path": "",
+        "description": "Handles authentication",
+        "package": null,
+        "evidence": [
+          "application_components[0]"
+        ],
+        "confidence": 80
+      },
+      {
+        "id": "comp_OrderService",
+        "name": "OrderService",
+        "type": "SERVICE",
+        "layer": "Business Logic & Services",
+        "technology": "Java",
+        "path": "",
+        "description": "Processes orders",
+        "package": null,
+        "evidence": [
+          "application_components[1]"
+        ],
+        "confidence": 80
+      },
+      {
+        "id": "comp_auth_py",
+        "name": "auth.py",
+        "type": "SECURITY",
+        "layer": "Security & Authentication",
+        "technology": "Python",
+        "path": "src/auth.py",
+        "description": "SECURITY component in auth.py",
+        "package": null,
+        "evidence": [
+          "src/auth.py"
+        ],
+        "confidence": 80
+      },
+      {
+        "id": "comp_order_java",
+        "name": "order.java",
+        "type": "Component",
+        "layer": "Application Components",
+        "technology": "Java",
+        "path": "src/order.java",
+        "description": "Component component in order.java",
+        "package": null,
+        "evidence": [
+          "src/order.java"
+        ],
+        "confidence": 80
+      }
+    ],
+    "relationships": [
+      {
+        "source": "AuthService",
+        "target": "Database",
+        "relationship_id": "rel_authservice_database",
+        "type": "DEPENDS_ON",
+        "description": "DEPENDS_ON",
+        "relationship": "DEPENDS_ON",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "dependency_graph[0]"
+        ],
+        "confidence": 85
+      },
+      {
+        "source": "OrderService",
+        "target": "AuthService",
+        "relationship_id": "rel_orderservice_authservice",
+        "type": "CALLS",
+        "description": "CALLS",
+        "relationship": "CALLS",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "dependency_graph[1]"
+        ],
+        "confidence": 85
+      },
+      {
+        "source": "OrderService",
+        "target": "PostgreSQL Database",
+        "relationship_id": "rel_orderservice_postgresql_database",
+        "type": "queries / persists to",
+        "description": "queries / persists to",
+        "relationship": "queries / persists to",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "Database access: PostgreSQL Database"
+        ],
+        "confidence": 85
+      }
+    ],
+    "external_systems": [
+      {
+        "id": "ext_PaymentGateway",
+        "name": "PaymentGateway",
+        "type": "THIRD_PARTY",
+        "protocol": "HTTP/REST",
+        "evidence": [
+          "external_integrations[0]"
+        ],
+        "confidence": 80
+      }
+    ],
+    "databases": [
+      {
+        "id": "db_PostgreSQL",
+        "name": "PostgreSQL Database",
+        "version": null,
+        "type": "PostgreSQL",
+        "tables": [],
+        "evidence": [
+          "Agent 2 database interaction in source"
+        ],
+        "confidence": 85
+      }
+    ],
+    "apis": [
+      {
+        "name": "AuthAPI",
+        "protocol": "REST",
+        "endpoints": [
+          "/auth/login"
+        ]
+      },
+      {
+        "name": "OrderAPI",
+        "protocol": "REST",
+        "endpoints": [
+          "/orders"
+        ]
+      }
+    ],
+    "entrypoints": [
+      {
+        "id": "api_AuthAPI",
+        "name": "AuthAPI",
+        "path": "/auth/login",
+        "type": "API Endpoint",
+        "handler": "",
+        "evidence": [
+          "api_inventory[0]"
+        ],
+        "confidence": 85
+      }
+    ],
+    "deployment_components": [],
+    "technology_boundaries": [
+      "Java",
+      "PostgreSQL",
+      "Python",
+      "Spring Boot"
+    ],
+    "layers": {
+      "Security & Authentication": [
+        "AuthService",
+        "auth.py"
+      ],
+      "Business Logic & Services": [
+        "OrderService"
+      ],
+      "Application Components": [
+        "order.java"
+      ],
+      "Databases & Storage": [
+        "PostgreSQL Database"
+      ],
+      "External Integrations": [
+        "PaymentGateway"
+      ]
+    },
+    "architectural_risks": [
+      {
+        "risk_id": "risk_001",
+        "category": "TIGHT_COUPLING",
+        "description": "AuthService tightly coupled to database",
+        "severity": "MEDIUM",
+        "title": "Architecture Debt: Tight Coupling",
+        "affected_components": [
+          "AuthService"
+        ],
+        "classification": "OBSERVED",
+        "evidence": [
+          {
+            "source": "agent2",
+            "reference": "AuthService",
+            "reason": "AST Analysis: AuthService tightly coupled to database"
+          }
+        ],
+        "source_agent": "agent2",
+        "confidence": 85
+      },
+      {
+        "risk_id": "risk_002",
+        "category": "SINGLE_POINT_OF_FAILURE",
+        "description": "Database is single point of failure",
+        "severity": "HIGH",
+        "title": "Risk: Database is single point of failure",
+        "affected_components": [],
+        "classification": "OBSERVED",
+        "evidence": [
+          {
+            "source": "agent2",
+            "reference": "code analysis",
+            "reason": "Agent 2 risk: Database is single point of failure"
+          }
+        ],
+        "source_agent": "agent2",
+        "confidence": 80
+      }
+    ],
+    "total_files": 100,
+    "source_files": 100,
+    "estimated_loc": 0,
+    "code_lines": 0,
+    "comment_lines": 0,
+    "blank_lines": 0,
+    "languages": [
+      {
+        "name": "Python",
+        "file_count": 50,
+        "loc": 0,
+        "loc_percentage": null,
+        "file_percentage": null
+      },
+      {
+        "name": "Java",
+        "file_count": 30,
+        "loc": 0,
+        "loc_percentage": null,
+        "file_percentage": null
+      }
+    ],
+    "database_interactions": 1,
+    "confidence": 85
+  }
+}

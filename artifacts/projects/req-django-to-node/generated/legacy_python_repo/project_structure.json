@@ -1,0 +1,33 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:51:21.021524+00:00",
+  "request_id": "req-django-to-node",
+  "project_name": "legacy_python_repo",
+  "target_stack": {
+    "backend": "Node.js/Express",
+    "database": "MongoDB"
+  },
+  "directory_structure": {
+    "root": [
+      "package.json",
+      "tsconfig.json",
+      "README.md",
+      ".env.example"
+    ],
+    "src": [
+      "app.ts",
+      "server.ts",
+      "routes/",
+      "controllers/",
+      "services/",
+      "models/"
+    ],
+    "tests": [
+      "app.test.ts"
+    ],
+    "database": [
+      "schema.sql"
+    ]
+  },
+  "components": []
+}

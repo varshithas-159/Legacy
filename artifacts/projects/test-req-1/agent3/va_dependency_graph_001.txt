@@ -1,0 +1,33 @@
+graph TD
+  login["login"]
+  out_println["out.println"]
+  login -->|calls| out_println
+  callbackHandler_handle["callbackHandler.handle"]
+  login -->|calls| callbackHandler_handle
+  nameCallback_getName["nameCallback.getName"]
+  login -->|calls| nameCallback_getName
+  passwordCallback_getPassword["passwordCallback.getPassword"]
+  login -->|calls| passwordCallback_getPassword
+  String_valueOf["String.valueOf"]
+  login -->|calls| String_valueOf
+  e_printStackTrace["e.printStackTrace"]
+  login -->|calls| e_printStackTrace
+  isValidUser["isValidUser"]
+  username_equals["username.equals"]
+  isValidUser -->|calls| username_equals
+  password_equals["password.equals"]
+  isValidUser -->|calls| password_equals
+  commit["commit"]
+  commit -->|calls| out_println
+  subject_getPrincipals["subject.getPrincipals"]
+  commit -->|calls| subject_getPrincipals
+  abort["abort"]
+  abort -->|calls| out_println
+  logout["logout"]
+  logout -->|calls| out_println
+  action["action"]
+  ActionServlet["ActionServlet"]
+  action -->|routes to| ActionServlet
+  ActionServlet -->|dispatches to| action
+  RegisterAction["RegisterAction"]
+  ActionServlet -->|dispatches to| RegisterAction

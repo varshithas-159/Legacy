@@ -1,0 +1,14 @@
+graph TB
+  comp_for["for [Component]"]
+  comp_BaseEntity["BaseEntity [DATA_ACCESS]"]
+  comp_NamedEntity["NamedEntity [DATA_ACCESS]"]
+  comp_Person["Person [Component]"]
+  comp_Owner["Owner [Component]"]
+  comp_OwnerController["OwnerController [CONTROLLER]"]
+  comp_Pet["Pet [Component]"]
+  comp_PetController["PetController [CONTROLLER]"]
+  comp_PetType["PetType [Component]"]
+  comp_Visit["Visit [Component]"]
+  comp_VisitController["VisitController [CONTROLLER]"]
+
+  comp_Visit -->|calls| comp_Pet

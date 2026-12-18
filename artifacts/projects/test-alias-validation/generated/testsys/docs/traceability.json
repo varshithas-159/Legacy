@@ -1,0 +1,51 @@
+{
+  "entities": [
+    {
+      "source_entity": "TestSysRecord",
+      "source_file": "",
+      "generated": [
+        "app/models.py",
+        "app/schemas.py",
+        "app/repositories.py",
+        "app/services.py",
+        "app/routers/entities.py"
+      ],
+      "table": "testsys_records"
+    }
+  ],
+  "endpoint_coverage": {
+    "source_endpoints": 3,
+    "excluded": 0,
+    "covered": 3,
+    "covered_by_other_method": 0,
+    "ui_form_pages": 0,
+    "ui_pages": 0,
+    "unmapped": 0,
+    "unsupported": 0,
+    "generated_routes": 8
+  },
+  "endpoints": [
+    {
+      "source_method": "GET",
+      "source_path": "/api/testsys_records/{code}",
+      "source_file": "FIND_TESTSYSRECORD",
+      "status": "covered",
+      "reason": ""
+    },
+    {
+      "source_method": "GET",
+      "source_path": "/api/testsys_records",
+      "source_file": "LIST_TESTSYS_RECORDS",
+      "status": "covered",
+      "reason": ""
+    },
+    {
+      "source_method": "POST",
+      "source_path": "/api/testsys_records",
+      "source_file": "CREATE_TESTSYSRECORD",
+      "status": "covered",
+      "reason": ""
+    }
+  ],
+  "source_files": []
+}

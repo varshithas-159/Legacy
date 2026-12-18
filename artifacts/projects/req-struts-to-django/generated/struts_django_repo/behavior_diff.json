@@ -1,0 +1,38 @@
+{
+  "title": "Behavioral Difference and Verification Matrix",
+  "domain": "CUSTOM_DOMAIN",
+  "summary": "6 contracts verified, 0 failures, runtime equivalence UNVERIFIED.",
+  "static_alignment": "PASSED",
+  "runtime_status": "UNVERIFIED",
+  "passed_rules": [
+    "check_no_scaffold_placeholders",
+    "check_operation_getmodernizedapprecord",
+    "check_operation_listmodernizedapprecords",
+    "check_operation_createmodernizedapprecord",
+    "check_entity_modernizedapprecord",
+    "static_contract_alignment_gate",
+    "runtime_behavioral_equivalence_gate"
+  ],
+  "failed_rules": [],
+  "verified_scenarios": [
+    {
+      "scenario": "get_modernizedapprecord",
+      "expected": "FIND_MODERNIZEDAPPRECORD: Retrieve ModernizedAppRecord details by code",
+      "actual": "/api/modernizedapp_records/{code} (GET)",
+      "status": "MATCH"
+    },
+    {
+      "scenario": "list_modernizedapp_records",
+      "expected": "LIST_MODERNIZEDAPP_RECORDS: List all ModernizedAppRecord records",
+      "actual": "/api/modernizedapp_records (GET)",
+      "status": "MATCH"
+    },
+    {
+      "scenario": "create_modernizedapprecord",
+      "expected": "CREATE_MODERNIZEDAPPRECORD: Create a new ModernizedAppRecord record",
+      "actual": "/api/modernizedapp_records (POST)",
+      "status": "MATCH"
+    }
+  ],
+  "equivalence_status": "STATICALLY_ALIGNED"
+}

@@ -1,0 +1,8 @@
+graph TD
+  FlaskWSGIApp["FlaskWSGIApp"]
+  InventoryRoutes["InventoryRoutes"]
+  FlaskWSGIApp -->|registers| InventoryRoutes
+  InventoryService["InventoryService"]
+  InventoryRoutes -->|calls| InventoryService
+  ProductRepository["ProductRepository"]
+  InventoryService -->|uses| ProductRepository

@@ -1,0 +1,57 @@
+[
+  {
+    "trace_id": "tr_0001",
+    "source_repo_id": "req-agent5-test-456",
+    "source_path": "BANKMAIN.cbl",
+    "component_id": "file:BANKMAIN.cbl",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/main.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "REPLACED_BY_FRAMEWORK",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/main.py"
+        ],
+        "reason": "Legacy application entrypoint superseded by modern target framework entrypoint and bootstrap configuration"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0002",
+    "source_repo_id": "req-agent5-test-456",
+    "source_path": "",
+    "component_id": "rule:BR_01",
+    "component_type": "BUSINESS_RULE",
+    "original_responsibility": "Calculate interest",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/services.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "MANY_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/services.py"
+        ],
+        "rule_id": "BR_01",
+        "description": "Calculate interest"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  }
+]

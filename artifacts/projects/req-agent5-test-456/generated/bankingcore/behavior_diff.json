@@ -1,0 +1,39 @@
+{
+  "title": "Behavioral Difference and Verification Matrix",
+  "domain": "CUSTOM_DOMAIN",
+  "summary": "6 contracts verified, 0 failures, runtime equivalence UNVERIFIED.",
+  "static_alignment": "PASSED",
+  "runtime_status": "UNVERIFIED",
+  "passed_rules": [
+    "check_no_scaffold_placeholders",
+    "check_business_rules",
+    "check_operation_getbankingcorerecord",
+    "check_operation_listbankingcorerecords",
+    "check_operation_createbankingcorerecord",
+    "check_entity_bankingcorerecord",
+    "static_contract_alignment_gate",
+    "runtime_behavioral_equivalence_gate"
+  ],
+  "failed_rules": [],
+  "verified_scenarios": [
+    {
+      "scenario": "get_bankingcorerecord",
+      "expected": "FIND_BANKINGCORERECORD: Retrieve BankingCoreRecord details by code",
+      "actual": "/api/bankingcore_records/{code} (GET)",
+      "status": "MATCH"
+    },
+    {
+      "scenario": "list_bankingcore_records",
+      "expected": "LIST_BANKINGCORE_RECORDS: List all BankingCoreRecord records",
+      "actual": "/api/bankingcore_records (GET)",
+      "status": "MATCH"
+    },
+    {
+      "scenario": "create_bankingcorerecord",
+      "expected": "CREATE_BANKINGCORERECORD: Create a new BankingCoreRecord record",
+      "actual": "/api/bankingcore_records (POST)",
+      "status": "MATCH"
+    }
+  ],
+  "equivalence_status": "STATICALLY_ALIGNED"
+}

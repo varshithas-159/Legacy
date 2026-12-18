@@ -1,0 +1,53 @@
+[
+  {
+    "trace_id": "tr_0001",
+    "source_repo_id": "test-alias-validation",
+    "source_path": "Main.cbl",
+    "component_id": "file:Main.cbl",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Ktor / Kotlin 1.9",
+    "target_artifacts": [
+      "project_structure.json",
+      "src/main/kotlin/com/example/Application.kt",
+      "database/schema.sql"
+    ],
+    "target_symbols": [
+      "Main"
+    ],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_MANY",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "project_structure.json",
+          "src/main/kotlin/com/example/Application.kt",
+          "database/schema.sql"
+        ],
+        "matched_symbol": "Main"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0002",
+    "source_repo_id": "test-alias-validation",
+    "source_path": "",
+    "component_id": "rule:BR_1",
+    "component_type": "BUSINESS_RULE",
+    "original_responsibility": "Validate account",
+    "target_technology": "Ktor / Kotlin 1.9",
+    "target_artifacts": [],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "NOT_MIGRATED",
+    "migration_status": "UNRESOLVED",
+    "validation_status": "FAILED",
+    "evidence": [],
+    "unresolved_reason": "Business rule 'BR_1' is not traceable to any generated business service or assertion.",
+    "recommended_remediation": "Implement rule 'BR_1' in service layer and add automated test."
+  }
+]

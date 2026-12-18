@@ -1,0 +1,188 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:47:24.189506+00:00",
+  "request_id": "test-universal-asp.net-core",
+  "project_name": "cobolbankapp",
+  "records": [
+    {
+      "trace_id": "tr_001",
+      "legacy_file": "BANKMAIN.cbl",
+      "legacy_element": "4100-DEPOSIT",
+      "agent2_symbol": "symbol_deposit",
+      "business_rule": "BR-DEP-01",
+      "target_file": "app/services/banking_service.py",
+      "target_element": "BankingService.deposit",
+      "preserved": true,
+      "confidence": 95
+    },
+    {
+      "trace_id": "tr_002",
+      "legacy_file": "BANKMAIN.cbl",
+      "legacy_element": "4200-WITHDRAW",
+      "agent2_symbol": "symbol_withdraw",
+      "business_rule": "BR-WDL-01",
+      "target_file": "app/services/banking_service.py",
+      "target_element": "BankingService.withdraw",
+      "preserved": true,
+      "confidence": 95
+    },
+    {
+      "trace_id": "tr_003",
+      "legacy_file": "BANKMAIN.cbl",
+      "legacy_element": "4300-TRANSFER",
+      "agent2_symbol": "symbol_transfer",
+      "business_rule": "BR-XFR-01",
+      "target_file": "app/services/banking_service.py",
+      "target_element": "BankingService.transfer",
+      "preserved": true,
+      "confidence": 95
+    },
+    {
+      "trace_id": "tr_004",
+      "legacy_file": "BANKMAIN.cbl",
+      "legacy_element": "4400-BATCH-FEES",
+      "agent2_symbol": "symbol_batch_fees",
+      "business_rule": "BR-FEE-01",
+      "target_file": "app/services/banking_service.py",
+      "target_element": "BankingService.run_monthly_fees",
+      "preserved": true,
+      "confidence": 95
+    },
+    {
+      "trace_id": "tr_005",
+      "legacy_file": "BANKMAIN.cbl",
+      "legacy_element": "CUST-REC",
+      "agent2_symbol": "symbol_cust_rec",
+      "business_rule": "DATA-CIF-01",
+      "target_file": "app/models/domain.py",
+      "target_element": "Customer",
+      "preserved": true,
+      "confidence": 95
+    },
+    {
+      "trace_id": "tr_006",
+      "legacy_file": "BANKMAIN.cbl",
+      "legacy_element": "ACCT-REC",
+      "agent2_symbol": "symbol_acct_rec",
+      "business_rule": "DATA-ACCT-01",
+      "target_file": "app/models/domain.py",
+      "target_element": "Account",
+      "preserved": true,
+      "confidence": 95
+    },
+    {
+      "trace_id": "tr_007",
+      "legacy_file": "BANKMAIN.cbl",
+      "legacy_element": "TXN-REC",
+      "agent2_symbol": "symbol_txn_rec",
+      "business_rule": "DATA-TXN-01",
+      "target_file": "app/models/domain.py",
+      "target_element": "Transaction",
+      "preserved": true,
+      "confidence": 95
+    },
+    {
+      "trace_id": "tr_008",
+      "legacy_file": "SEEDDATA.cbl",
+      "legacy_element": "0000-MAIN",
+      "agent2_symbol": "symbol_seeder",
+      "business_rule": "SEED-01",
+      "target_file": "app/repositories/repository.py",
+      "target_element": "DataSeeder.seed_initial_data",
+      "preserved": true,
+      "confidence": 90
+    }
+  ],
+  "mappings": [
+    {
+      "trace_id": "tr_001",
+      "legacy_file": "BANKMAIN.cbl",
+      "legacy_element": "4100-DEPOSIT",
+      "agent2_symbol": "symbol_deposit",
+      "business_rule": "BR-DEP-01",
+      "target_file": "app/services/banking_service.py",
+      "target_element": "BankingService.deposit",
+      "preserved": true,
+      "confidence": 95
+    },
+    {
+      "trace_id": "tr_002",
+      "legacy_file": "BANKMAIN.cbl",
+      "legacy_element": "4200-WITHDRAW",
+      "agent2_symbol": "symbol_withdraw",
+      "business_rule": "BR-WDL-01",
+      "target_file": "app/services/banking_service.py",
+      "target_element": "BankingService.withdraw",
+      "preserved": true,
+      "confidence": 95
+    },
+    {
+      "trace_id": "tr_003",
+      "legacy_file": "BANKMAIN.cbl",
+      "legacy_element": "4300-TRANSFER",
+      "agent2_symbol": "symbol_transfer",
+      "business_rule": "BR-XFR-01",
+      "target_file": "app/services/banking_service.py",
+      "target_element": "BankingService.transfer",
+      "preserved": true,
+      "confidence": 95
+    },
+    {
+      "trace_id": "tr_004",
+      "legacy_file": "BANKMAIN.cbl",
+      "legacy_element": "4400-BATCH-FEES",
+      "agent2_symbol": "symbol_batch_fees",
+      "business_rule": "BR-FEE-01",
+      "target_file": "app/services/banking_service.py",
+      "target_element": "BankingService.run_monthly_fees",
+      "preserved": true,
+      "confidence": 95
+    },
+    {
+      "trace_id": "tr_005",
+      "legacy_file": "BANKMAIN.cbl",
+      "legacy_element": "CUST-REC",
+      "agent2_symbol": "symbol_cust_rec",
+      "business_rule": "DATA-CIF-01",
+      "target_file": "app/models/domain.py",
+      "target_element": "Customer",
+      "preserved": true,
+      "confidence": 95
+    },
+    {
+      "trace_id": "tr_006",
+      "legacy_file": "BANKMAIN.cbl",
+      "legacy_element": "ACCT-REC",
+      "agent2_symbol": "symbol_acct_rec",
+      "business_rule": "DATA-ACCT-01",
+      "target_file": "app/models/domain.py",
+      "target_element": "Account",
+      "preserved": true,
+      "confidence": 95
+    },
+    {
+      "trace_id": "tr_007",
+      "legacy_file": "BANKMAIN.cbl",
+      "legacy_element": "TXN-REC",
+      "agent2_symbol": "symbol_txn_rec",
+      "business_rule": "DATA-TXN-01",
+      "target_file": "app/models/domain.py",
+      "target_element": "Transaction",
+      "preserved": true,
+      "confidence": 95
+    },
+    {
+      "trace_id": "tr_008",
+      "legacy_file": "SEEDDATA.cbl",
+      "legacy_element": "0000-MAIN",
+      "agent2_symbol": "symbol_seeder",
+      "business_rule": "SEED-01",
+      "target_file": "app/repositories/repository.py",
+      "target_element": "DataSeeder.seed_initial_data",
+      "preserved": true,
+      "confidence": 90
+    }
+  ],
+  "total_records": 8,
+  "total_mappings": 8
+}

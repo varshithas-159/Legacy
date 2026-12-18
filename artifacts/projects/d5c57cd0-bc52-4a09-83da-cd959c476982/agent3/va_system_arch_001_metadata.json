@@ -1,0 +1,78 @@
+{
+  "artifact_id": "va_system_arch_001",
+  "type": "VisualArtifactType.ARCHITECTURE",
+  "format": "MERMAID",
+  "title": "Legacy software project tmp9e9uqlwd cont \u2014 Current Architecture Overview",
+  "description": "Evidence-based architecture of Legacy software project tmp9e9uqlwd cont showing 0 components, 0 databases, and 0 external systems",
+  "scope": "VisualArtifactScope.SYSTEM",
+  "confidence": 65,
+  "nodes_count": 1,
+  "edges_count": 0,
+  "generated_at": "2026-12-04T08:45:01.639477+00:00",
+  "request_id": "d5c57cd0-bc52-4a09-83da-cd959c476982",
+  "architecture_model": {
+    "project": "Legacy software project tmp9e9uqlwd cont",
+    "components": [],
+    "relationships": [
+      {
+        "source": "main",
+        "target": "print",
+        "relationship_id": "rel_main_print",
+        "type": "calls",
+        "description": "calls",
+        "relationship": "calls",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": "Line 2: call to print",
+        "confidence": 85
+      }
+    ],
+    "external_systems": [],
+    "databases": [],
+    "apis": [],
+    "entrypoints": [],
+    "deployment_components": [],
+    "technology_boundaries": [
+      "Flask",
+      "Python"
+    ],
+    "layers": {},
+    "architectural_risks": [
+      {
+        "risk_id": "risk_001",
+        "category": "ARCHITECTURAL_SMELL",
+        "description": "The system has 1 call graph edges indicating complex inter-component dependencies.",
+        "severity": "LOW",
+        "title": "Architectural Smell: Architectural Smell",
+        "affected_components": [],
+        "classification": "OBSERVED",
+        "evidence": [
+          {
+            "source": "agent2",
+            "reference": "dependency graph",
+            "reason": "Dependency/Architecture smell: The system has 1 call graph edges indicating complex inter-component dependencies."
+          }
+        ],
+        "source_agent": "agent2",
+        "confidence": 85
+      }
+    ],
+    "total_files": 4,
+    "source_files": 2,
+    "estimated_loc": 8,
+    "code_lines": 8,
+    "comment_lines": 0,
+    "blank_lines": 0,
+    "languages": [
+      {
+        "name": "Python",
+        "file_count": 4,
+        "loc": 8,
+        "loc_percentage": 100.0,
+        "file_percentage": 100.0
+      }
+    ],
+    "database_interactions": 0,
+    "confidence": 65
+  }
+}

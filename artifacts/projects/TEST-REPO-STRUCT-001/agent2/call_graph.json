@@ -1,0 +1,58 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:45:21.047069",
+  "request_id": "TEST-REPO-STRUCT-001",
+  "nodes": [
+    {
+      "id": "main",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\sample_repo\\backend/src/main/java/com/example/Application.java"
+    },
+    {
+      "id": "SpringApplication.run",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "format_date",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\sample_repo\\backend/src/main/python/utils.py"
+    },
+    {
+      "id": "strftime",
+      "type": "function",
+      "file": null
+    }
+  ],
+  "edges": [
+    {
+      "caller": "main",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\sample_repo\\backend/src/main/java/com/example/Application.java",
+      "callee": "SpringApplication.run",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 9,
+      "evidence": "Line 9: call to SpringApplication.run()"
+    },
+    {
+      "caller": "format_date",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\sample_repo\\backend/src/main/python/utils.py",
+      "callee": "strftime",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 6,
+      "evidence": "Line 6: call to strftime"
+    }
+  ],
+  "entry_points": [
+    {
+      "caller": "main",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\fixtures\\sample_repo\\backend/src/main/java/com/example/Application.java",
+      "callee": "SpringApplication.run",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 9,
+      "evidence": "Line 9: call to SpringApplication.run()"
+    }
+  ]
+}

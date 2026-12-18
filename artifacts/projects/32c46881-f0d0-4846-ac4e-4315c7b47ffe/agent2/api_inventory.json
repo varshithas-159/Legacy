@@ -1,0 +1,1759 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:12:38.594922",
+  "request_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+  "endpoints": [
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "line_number": 72,
+      "symbol_name": "<endpoint>",
+      "endpoint_type": "SPRING_ENDPOINT",
+      "method": "GET",
+      "path_or_uri": "/owners/new",
+      "evidence": "@GetMapping(\"/owners/new\")",
+      "confidence": 80,
+      "handler_behavior": {
+        "method_name": "initCreationForm",
+        "params": [],
+        "path_variables": [],
+        "return": {
+          "kind": "view",
+          "value": "owners/createOrUpdateOwnerForm"
+        },
+        "returns": [
+          {
+            "kind": "view",
+            "value": "owners/createOrUpdateOwnerForm",
+            "concatenated_id": false
+          }
+        ],
+        "throw": null,
+        "lookup_failure": null,
+        "model_attributes": [],
+        "repositories": [
+          "OwnerRepository"
+        ],
+        "repository_calls": [],
+        "controller_model_loaders": [
+          {
+            "name": "owner",
+            "method_name": "findOwner",
+            "path_variables": [
+              {
+                "name": "ownerId",
+                "param": "ownerId",
+                "type": "Integer",
+                "required": false
+              }
+            ],
+            "repository_calls": [
+              "OwnerRepository.findById"
+            ],
+            "new_when_absent": true,
+            "lookup_failure": {
+              "exception": "IllegalArgumentException",
+              "message": "Owner not found with id: {ownerId}. Please ensure the ID is correct and the owner exists in the database.",
+              "message_parts": [
+                {
+                  "literal": "Owner not found with id: "
+                },
+                {
+                  "variable": "ownerId"
+                },
+                {
+                  "literal": ". Please ensure the ID is correct "
+                },
+                {
+                  "literal": "and the owner exists in the database."
+                }
+              ]
+            },
+            "throw_statements": 0
+          }
+        ],
+        "binding_params": [],
+        "binding_result": false,
+        "flash_attributes": [],
+        "field_errors": [],
+        "response_kind": "html",
+        "page_size": 5,
+        "paginated": false,
+        "redirects": [],
+        "success_redirect": null
+      }
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "line_number": 77,
+      "symbol_name": "<endpoint>",
+      "endpoint_type": "SPRING_ENDPOINT",
+      "method": "POST",
+      "path_or_uri": "/owners/new",
+      "evidence": "@PostMapping(\"/owners/new\")",
+      "confidence": 80,
+      "handler_behavior": {
+        "method_name": "processCreationForm",
+        "params": [],
+        "path_variables": [],
+        "return": {
+          "kind": "view",
+          "value": "owners/createOrUpdateOwnerForm"
+        },
+        "returns": [
+          {
+            "kind": "view",
+            "value": "owners/createOrUpdateOwnerForm",
+            "concatenated_id": false
+          },
+          {
+            "kind": "redirect",
+            "value": "/owners/",
+            "concatenated_id": true
+          }
+        ],
+        "throw": null,
+        "lookup_failure": null,
+        "model_attributes": [],
+        "repositories": [
+          "OwnerRepository"
+        ],
+        "repository_calls": [
+          "OwnerRepository.save"
+        ],
+        "controller_model_loaders": [
+          {
+            "name": "owner",
+            "method_name": "findOwner",
+            "path_variables": [
+              {
+                "name": "ownerId",
+                "param": "ownerId",
+                "type": "Integer",
+                "required": false
+              }
+            ],
+            "repository_calls": [
+              "OwnerRepository.findById"
+            ],
+            "new_when_absent": true,
+            "lookup_failure": {
+              "exception": "IllegalArgumentException",
+              "message": "Owner not found with id: {ownerId}. Please ensure the ID is correct and the owner exists in the database.",
+              "message_parts": [
+                {
+                  "literal": "Owner not found with id: "
+                },
+                {
+                  "variable": "ownerId"
+                },
+                {
+                  "literal": ". Please ensure the ID is correct "
+                },
+                {
+                  "literal": "and the owner exists in the database."
+                }
+              ]
+            },
+            "throw_statements": 0
+          }
+        ],
+        "binding_params": [
+          {
+            "name": "owner",
+            "type": "Owner",
+            "validated": true
+          }
+        ],
+        "binding_result": true,
+        "flash_attributes": [
+          {
+            "name": "error",
+            "value": "There was an error in creating the owner."
+          },
+          {
+            "name": "message",
+            "value": "New Owner Created"
+          }
+        ],
+        "field_errors": [],
+        "response_kind": "html",
+        "page_size": 5,
+        "paginated": false,
+        "redirects": [
+          "/owners/"
+        ],
+        "success_redirect": {
+          "value": "/owners/",
+          "concatenated_id": true
+        }
+      }
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "line_number": 89,
+      "symbol_name": "<endpoint>",
+      "endpoint_type": "SPRING_ENDPOINT",
+      "method": "GET",
+      "path_or_uri": "/owners/find",
+      "evidence": "@GetMapping(\"/owners/find\")",
+      "confidence": 80,
+      "handler_behavior": {
+        "method_name": "initFindForm",
+        "params": [],
+        "path_variables": [],
+        "return": {
+          "kind": "view",
+          "value": "owners/findOwners"
+        },
+        "returns": [
+          {
+            "kind": "view",
+            "value": "owners/findOwners",
+            "concatenated_id": false
+          }
+        ],
+        "throw": null,
+        "lookup_failure": null,
+        "model_attributes": [],
+        "repositories": [
+          "OwnerRepository"
+        ],
+        "repository_calls": [],
+        "controller_model_loaders": [
+          {
+            "name": "owner",
+            "method_name": "findOwner",
+            "path_variables": [
+              {
+                "name": "ownerId",
+                "param": "ownerId",
+                "type": "Integer",
+                "required": false
+              }
+            ],
+            "repository_calls": [
+              "OwnerRepository.findById"
+            ],
+            "new_when_absent": true,
+            "lookup_failure": {
+              "exception": "IllegalArgumentException",
+              "message": "Owner not found with id: {ownerId}. Please ensure the ID is correct and the owner exists in the database.",
+              "message_parts": [
+                {
+                  "literal": "Owner not found with id: "
+                },
+                {
+                  "variable": "ownerId"
+                },
+                {
+                  "literal": ". Please ensure the ID is correct "
+                },
+                {
+                  "literal": "and the owner exists in the database."
+                }
+              ]
+            },
+            "throw_statements": 0
+          }
+        ],
+        "binding_params": [],
+        "binding_result": false,
+        "flash_attributes": [],
+        "field_errors": [],
+        "response_kind": "html",
+        "page_size": 5,
+        "paginated": false,
+        "redirects": [],
+        "success_redirect": null
+      }
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "line_number": 94,
+      "symbol_name": "<endpoint>",
+      "endpoint_type": "SPRING_ENDPOINT",
+      "method": "GET",
+      "path_or_uri": "/owners",
+      "evidence": "@GetMapping(\"/owners\")",
+      "confidence": 80,
+      "handler_behavior": {
+        "method_name": "processFindForm",
+        "params": [
+          {
+            "name": "page",
+            "type": "int",
+            "default": "1"
+          }
+        ],
+        "path_variables": [],
+        "return": {
+          "kind": "view",
+          "value": "owners/findOwners"
+        },
+        "returns": [
+          {
+            "kind": "body",
+            "value": null,
+            "concatenated_id": false
+          },
+          {
+            "kind": "redirect",
+            "value": "/owners",
+            "concatenated_id": false
+          },
+          {
+            "kind": "view",
+            "value": "owners/findOwners",
+            "concatenated_id": false
+          },
+          {
+            "kind": "redirect",
+            "value": "/owners/",
+            "concatenated_id": true
+          },
+          {
+            "kind": "body",
+            "value": null,
+            "concatenated_id": false
+          },
+          {
+            "kind": "view",
+            "value": "owners/ownersList",
+            "concatenated_id": false
+          },
+          {
+            "kind": "body",
+            "value": null,
+            "concatenated_id": false
+          }
+        ],
+        "throw": null,
+        "lookup_failure": null,
+        "model_attributes": [
+          "currentPage",
+          "listOwners",
+          "totalItems",
+          "totalPages"
+        ],
+        "repositories": [
+          "OwnerRepository"
+        ],
+        "repository_calls": [
+          "OwnerRepository.findByLastNameStartingWith"
+        ],
+        "controller_model_loaders": [
+          {
+            "name": "owner",
+            "method_name": "findOwner",
+            "path_variables": [
+              {
+                "name": "ownerId",
+                "param": "ownerId",
+                "type": "Integer",
+                "required": false
+              }
+            ],
+            "repository_calls": [
+              "OwnerRepository.findById"
+            ],
+            "new_when_absent": true,
+            "lookup_failure": {
+              "exception": "IllegalArgumentException",
+              "message": "Owner not found with id: {ownerId}. Please ensure the ID is correct and the owner exists in the database.",
+              "message_parts": [
+                {
+                  "literal": "Owner not found with id: "
+                },
+                {
+                  "variable": "ownerId"
+                },
+                {
+                  "literal": ". Please ensure the ID is correct "
+                },
+                {
+                  "literal": "and the owner exists in the database."
+                }
+              ]
+            },
+            "throw_statements": 0
+          }
+        ],
+        "binding_params": [
+          {
+            "name": "owner",
+            "type": "Owner",
+            "validated": false
+          }
+        ],
+        "binding_result": true,
+        "flash_attributes": [],
+        "field_errors": [
+          {
+            "field": "lastName",
+            "code": "notFound",
+            "message": "not found"
+          }
+        ],
+        "response_kind": "html",
+        "page_size": 5,
+        "paginated": true,
+        "redirects": [
+          "/owners",
+          "/owners/"
+        ],
+        "success_redirect": null
+      }
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "line_number": 148,
+      "symbol_name": "<endpoint>",
+      "endpoint_type": "SPRING_ENDPOINT",
+      "method": "GET",
+      "path_or_uri": "/owners/{ownerId}/edit",
+      "evidence": "@GetMapping(\"/owners/{ownerId}/edit\")",
+      "confidence": 80,
+      "handler_behavior": {
+        "method_name": "initUpdateOwnerForm",
+        "params": [],
+        "path_variables": [],
+        "return": {
+          "kind": "view",
+          "value": "owners/createOrUpdateOwnerForm"
+        },
+        "returns": [
+          {
+            "kind": "view",
+            "value": "owners/createOrUpdateOwnerForm",
+            "concatenated_id": false
+          }
+        ],
+        "throw": null,
+        "lookup_failure": null,
+        "model_attributes": [],
+        "repositories": [
+          "OwnerRepository"
+        ],
+        "repository_calls": [],
+        "controller_model_loaders": [
+          {
+            "name": "owner",
+            "method_name": "findOwner",
+            "path_variables": [
+              {
+                "name": "ownerId",
+                "param": "ownerId",
+                "type": "Integer",
+                "required": false
+              }
+            ],
+            "repository_calls": [
+              "OwnerRepository.findById"
+            ],
+            "new_when_absent": true,
+            "lookup_failure": {
+              "exception": "IllegalArgumentException",
+              "message": "Owner not found with id: {ownerId}. Please ensure the ID is correct and the owner exists in the database.",
+              "message_parts": [
+                {
+                  "literal": "Owner not found with id: "
+                },
+                {
+                  "variable": "ownerId"
+                },
+                {
+                  "literal": ". Please ensure the ID is correct "
+                },
+                {
+                  "literal": "and the owner exists in the database."
+                }
+              ]
+            },
+            "throw_statements": 0
+          }
+        ],
+        "binding_params": [],
+        "binding_result": false,
+        "flash_attributes": [],
+        "field_errors": [],
+        "response_kind": "html",
+        "page_size": 5,
+        "paginated": false,
+        "redirects": [],
+        "success_redirect": null
+      }
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "line_number": 153,
+      "symbol_name": "<endpoint>",
+      "endpoint_type": "SPRING_ENDPOINT",
+      "method": "POST",
+      "path_or_uri": "/owners/{ownerId}/edit",
+      "evidence": "@PostMapping(\"/owners/{ownerId}/edit\")",
+      "confidence": 80,
+      "handler_behavior": {
+        "method_name": "processUpdateOwnerForm",
+        "params": [],
+        "path_variables": [
+          {
+            "name": "ownerId",
+            "param": "ownerId",
+            "type": "int",
+            "required": true
+          }
+        ],
+        "return": {
+          "kind": "view",
+          "value": "owners/createOrUpdateOwnerForm"
+        },
+        "returns": [
+          {
+            "kind": "view",
+            "value": "owners/createOrUpdateOwnerForm",
+            "concatenated_id": false
+          },
+          {
+            "kind": "redirect",
+            "value": "/owners/{ownerId}/edit",
+            "concatenated_id": false
+          },
+          {
+            "kind": "redirect",
+            "value": "/owners/{ownerId}",
+            "concatenated_id": false
+          }
+        ],
+        "throw": null,
+        "lookup_failure": null,
+        "model_attributes": [],
+        "repositories": [
+          "OwnerRepository"
+        ],
+        "repository_calls": [
+          "OwnerRepository.save"
+        ],
+        "controller_model_loaders": [
+          {
+            "name": "owner",
+            "method_name": "findOwner",
+            "path_variables": [
+              {
+                "name": "ownerId",
+                "param": "ownerId",
+                "type": "Integer",
+                "required": false
+              }
+            ],
+            "repository_calls": [
+              "OwnerRepository.findById"
+            ],
+            "new_when_absent": true,
+            "lookup_failure": {
+              "exception": "IllegalArgumentException",
+              "message": "Owner not found with id: {ownerId}. Please ensure the ID is correct and the owner exists in the database.",
+              "message_parts": [
+                {
+                  "literal": "Owner not found with id: "
+                },
+                {
+                  "variable": "ownerId"
+                },
+                {
+                  "literal": ". Please ensure the ID is correct "
+                },
+                {
+                  "literal": "and the owner exists in the database."
+                }
+              ]
+            },
+            "throw_statements": 0
+          }
+        ],
+        "binding_params": [
+          {
+            "name": "owner",
+            "type": "Owner",
+            "validated": true
+          }
+        ],
+        "binding_result": true,
+        "flash_attributes": [
+          {
+            "name": "error",
+            "value": "There was an error in updating the owner."
+          },
+          {
+            "name": "error",
+            "value": "Owner ID mismatch. Please try again."
+          },
+          {
+            "name": "message",
+            "value": "Owner Values Updated"
+          }
+        ],
+        "field_errors": [
+          {
+            "field": "id",
+            "code": "mismatch",
+            "message": "The owner ID in the form does not match the URL."
+          }
+        ],
+        "response_kind": "html",
+        "page_size": 5,
+        "paginated": false,
+        "redirects": [
+          "/owners/{ownerId}",
+          "/owners/{ownerId}/edit"
+        ],
+        "success_redirect": {
+          "value": "/owners/{ownerId}",
+          "concatenated_id": false
+        }
+      }
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "line_number": 178,
+      "symbol_name": "<endpoint>",
+      "endpoint_type": "SPRING_ENDPOINT",
+      "method": "GET",
+      "path_or_uri": "/owners/{ownerId}",
+      "evidence": "@GetMapping(\"/owners/{ownerId}\")",
+      "confidence": 80,
+      "handler_behavior": {
+        "method_name": "showOwner",
+        "params": [],
+        "path_variables": [
+          {
+            "name": "ownerId",
+            "param": "ownerId",
+            "type": "int",
+            "required": true
+          }
+        ],
+        "return": {
+          "kind": "view",
+          "value": "owners/ownerDetails"
+        },
+        "returns": [
+          {
+            "kind": "view",
+            "value": "owners/ownerDetails",
+            "concatenated_id": false
+          },
+          {
+            "kind": "body",
+            "value": null,
+            "concatenated_id": false
+          }
+        ],
+        "throw": null,
+        "lookup_failure": {
+          "exception": "IllegalArgumentException",
+          "message": "Owner not found with id: {ownerId}. Please ensure the ID is correct ",
+          "message_parts": [
+            {
+              "literal": "Owner not found with id: "
+            },
+            {
+              "variable": "ownerId"
+            },
+            {
+              "literal": ". Please ensure the ID is correct "
+            }
+          ]
+        },
+        "model_attributes": [
+          "owner"
+        ],
+        "repositories": [
+          "OwnerRepository"
+        ],
+        "repository_calls": [
+          "OwnerRepository.findById"
+        ],
+        "controller_model_loaders": [
+          {
+            "name": "owner",
+            "method_name": "findOwner",
+            "path_variables": [
+              {
+                "name": "ownerId",
+                "param": "ownerId",
+                "type": "Integer",
+                "required": false
+              }
+            ],
+            "repository_calls": [
+              "OwnerRepository.findById"
+            ],
+            "new_when_absent": true,
+            "lookup_failure": {
+              "exception": "IllegalArgumentException",
+              "message": "Owner not found with id: {ownerId}. Please ensure the ID is correct and the owner exists in the database.",
+              "message_parts": [
+                {
+                  "literal": "Owner not found with id: "
+                },
+                {
+                  "variable": "ownerId"
+                },
+                {
+                  "literal": ". Please ensure the ID is correct "
+                },
+                {
+                  "literal": "and the owner exists in the database."
+                }
+              ]
+            },
+            "throw_statements": 0
+          }
+        ],
+        "binding_params": [],
+        "binding_result": false,
+        "flash_attributes": [],
+        "field_errors": [],
+        "response_kind": "html",
+        "page_size": 5,
+        "paginated": false,
+        "redirects": [],
+        "success_redirect": null
+      }
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "line_number": 100,
+      "symbol_name": "<endpoint>",
+      "endpoint_type": "SPRING_ENDPOINT",
+      "method": "GET",
+      "path_or_uri": "/owners/{ownerId}/pets/new",
+      "evidence": "@GetMapping(\"/pets/new\")",
+      "confidence": 80,
+      "handler_behavior": {
+        "method_name": "initCreationForm",
+        "params": [],
+        "path_variables": [],
+        "return": {
+          "kind": "view",
+          "value": "pets/createOrUpdatePetForm"
+        },
+        "returns": [
+          {
+            "kind": "view",
+            "value": "pets/createOrUpdatePetForm",
+            "concatenated_id": false
+          }
+        ],
+        "throw": null,
+        "lookup_failure": null,
+        "model_attributes": [],
+        "repositories": [
+          "OwnerRepository",
+          "PetTypeRepository"
+        ],
+        "repository_calls": [],
+        "controller_model_loaders": [
+          {
+            "name": "types",
+            "method_name": "populatePetTypes",
+            "path_variables": [],
+            "repository_calls": [
+              "PetTypeRepository.findPetTypes"
+            ],
+            "new_when_absent": false,
+            "lookup_failure": null,
+            "throw_statements": 0
+          },
+          {
+            "name": "owner",
+            "method_name": "findOwner",
+            "path_variables": [
+              {
+                "name": "ownerId",
+                "param": "ownerId",
+                "type": "int",
+                "required": true
+              }
+            ],
+            "repository_calls": [
+              "OwnerRepository.findById"
+            ],
+            "new_when_absent": false,
+            "lookup_failure": {
+              "exception": "IllegalArgumentException",
+              "message": "Owner not found with id: {ownerId}. Please ensure the ID is correct ",
+              "message_parts": [
+                {
+                  "literal": "Owner not found with id: "
+                },
+                {
+                  "variable": "ownerId"
+                },
+                {
+                  "literal": ". Please ensure the ID is correct "
+                }
+              ]
+            },
+            "throw_statements": 0
+          },
+          {
+            "name": "pet",
+            "method_name": "findPet",
+            "path_variables": [
+              {
+                "name": "ownerId",
+                "param": "ownerId",
+                "type": "int",
+                "required": true
+              },
+              {
+                "name": "petId",
+                "param": "petId",
+                "type": "Integer",
+                "required": false
+              }
+            ],
+            "repository_calls": [
+              "OwnerRepository.findById"
+            ],
+            "new_when_absent": false,
+            "lookup_failure": {
+              "exception": "IllegalArgumentException",
+              "message": "Owner not found with id: {ownerId}. Please ensure the ID is correct ",
+              "message_parts": [
+                {
+                  "literal": "Owner not found with id: "
+                },
+                {
+                  "variable": "ownerId"
+                },
+                {
+                  "literal": ". Please ensure the ID is correct "
+                }
+              ]
+            },
+            "throw_statements": 0
+          }
+        ],
+        "binding_params": [
+          {
+            "name": "owner",
+            "type": "Owner",
+            "validated": false
+          }
+        ],
+        "binding_result": false,
+        "flash_attributes": [],
+        "field_errors": [],
+        "response_kind": "html",
+        "page_size": null,
+        "paginated": false,
+        "redirects": [],
+        "success_redirect": null
+      }
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "line_number": 107,
+      "symbol_name": "<endpoint>",
+      "endpoint_type": "SPRING_ENDPOINT",
+      "method": "POST",
+      "path_or_uri": "/owners/{ownerId}/pets/new",
+      "evidence": "@PostMapping(\"/pets/new\")",
+      "confidence": 80,
+      "handler_behavior": {
+        "method_name": "processCreationForm",
+        "params": [],
+        "path_variables": [],
+        "return": {
+          "kind": "view",
+          "value": "pets/createOrUpdatePetForm"
+        },
+        "returns": [
+          {
+            "kind": "view",
+            "value": "pets/createOrUpdatePetForm",
+            "concatenated_id": false
+          },
+          {
+            "kind": "view",
+            "value": "pets/createOrUpdatePetForm",
+            "concatenated_id": false
+          },
+          {
+            "kind": "redirect",
+            "value": "/owners/{ownerId}",
+            "concatenated_id": false
+          },
+          {
+            "kind": "body",
+            "value": null,
+            "concatenated_id": false
+          }
+        ],
+        "throw": null,
+        "lookup_failure": null,
+        "model_attributes": [],
+        "repositories": [
+          "OwnerRepository",
+          "PetTypeRepository"
+        ],
+        "repository_calls": [
+          "OwnerRepository.saveAndFlush"
+        ],
+        "controller_model_loaders": [
+          {
+            "name": "types",
+            "method_name": "populatePetTypes",
+            "path_variables": [],
+            "repository_calls": [
+              "PetTypeRepository.findPetTypes"
+            ],
+            "new_when_absent": false,
+            "lookup_failure": null,
+            "throw_statements": 0
+          },
+          {
+            "name": "owner",
+            "method_name": "findOwner",
+            "path_variables": [
+              {
+                "name": "ownerId",
+                "param": "ownerId",
+                "type": "int",
+                "required": true
+              }
+            ],
+            "repository_calls": [
+              "OwnerRepository.findById"
+            ],
+            "new_when_absent": false,
+            "lookup_failure": {
+              "exception": "IllegalArgumentException",
+              "message": "Owner not found with id: {ownerId}. Please ensure the ID is correct ",
+              "message_parts": [
+                {
+                  "literal": "Owner not found with id: "
+                },
+                {
+                  "variable": "ownerId"
+                },
+                {
+                  "literal": ". Please ensure the ID is correct "
+                }
+              ]
+            },
+            "throw_statements": 0
+          },
+          {
+            "name": "pet",
+            "method_name": "findPet",
+            "path_variables": [
+              {
+                "name": "ownerId",
+                "param": "ownerId",
+                "type": "int",
+                "required": true
+              },
+              {
+                "name": "petId",
+                "param": "petId",
+                "type": "Integer",
+                "required": false
+              }
+            ],
+            "repository_calls": [
+              "OwnerRepository.findById"
+            ],
+            "new_when_absent": false,
+            "lookup_failure": {
+              "exception": "IllegalArgumentException",
+              "message": "Owner not found with id: {ownerId}. Please ensure the ID is correct ",
+              "message_parts": [
+                {
+                  "literal": "Owner not found with id: "
+                },
+                {
+                  "variable": "ownerId"
+                },
+                {
+                  "literal": ". Please ensure the ID is correct "
+                }
+              ]
+            },
+            "throw_statements": 0
+          }
+        ],
+        "binding_params": [
+          {
+            "name": "owner",
+            "type": "Owner",
+            "validated": false
+          },
+          {
+            "name": "pet",
+            "type": "Pet",
+            "validated": true
+          }
+        ],
+        "binding_result": true,
+        "flash_attributes": [
+          {
+            "name": "message",
+            "value": "New Pet has been Added"
+          }
+        ],
+        "field_errors": [
+          {
+            "field": "name",
+            "code": "duplicate",
+            "message": "already exists"
+          },
+          {
+            "field": "name",
+            "code": "duplicate",
+            "message": "already exists"
+          }
+        ],
+        "response_kind": "html",
+        "page_size": null,
+        "paginated": false,
+        "redirects": [
+          "/owners/{ownerId}"
+        ],
+        "success_redirect": {
+          "value": "/owners/{ownerId}",
+          "concatenated_id": false
+        }
+      }
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "line_number": 139,
+      "symbol_name": "<endpoint>",
+      "endpoint_type": "SPRING_ENDPOINT",
+      "method": "GET",
+      "path_or_uri": "/owners/{ownerId}/pets/{petId}/edit",
+      "evidence": "@GetMapping(\"/pets/{petId}/edit\")",
+      "confidence": 80,
+      "handler_behavior": {
+        "method_name": "initUpdateForm",
+        "params": [],
+        "path_variables": [],
+        "return": {
+          "kind": "view",
+          "value": "pets/createOrUpdatePetForm"
+        },
+        "returns": [
+          {
+            "kind": "view",
+            "value": "pets/createOrUpdatePetForm",
+            "concatenated_id": false
+          }
+        ],
+        "throw": null,
+        "lookup_failure": null,
+        "model_attributes": [],
+        "repositories": [
+          "OwnerRepository",
+          "PetTypeRepository"
+        ],
+        "repository_calls": [],
+        "controller_model_loaders": [
+          {
+            "name": "types",
+            "method_name": "populatePetTypes",
+            "path_variables": [],
+            "repository_calls": [
+              "PetTypeRepository.findPetTypes"
+            ],
+            "new_when_absent": false,
+            "lookup_failure": null,
+            "throw_statements": 0
+          },
+          {
+            "name": "owner",
+            "method_name": "findOwner",
+            "path_variables": [
+              {
+                "name": "ownerId",
+                "param": "ownerId",
+                "type": "int",
+                "required": true
+              }
+            ],
+            "repository_calls": [
+              "OwnerRepository.findById"
+            ],
+            "new_when_absent": false,
+            "lookup_failure": {
+              "exception": "IllegalArgumentException",
+              "message": "Owner not found with id: {ownerId}. Please ensure the ID is correct ",
+              "message_parts": [
+                {
+                  "literal": "Owner not found with id: "
+                },
+                {
+                  "variable": "ownerId"
+                },
+                {
+                  "literal": ". Please ensure the ID is correct "
+                }
+              ]
+            },
+            "throw_statements": 0
+          },
+          {
+            "name": "pet",
+            "method_name": "findPet",
+            "path_variables": [
+              {
+                "name": "ownerId",
+                "param": "ownerId",
+                "type": "int",
+                "required": true
+              },
+              {
+                "name": "petId",
+                "param": "petId",
+                "type": "Integer",
+                "required": false
+              }
+            ],
+            "repository_calls": [
+              "OwnerRepository.findById"
+            ],
+            "new_when_absent": false,
+            "lookup_failure": {
+              "exception": "IllegalArgumentException",
+              "message": "Owner not found with id: {ownerId}. Please ensure the ID is correct ",
+              "message_parts": [
+                {
+                  "literal": "Owner not found with id: "
+                },
+                {
+                  "variable": "ownerId"
+                },
+                {
+                  "literal": ". Please ensure the ID is correct "
+                }
+              ]
+            },
+            "throw_statements": 0
+          }
+        ],
+        "binding_params": [],
+        "binding_result": false,
+        "flash_attributes": [],
+        "field_errors": [],
+        "response_kind": "html",
+        "page_size": null,
+        "paginated": false,
+        "redirects": [],
+        "success_redirect": null
+      }
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "line_number": 144,
+      "symbol_name": "<endpoint>",
+      "endpoint_type": "SPRING_ENDPOINT",
+      "method": "POST",
+      "path_or_uri": "/owners/{ownerId}/pets/{petId}/edit",
+      "evidence": "@PostMapping(\"/pets/{petId}/edit\")",
+      "confidence": 80,
+      "handler_behavior": {
+        "method_name": "processUpdateForm",
+        "params": [],
+        "path_variables": [],
+        "return": {
+          "kind": "view",
+          "value": "pets/createOrUpdatePetForm"
+        },
+        "returns": [
+          {
+            "kind": "view",
+            "value": "pets/createOrUpdatePetForm",
+            "concatenated_id": false
+          },
+          {
+            "kind": "view",
+            "value": "pets/createOrUpdatePetForm",
+            "concatenated_id": false
+          },
+          {
+            "kind": "redirect",
+            "value": "/owners/{ownerId}",
+            "concatenated_id": false
+          },
+          {
+            "kind": "body",
+            "value": null,
+            "concatenated_id": false
+          }
+        ],
+        "throw": null,
+        "lookup_failure": null,
+        "model_attributes": [],
+        "repositories": [
+          "OwnerRepository",
+          "PetTypeRepository"
+        ],
+        "repository_calls": [
+          "OwnerRepository.saveAndFlush"
+        ],
+        "controller_model_loaders": [
+          {
+            "name": "types",
+            "method_name": "populatePetTypes",
+            "path_variables": [],
+            "repository_calls": [
+              "PetTypeRepository.findPetTypes"
+            ],
+            "new_when_absent": false,
+            "lookup_failure": null,
+            "throw_statements": 0
+          },
+          {
+            "name": "owner",
+            "method_name": "findOwner",
+            "path_variables": [
+              {
+                "name": "ownerId",
+                "param": "ownerId",
+                "type": "int",
+                "required": true
+              }
+            ],
+            "repository_calls": [
+              "OwnerRepository.findById"
+            ],
+            "new_when_absent": false,
+            "lookup_failure": {
+              "exception": "IllegalArgumentException",
+              "message": "Owner not found with id: {ownerId}. Please ensure the ID is correct ",
+              "message_parts": [
+                {
+                  "literal": "Owner not found with id: "
+                },
+                {
+                  "variable": "ownerId"
+                },
+                {
+                  "literal": ". Please ensure the ID is correct "
+                }
+              ]
+            },
+            "throw_statements": 0
+          },
+          {
+            "name": "pet",
+            "method_name": "findPet",
+            "path_variables": [
+              {
+                "name": "ownerId",
+                "param": "ownerId",
+                "type": "int",
+                "required": true
+              },
+              {
+                "name": "petId",
+                "param": "petId",
+                "type": "Integer",
+                "required": false
+              }
+            ],
+            "repository_calls": [
+              "OwnerRepository.findById"
+            ],
+            "new_when_absent": false,
+            "lookup_failure": {
+              "exception": "IllegalArgumentException",
+              "message": "Owner not found with id: {ownerId}. Please ensure the ID is correct ",
+              "message_parts": [
+                {
+                  "literal": "Owner not found with id: "
+                },
+                {
+                  "variable": "ownerId"
+                },
+                {
+                  "literal": ". Please ensure the ID is correct "
+                }
+              ]
+            },
+            "throw_statements": 0
+          }
+        ],
+        "binding_params": [
+          {
+            "name": "owner",
+            "type": "Owner",
+            "validated": false
+          },
+          {
+            "name": "pet",
+            "type": "Pet",
+            "validated": true
+          }
+        ],
+        "binding_result": true,
+        "flash_attributes": [
+          {
+            "name": "message",
+            "value": "Pet details has been edited"
+          }
+        ],
+        "field_errors": [
+          {
+            "field": "name",
+            "code": "duplicate",
+            "message": "already exists"
+          },
+          {
+            "field": "name",
+            "code": "duplicate",
+            "message": "already exists"
+          }
+        ],
+        "response_kind": "html",
+        "page_size": null,
+        "paginated": false,
+        "redirects": [
+          "/owners/{ownerId}"
+        ],
+        "success_redirect": null
+      }
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+      "line_number": 90,
+      "symbol_name": "<endpoint>",
+      "endpoint_type": "SPRING_ENDPOINT",
+      "method": "GET",
+      "path_or_uri": "/owners/{ownerId}/pets/{petId}/visits/new",
+      "evidence": "@GetMapping(\"/owners/{ownerId}/pets/{petId}/visits/new\")",
+      "confidence": 80,
+      "handler_behavior": {
+        "method_name": "initNewVisitForm",
+        "params": [],
+        "path_variables": [],
+        "return": {
+          "kind": "view",
+          "value": "pets/createOrUpdateVisitForm"
+        },
+        "returns": [
+          {
+            "kind": "view",
+            "value": "pets/createOrUpdateVisitForm",
+            "concatenated_id": false
+          }
+        ],
+        "throw": null,
+        "lookup_failure": null,
+        "model_attributes": [],
+        "repositories": [
+          "OwnerRepository"
+        ],
+        "repository_calls": [],
+        "controller_model_loaders": [
+          {
+            "name": "visit",
+            "method_name": "loadPetWithVisit",
+            "path_variables": [
+              {
+                "name": "ownerId",
+                "param": "ownerId",
+                "type": "int",
+                "required": true
+              },
+              {
+                "name": "petId",
+                "param": "petId",
+                "type": "int",
+                "required": true
+              }
+            ],
+            "repository_calls": [
+              "OwnerRepository.findById"
+            ],
+            "new_when_absent": false,
+            "lookup_failure": {
+              "exception": "IllegalArgumentException",
+              "message": "Owner not found with id: {ownerId}. Please ensure the ID is correct ",
+              "message_parts": [
+                {
+                  "literal": "Owner not found with id: "
+                },
+                {
+                  "variable": "ownerId"
+                },
+                {
+                  "literal": ". Please ensure the ID is correct "
+                }
+              ]
+            },
+            "throw_statements": 1
+          },
+          {
+            "name": "minVisitDate",
+            "method_name": "minVisitDate",
+            "path_variables": [],
+            "repository_calls": [],
+            "new_when_absent": false,
+            "lookup_failure": null,
+            "throw_statements": 0
+          }
+        ],
+        "binding_params": [],
+        "binding_result": false,
+        "flash_attributes": [],
+        "field_errors": [],
+        "response_kind": "html",
+        "page_size": null,
+        "paginated": false,
+        "redirects": [],
+        "success_redirect": null
+      }
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+      "line_number": 97,
+      "symbol_name": "<endpoint>",
+      "endpoint_type": "SPRING_ENDPOINT",
+      "method": "POST",
+      "path_or_uri": "/owners/{ownerId}/pets/{petId}/visits/new",
+      "evidence": "@PostMapping(\"/owners/{ownerId}/pets/{petId}/visits/new\")",
+      "confidence": 80,
+      "handler_behavior": {
+        "method_name": "processNewVisitForm",
+        "params": [],
+        "path_variables": [
+          {
+            "name": "petId",
+            "param": "petId",
+            "type": "int",
+            "required": true
+          }
+        ],
+        "return": {
+          "kind": "view",
+          "value": "pets/createOrUpdateVisitForm"
+        },
+        "returns": [
+          {
+            "kind": "view",
+            "value": "pets/createOrUpdateVisitForm",
+            "concatenated_id": false
+          },
+          {
+            "kind": "redirect",
+            "value": "/owners/{ownerId}",
+            "concatenated_id": false
+          }
+        ],
+        "throw": null,
+        "lookup_failure": null,
+        "model_attributes": [],
+        "repositories": [
+          "OwnerRepository"
+        ],
+        "repository_calls": [
+          "OwnerRepository.save"
+        ],
+        "controller_model_loaders": [
+          {
+            "name": "visit",
+            "method_name": "loadPetWithVisit",
+            "path_variables": [
+              {
+                "name": "ownerId",
+                "param": "ownerId",
+                "type": "int",
+                "required": true
+              },
+              {
+                "name": "petId",
+                "param": "petId",
+                "type": "int",
+                "required": true
+              }
+            ],
+            "repository_calls": [
+              "OwnerRepository.findById"
+            ],
+            "new_when_absent": false,
+            "lookup_failure": {
+              "exception": "IllegalArgumentException",
+              "message": "Owner not found with id: {ownerId}. Please ensure the ID is correct ",
+              "message_parts": [
+                {
+                  "literal": "Owner not found with id: "
+                },
+                {
+                  "variable": "ownerId"
+                },
+                {
+                  "literal": ". Please ensure the ID is correct "
+                }
+              ]
+            },
+            "throw_statements": 1
+          },
+          {
+            "name": "minVisitDate",
+            "method_name": "minVisitDate",
+            "path_variables": [],
+            "repository_calls": [],
+            "new_when_absent": false,
+            "lookup_failure": null,
+            "throw_statements": 0
+          }
+        ],
+        "binding_params": [
+          {
+            "name": "owner",
+            "type": "Owner",
+            "validated": false
+          },
+          {
+            "name": "visit",
+            "type": "Visit",
+            "validated": true
+          }
+        ],
+        "binding_result": true,
+        "flash_attributes": [
+          {
+            "name": "message",
+            "value": "Your visit has been booked"
+          }
+        ],
+        "field_errors": [],
+        "response_kind": "html",
+        "page_size": null,
+        "paginated": false,
+        "redirects": [
+          "/owners/{ownerId}"
+        ],
+        "success_redirect": {
+          "value": "/owners/{ownerId}",
+          "concatenated_id": false
+        }
+      }
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/system/CrashController.java",
+      "line_number": 31,
+      "symbol_name": "<endpoint>",
+      "endpoint_type": "SPRING_ENDPOINT",
+      "method": "GET",
+      "path_or_uri": "/oups",
+      "evidence": "@GetMapping(\"/oups\")",
+      "confidence": 80,
+      "handler_behavior": {
+        "method_name": "triggerException",
+        "params": [],
+        "path_variables": [],
+        "return": {
+          "kind": "throw",
+          "value": "RuntimeException"
+        },
+        "returns": [],
+        "throw": {
+          "exception": "RuntimeException",
+          "message": "Expected: controller used to showcase what happens when an exception is thrown",
+          "message_parts": [
+            {
+              "literal": "Expected: controller used to showcase what "
+            },
+            {
+              "literal": "happens when an exception is thrown"
+            }
+          ]
+        },
+        "lookup_failure": null,
+        "model_attributes": [],
+        "repositories": [],
+        "repository_calls": [],
+        "controller_model_loaders": [],
+        "binding_params": [],
+        "binding_result": false,
+        "flash_attributes": [],
+        "field_errors": [],
+        "response_kind": "body",
+        "page_size": null,
+        "paginated": false,
+        "redirects": [],
+        "success_redirect": null
+      }
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/system/WelcomeController.java",
+      "line_number": 25,
+      "symbol_name": "<endpoint>",
+      "endpoint_type": "SPRING_ENDPOINT",
+      "method": "GET",
+      "path_or_uri": "/",
+      "evidence": "@GetMapping(\"/\")",
+      "confidence": 80,
+      "handler_behavior": {
+        "method_name": "welcome",
+        "params": [],
+        "path_variables": [],
+        "return": {
+          "kind": "view",
+          "value": "welcome"
+        },
+        "returns": [
+          {
+            "kind": "view",
+            "value": "welcome",
+            "concatenated_id": false
+          }
+        ],
+        "throw": null,
+        "lookup_failure": null,
+        "model_attributes": [],
+        "repositories": [],
+        "repository_calls": [],
+        "controller_model_loaders": [],
+        "binding_params": [],
+        "binding_result": false,
+        "flash_attributes": [],
+        "field_errors": [],
+        "response_kind": "html",
+        "page_size": null,
+        "paginated": false,
+        "redirects": [],
+        "success_redirect": null
+      }
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+      "line_number": 45,
+      "symbol_name": "<endpoint>",
+      "endpoint_type": "SPRING_ENDPOINT",
+      "method": "GET",
+      "path_or_uri": "/vets.html",
+      "evidence": "@GetMapping(\"/vets.html\")",
+      "confidence": 80,
+      "handler_behavior": {
+        "method_name": "showVetList",
+        "params": [
+          {
+            "name": "page",
+            "type": "int",
+            "default": "1"
+          }
+        ],
+        "path_variables": [],
+        "return": {
+          "kind": "view",
+          "value": "vets/vetList"
+        },
+        "returns": [
+          {
+            "kind": "redirect",
+            "value": "/vets.html",
+            "concatenated_id": false
+          },
+          {
+            "kind": "body",
+            "value": null,
+            "concatenated_id": false
+          },
+          {
+            "kind": "view",
+            "value": "vets/vetList",
+            "concatenated_id": false
+          },
+          {
+            "kind": "body",
+            "value": null,
+            "concatenated_id": false
+          }
+        ],
+        "throw": null,
+        "lookup_failure": null,
+        "model_attributes": [
+          "currentPage",
+          "listVets",
+          "totalItems",
+          "totalPages"
+        ],
+        "repositories": [
+          "VetRepository"
+        ],
+        "repository_calls": [
+          "VetRepository.findAll"
+        ],
+        "controller_model_loaders": [],
+        "binding_params": [],
+        "binding_result": false,
+        "flash_attributes": [],
+        "field_errors": [],
+        "response_kind": "html",
+        "page_size": 5,
+        "paginated": true,
+        "redirects": [
+          "/vets.html"
+        ],
+        "success_redirect": null
+      }
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+      "line_number": 72,
+      "symbol_name": "<endpoint>",
+      "endpoint_type": "SPRING_ENDPOINT",
+      "method": "GET",
+      "path_or_uri": "/vets",
+      "evidence": "@GetMapping({ \"/vets\" })",
+      "confidence": 80,
+      "handler_behavior": {
+        "method_name": "showResourcesVetList",
+        "params": [],
+        "path_variables": [],
+        "return": {
+          "kind": "body",
+          "value": null
+        },
+        "returns": [
+          {
+            "kind": "body",
+            "value": null,
+            "concatenated_id": false
+          }
+        ],
+        "throw": null,
+        "lookup_failure": null,
+        "model_attributes": [],
+        "repositories": [
+          "VetRepository"
+        ],
+        "repository_calls": [
+          "VetRepository.findAll"
+        ],
+        "controller_model_loaders": [],
+        "binding_params": [],
+        "binding_result": false,
+        "flash_attributes": [],
+        "field_errors": [],
+        "response_kind": "json",
+        "page_size": 5,
+        "paginated": false,
+        "redirects": [],
+        "success_redirect": null
+      }
+    }
+  ],
+  "statistics": {
+    "total_endpoints": 17,
+    "endpoint_types": {
+      "SPRING_ENDPOINT": 17
+    },
+    "external_integrations": 0
+  }
+}

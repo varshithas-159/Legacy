@@ -1,0 +1,221 @@
+{
+  "artifact_id": "va_component_graph_001",
+  "type": "VisualArtifactType.COMPONENT_GRAPH",
+  "format": "MERMAID",
+  "title": "BillingEnterpriseService \u2014 Component Interaction Graph",
+  "description": "Interactions and dependencies between verified application components",
+  "scope": "VisualArtifactScope.APPLICATION",
+  "confidence": 80,
+  "nodes_count": 3,
+  "edges_count": 2,
+  "generated_at": "2026-12-04T08:52:34.752003+00:00",
+  "request_id": "req-metrics-001",
+  "architecture_model": {
+    "project": "BillingEnterpriseService",
+    "components": [
+      {
+        "id": "comp_BillingController",
+        "name": "BillingController",
+        "type": "CONTROLLER",
+        "layer": "Request Routing & Controllers",
+        "technology": "Java",
+        "path": "src/controllers/BillingController.java",
+        "description": "CONTROLLER component",
+        "package": null,
+        "evidence": [
+          "src/controllers/BillingController.java"
+        ],
+        "confidence": 80
+      },
+      {
+        "id": "comp_BillingService",
+        "name": "BillingService",
+        "type": "SERVICE",
+        "layer": "Business Logic & Services",
+        "technology": "Java",
+        "path": "src/services/BillingService.java",
+        "description": "SERVICE component",
+        "package": null,
+        "evidence": [
+          "src/services/BillingService.java"
+        ],
+        "confidence": 80
+      },
+      {
+        "id": "comp_BillingRepository",
+        "name": "BillingRepository",
+        "type": "REPOSITORY",
+        "layer": "Data Access & Persistence",
+        "technology": "Java",
+        "path": "src/repositories/BillingRepository.java",
+        "description": "REPOSITORY component",
+        "package": null,
+        "evidence": [
+          "src/repositories/BillingRepository.java"
+        ],
+        "confidence": 80
+      }
+    ],
+    "relationships": [
+      {
+        "source": "BillingController",
+        "target": "BillingService",
+        "relationship_id": "rel_billingcontroller_billingservice",
+        "type": "depends on",
+        "description": "depends on",
+        "relationship": "depends on",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "dependency_graph[0]"
+        ],
+        "confidence": 85
+      },
+      {
+        "source": "BillingService",
+        "target": "BillingRepository",
+        "relationship_id": "rel_billingservice_billingrepository",
+        "type": "depends on",
+        "description": "depends on",
+        "relationship": "depends on",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "dependency_graph[1]"
+        ],
+        "confidence": 85
+      },
+      {
+        "source": "BillingController",
+        "target": "BillingService",
+        "relationship_id": "rel_billingcontroller_billingservice",
+        "type": "invokes",
+        "description": "invokes",
+        "relationship": "invokes",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "Controller service invocation"
+        ],
+        "confidence": 80
+      },
+      {
+        "source": "BillingService",
+        "target": "BillingRepository",
+        "relationship_id": "rel_billingservice_billingrepository",
+        "type": "uses",
+        "description": "uses",
+        "relationship": "uses",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "Service repository access"
+        ],
+        "confidence": 80
+      },
+      {
+        "source": "BillingRepository",
+        "target": "PostgreSQL Database 15.2",
+        "relationship_id": "rel_billingrepository_postgresql_database_15.2",
+        "type": "queries / persists to",
+        "description": "queries / persists to",
+        "relationship": "queries / persists to",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "Database access: PostgreSQL Database 15.2"
+        ],
+        "confidence": 85
+      }
+    ],
+    "external_systems": [],
+    "databases": [
+      {
+        "id": "db_PostgreSQL",
+        "name": "PostgreSQL Database 15.2",
+        "version": "15.2",
+        "type": "PostgreSQL",
+        "tables": [
+          "ACCOUNTS"
+        ],
+        "evidence": [
+          "Agent 1 database detection: PostgreSQL",
+          "Version: 15.2",
+          "Agent 2 interaction: DB interaction on ACCOUNTS"
+        ],
+        "confidence": 95
+      }
+    ],
+    "apis": [
+      {
+        "path": "/api/v1/bills",
+        "method": "GET",
+        "handler": "BillingController.getBills"
+      },
+      {
+        "path": "/api/v1/bills",
+        "method": "POST",
+        "handler": "BillingController.createBill"
+      }
+    ],
+    "entrypoints": [
+      {
+        "id": "api_API_0",
+        "name": "API_0",
+        "path": "",
+        "type": "API Endpoint",
+        "handler": "BillingController.getBills",
+        "evidence": [
+          "api_inventory[0]"
+        ],
+        "confidence": 85
+      }
+    ],
+    "deployment_components": [],
+    "technology_boundaries": [
+      "Java",
+      "PostgreSQL",
+      "Spring Boot",
+      "XML"
+    ],
+    "layers": {
+      "Request Routing & Controllers": [
+        "BillingController"
+      ],
+      "Business Logic & Services": [
+        "BillingService"
+      ],
+      "Data Access & Persistence": [
+        "BillingRepository"
+      ],
+      "Databases & Storage": [
+        "PostgreSQL Database 15.2"
+      ]
+    },
+    "architectural_risks": [],
+    "total_files": 40,
+    "source_files": 30,
+    "estimated_loc": 4500,
+    "code_lines": 3375,
+    "comment_lines": 675,
+    "blank_lines": 450,
+    "languages": [
+      {
+        "name": "Java",
+        "file_count": 30,
+        "loc": 0,
+        "loc_percentage": null,
+        "file_percentage": null
+      },
+      {
+        "name": "XML",
+        "file_count": 10,
+        "loc": 0,
+        "loc_percentage": null,
+        "file_percentage": null
+      }
+    ],
+    "database_interactions": 1,
+    "confidence": 85
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:52:23.041667",
+  "request_id": "llm-boundary",
+  "interactions": [
+    {
+      "file_path": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_llm_strings_do_not_overwr0\\vuln_repo\\svc\\auth.py",
+      "line_number": 5,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "SQL",
+      "table_name": "users",
+      "evidence": "cursor.execute(f\"SELECT * FROM users WHERE name = '{name}'\")",
+      "confidence": 70
+    },
+    {
+      "file_path": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_llm_strings_do_not_overwr0\\vuln_repo\\svc\\auth.py",
+      "line_number": 5,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "ORM_QUERY",
+      "table_name": "users",
+      "evidence": "cursor.execute(f\"SELECT * FROM users WHERE name = '{name}'\")",
+      "confidence": 70
+    },
+    {
+      "file_path": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_llm_strings_do_not_overwr0\\vuln_repo\\svc\\auth.py",
+      "line_number": 5,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "CURSOR_EXECUTE",
+      "table_name": "users",
+      "evidence": "cursor.execute(f\"SELECT * FROM users WHERE name = '{name}'\")",
+      "confidence": 70
+    }
+  ],
+  "statistics": {
+    "total_interactions": 3,
+    "operation_types": {
+      "SQL": 1,
+      "ORM_QUERY": 1,
+      "CURSOR_EXECUTE": 1
+    },
+    "affected_tables": 1
+  }
+}

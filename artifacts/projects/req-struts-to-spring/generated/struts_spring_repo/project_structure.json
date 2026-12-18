@@ -1,0 +1,35 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:45:17.970217+00:00",
+  "request_id": "req-struts-to-spring",
+  "project_name": "struts_spring_repo",
+  "target_stack": {
+    "backend": "Java/Spring Boot",
+    "database": "PostgreSQL"
+  },
+  "directory_structure": {
+    "root": [
+      "pom.xml",
+      "README.md",
+      ".env.example",
+      ".gitignore"
+    ],
+    "src/main/java": [
+      "LegacyModernizationApplication.java",
+      "controller/",
+      "service/",
+      "entity/",
+      "repository/"
+    ],
+    "src/main/resources": [
+      "application.properties"
+    ],
+    "src/test/java": [
+      "LegacyModernizationApplicationTest.java"
+    ],
+    "database": [
+      "schema.sql"
+    ]
+  },
+  "components": []
+}

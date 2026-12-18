@@ -1,0 +1,99 @@
+{
+  "programming_languages": [
+    {
+      "name": "Python",
+      "file_count": 2,
+      "loc": 13,
+      "loc_percentage": 86.7,
+      "file_percentage": 66.7,
+      "denominator_loc": 15,
+      "denominator_files": 3,
+      "locations": [
+        "src/controllers/user_controller.py",
+        "src/models/user.py"
+      ]
+    }
+  ],
+  "markup_config_languages": [
+    {
+      "name": "Dockerfile",
+      "file_count": 1,
+      "loc": 2,
+      "loc_percentage": 13.3,
+      "file_percentage": 33.3,
+      "denominator_loc": 15,
+      "denominator_files": 3,
+      "locations": [
+        "Dockerfile"
+      ]
+    }
+  ],
+  "styling_languages": [],
+  "data_formats": [],
+  "script_and_query_languages": [],
+  "unclassified_formats": [],
+  "file_inventory": {
+    "dockerfile": 1,
+    "unknown": 1,
+    "python": 2
+  },
+  "languages": [
+    {
+      "name": "Python",
+      "category": "programming",
+      "category_label": "Programming Language",
+      "version": null,
+      "locations": [
+        "src/controllers/user_controller.py",
+        "src/models/user.py"
+      ],
+      "evidence": [
+        {
+          "type": "SOURCE_CODE_STRUCTURE",
+          "location": "src/controllers/user_controller.py",
+          "confidence_contribution": 0.85
+        }
+      ],
+      "file_count": 2,
+      "loc": 13,
+      "loc_percentage": 86.7,
+      "file_percentage": 66.7,
+      "denominator_loc": 15,
+      "denominator_files": 3,
+      "confidence": 85,
+      "confidence_score": 0.85
+    },
+    {
+      "name": "Dockerfile",
+      "category": "build_configuration",
+      "category_label": "Build Configuration",
+      "version": null,
+      "locations": [
+        "Dockerfile"
+      ],
+      "evidence": [
+        {
+          "type": "SOURCE_CODE_STRUCTURE",
+          "location": "Dockerfile",
+          "confidence_contribution": 0.85
+        }
+      ],
+      "file_count": 1,
+      "loc": 2,
+      "loc_percentage": 13.3,
+      "file_percentage": 33.3,
+      "denominator_loc": 15,
+      "denominator_files": 3,
+      "confidence": 85,
+      "confidence_score": 0.85
+    }
+  ],
+  "frameworks": [],
+  "runtimes": [],
+  "build_systems": [],
+  "package_managers": [],
+  "databases": [],
+  "deployment_technologies": [],
+  "infrastructure_technologies": [],
+  "external_integrations": []
+}

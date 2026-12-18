@@ -1,0 +1,24 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:48:47.875336",
+  "request_id": "req_fleet_222",
+  "nodes": [
+    {
+      "id": "FleetService.get_truck",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "Vehicle.update_gps",
+      "type": "function",
+      "file": null
+    }
+  ],
+  "edges": [
+    {
+      "caller": "FleetService.get_truck",
+      "callee": "Vehicle.update_gps"
+    }
+  ],
+  "entry_points": []
+}

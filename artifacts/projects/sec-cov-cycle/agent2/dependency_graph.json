@@ -1,0 +1,48 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:52:23.922831",
+  "request_id": "sec-cov-cycle",
+  "nodes": [
+    {
+      "id": "src_py\\module_a.py",
+      "type": "file"
+    },
+    {
+      "id": "src_py.module_b",
+      "type": "module"
+    },
+    {
+      "id": "src_py\\module_b.py",
+      "type": "file"
+    },
+    {
+      "id": "src_py.module_a",
+      "type": "module"
+    }
+  ],
+  "edges": [
+    {
+      "source_file": "src_py\\module_a.py",
+      "source_type": "file",
+      "target": "src_py.module_b",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 1: import src_py.module_b",
+      "confidence": 90
+    },
+    {
+      "source_file": "src_py\\module_b.py",
+      "source_type": "file",
+      "target": "src_py.module_a",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 1: import src_py.module_a",
+      "confidence": 90
+    }
+  ],
+  "statistics": {
+    "total_nodes": 2,
+    "total_edges": 2,
+    "external_dependencies": 2
+  }
+}

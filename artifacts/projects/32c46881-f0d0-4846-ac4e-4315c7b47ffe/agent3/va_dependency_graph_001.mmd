@@ -1,0 +1,34 @@
+graph TD
+  toString["toString"]
+  this_getName["this.getName"]
+  toString -->|calls| this_getName
+  addPet["addPet"]
+  existingPet_isNew["existingPet.isNew"]
+  addPet -->|calls| existingPet_isNew
+  pet_isNew["pet.isNew"]
+  addPet -->|calls| pet_isNew
+  Objects_equals["Objects.equals"]
+  addPet -->|calls| Objects_equals
+  existingPet_getId["existingPet.getId"]
+  addPet -->|calls| existingPet_getId
+  pet_getId["pet.getId"]
+  addPet -->|calls| pet_getId
+  getPet["getPet"]
+  pet_getName["pet.getName"]
+  getPet -->|calls| pet_getName
+  compName_equalsIgnoreCase["compName.equalsIgnoreCase"]
+  getPet -->|calls| compName_equalsIgnoreCase
+  getPet -->|calls| pet_isNew
+  this_getId["this.getId"]
+  toString -->|calls| this_getId
+  this_isNew["this.isNew"]
+  toString -->|calls| this_isNew
+  this_getLastName["this.getLastName"]
+  toString -->|calls| this_getLastName
+  this_getFirstName["this.getFirstName"]
+  toString -->|calls| this_getFirstName
+  addVisit["addVisit"]
+  Assert_notNull["Assert.notNull"]
+  addVisit -->|calls| Assert_notNull
+  pet_addVisit["pet.addVisit"]
+  addVisit -->|calls| pet_addVisit

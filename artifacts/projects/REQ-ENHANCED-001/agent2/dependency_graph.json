@@ -1,0 +1,57 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:52:05.021940",
+  "request_id": "REQ-ENHANCED-001",
+  "nodes": [
+    {
+      "id": "OrderProcessingService.java",
+      "type": "file"
+    },
+    {
+      "id": "java.sql.Connection",
+      "type": "module"
+    },
+    {
+      "id": "java.sql.PreparedStatement",
+      "type": "module"
+    },
+    {
+      "id": "java.sql.ResultSet",
+      "type": "module"
+    }
+  ],
+  "edges": [
+    {
+      "source_file": "OrderProcessingService.java",
+      "source_type": "file",
+      "target": "java.sql.Connection",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 2: import java.sql.Connection",
+      "confidence": 90
+    },
+    {
+      "source_file": "OrderProcessingService.java",
+      "source_type": "file",
+      "target": "java.sql.PreparedStatement",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 3: import java.sql.PreparedStatement",
+      "confidence": 90
+    },
+    {
+      "source_file": "OrderProcessingService.java",
+      "source_type": "file",
+      "target": "java.sql.ResultSet",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 4: import java.sql.ResultSet",
+      "confidence": 90
+    }
+  ],
+  "statistics": {
+    "total_nodes": 1,
+    "total_edges": 3,
+    "external_dependencies": 3
+  }
+}

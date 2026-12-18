@@ -1,0 +1,1752 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:12:38.590430",
+  "request_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+  "nodes": [
+    {
+      "id": "toString",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/Owner.java"
+    },
+    {
+      "id": "this.getName",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "addPet",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/Owner.java"
+    },
+    {
+      "id": "existingPet.isNew",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "pet.isNew",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "Objects.equals",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "existingPet.getId",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "pet.getId",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "getPet",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/Owner.java"
+    },
+    {
+      "id": "pet.getName",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "compName.equalsIgnoreCase",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "this.getId",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "this.isNew",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "this.getLastName",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "this.getFirstName",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "addVisit",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/Owner.java"
+    },
+    {
+      "id": "Assert.notNull",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "pet.addVisit",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "setAllowedFields",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/VisitController.java"
+    },
+    {
+      "id": "dataBinder.setDisallowedFields",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "owners.findById",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "processCreationForm",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java"
+    },
+    {
+      "id": "result.hasErrors",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "redirectAttributes.addFlashAttribute",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "owners.save",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "owner.getId",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "initFindForm",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java"
+    },
+    {
+      "id": "owner.getLastName",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "lastName.strip",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "Math.max",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "ownersResults.getTotalPages",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "redirectAttributes.addAttribute",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "lastName.isEmpty",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "ownersResults.isEmpty",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "result.rejectValue",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "ownersResults.getTotalElements",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "ownersResults.iterator",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "addPaginationModel",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/vet/VetController.java"
+    },
+    {
+      "id": "paginated.getContent",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "model.addAttribute",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "paginated.getTotalPages",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "paginated.getTotalElements",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "PageRequest.of",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "owners.findByLastNameStartingWith",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "initUpdateOwnerForm",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java"
+    },
+    {
+      "id": "owner.setId",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "optionalOwner.orElseThrow",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "mav.addObject",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "PetController",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java"
+    },
+    {
+      "id": "types.findPetTypes",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "owner.getPet",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "initOwnerBinder",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java"
+    },
+    {
+      "id": "initPetBinder",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java"
+    },
+    {
+      "id": "dataBinder.setValidator",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "initCreationForm",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java"
+    },
+    {
+      "id": "owner.addPet",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "StringUtils.hasText",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "LocalDate.now",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "pet.getBirthDate",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "owners.saveAndFlush",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "processUpdateForm",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java"
+    },
+    {
+      "id": "updatePetDetails",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java"
+    },
+    {
+      "id": "Assert.state",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "existingPet.setName",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "existingPet.setBirthDate",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "existingPet.setType",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "pet.getType",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "isDuplicatePetNameViolation",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java"
+    },
+    {
+      "id": "ex.getMessage",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "message.toLowerCase",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "Visit",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/Visit.java"
+    },
+    {
+      "id": "model.put",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "minVisitDate",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/VisitController.java"
+    },
+    {
+      "id": "processNewVisitForm",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/VisitController.java"
+    },
+    {
+      "id": "visit.getDate",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "owner.addVisit",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "VetController",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/vet/VetController.java"
+    },
+    {
+      "id": "vetRepository.findAll",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "showResourcesVetList",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/vet/VetController.java"
+    },
+    {
+      "id": "vets.getVetList",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "hideMessages",
+      "type": "function",
+      "file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\templates/owners/ownerDetails.html"
+    },
+    {
+      "id": "document.getElementById",
+      "type": "function",
+      "file": null
+    }
+  ],
+  "edges": [
+    {
+      "caller": "toString",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java",
+      "callee": "this.getName",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 47,
+      "evidence": "Line 47: call to this.getName()"
+    },
+    {
+      "caller": "addPet",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+      "callee": "existingPet.isNew",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 108,
+      "evidence": "Line 108: call to existingPet.isNew()"
+    },
+    {
+      "caller": "addPet",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+      "callee": "pet.isNew",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 108,
+      "evidence": "Line 108: call to pet.isNew()"
+    },
+    {
+      "caller": "addPet",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+      "callee": "Objects.equals",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 108,
+      "evidence": "Line 108: call to Objects.equals()"
+    },
+    {
+      "caller": "addPet",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+      "callee": "existingPet.getId",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 108,
+      "evidence": "Line 108: call to existingPet.getId()"
+    },
+    {
+      "caller": "addPet",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+      "callee": "pet.getId",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 108,
+      "evidence": "Line 108: call to pet.getId()"
+    },
+    {
+      "caller": "addPet",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+      "callee": "pet.isNew",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 131,
+      "evidence": "Line 131: call to pet.isNew()"
+    },
+    {
+      "caller": "addPet",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+      "callee": "pet.getId",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 132,
+      "evidence": "Line 132: call to pet.getId()"
+    },
+    {
+      "caller": "addPet",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+      "callee": "Objects.equals",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 133,
+      "evidence": "Line 133: call to Objects.equals()"
+    },
+    {
+      "caller": "getPet",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+      "callee": "pet.getName",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 149,
+      "evidence": "Line 149: call to pet.getName()"
+    },
+    {
+      "caller": "getPet",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+      "callee": "compName.equalsIgnoreCase",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 150,
+      "evidence": "Line 150: call to compName.equalsIgnoreCase()"
+    },
+    {
+      "caller": "getPet",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+      "callee": "pet.isNew",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 151,
+      "evidence": "Line 151: call to pet.isNew()"
+    },
+    {
+      "caller": "toString",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+      "callee": "this.getId",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 161,
+      "evidence": "Line 161: call to this.getId()"
+    },
+    {
+      "caller": "toString",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+      "callee": "this.isNew",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 162,
+      "evidence": "Line 162: call to this.isNew()"
+    },
+    {
+      "caller": "toString",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+      "callee": "this.getLastName",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 163,
+      "evidence": "Line 163: call to this.getLastName()"
+    },
+    {
+      "caller": "toString",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+      "callee": "this.getFirstName",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 164,
+      "evidence": "Line 164: call to this.getFirstName()"
+    },
+    {
+      "caller": "addVisit",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+      "callee": "Assert.notNull",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 178,
+      "evidence": "Line 178: call to Assert.notNull()"
+    },
+    {
+      "caller": "addVisit",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+      "callee": "Assert.notNull",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 179,
+      "evidence": "Line 179: call to Assert.notNull()"
+    },
+    {
+      "caller": "addVisit",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+      "callee": "Assert.notNull",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 183,
+      "evidence": "Line 183: call to Assert.notNull()"
+    },
+    {
+      "caller": "addVisit",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+      "callee": "pet.addVisit",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 185,
+      "evidence": "Line 185: call to pet.addVisit()"
+    },
+    {
+      "caller": "setAllowedFields",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "callee": "dataBinder.setDisallowedFields",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 61,
+      "evidence": "Line 61: call to dataBinder.setDisallowedFields()"
+    },
+    {
+      "caller": "setAllowedFields",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "callee": "owners.findById",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 67,
+      "evidence": "Line 67: call to owners.findById()"
+    },
+    {
+      "caller": "processCreationForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "callee": "result.hasErrors",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 79,
+      "evidence": "Line 79: call to result.hasErrors()"
+    },
+    {
+      "caller": "processCreationForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "callee": "redirectAttributes.addFlashAttribute",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 80,
+      "evidence": "Line 80: call to redirectAttributes.addFlashAttribute()"
+    },
+    {
+      "caller": "processCreationForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "callee": "owners.save",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 84,
+      "evidence": "Line 84: call to owners.save()"
+    },
+    {
+      "caller": "processCreationForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "callee": "redirectAttributes.addFlashAttribute",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 85,
+      "evidence": "Line 85: call to redirectAttributes.addFlashAttribute()"
+    },
+    {
+      "caller": "processCreationForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "callee": "owner.getId",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 86,
+      "evidence": "Line 86: call to owner.getId()"
+    },
+    {
+      "caller": "initFindForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "callee": "owner.getLastName",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 98,
+      "evidence": "Line 98: call to owner.getLastName()"
+    },
+    {
+      "caller": "initFindForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "callee": "lastName.strip",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 103,
+      "evidence": "Line 103: call to lastName.strip()"
+    },
+    {
+      "caller": "initFindForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "callee": "Math.max",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 108,
+      "evidence": "Line 108: call to Math.max()"
+    },
+    {
+      "caller": "initFindForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "callee": "ownersResults.getTotalPages",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 108,
+      "evidence": "Line 108: call to ownersResults.getTotalPages()"
+    },
+    {
+      "caller": "initFindForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "callee": "redirectAttributes.addAttribute",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 109,
+      "evidence": "Line 109: call to redirectAttributes.addAttribute()"
+    },
+    {
+      "caller": "initFindForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "callee": "lastName.isEmpty",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 110,
+      "evidence": "Line 110: call to lastName.isEmpty()"
+    },
+    {
+      "caller": "initFindForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "callee": "redirectAttributes.addAttribute",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 111,
+      "evidence": "Line 111: call to redirectAttributes.addAttribute()"
+    },
+    {
+      "caller": "initFindForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "callee": "ownersResults.isEmpty",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 116,
+      "evidence": "Line 116: call to ownersResults.isEmpty()"
+    },
+    {
+      "caller": "initFindForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "callee": "result.rejectValue",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 118,
+      "evidence": "Line 118: call to result.rejectValue()"
+    },
+    {
+      "caller": "initFindForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "callee": "ownersResults.getTotalElements",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 122,
+      "evidence": "Line 122: call to ownersResults.getTotalElements()"
+    },
+    {
+      "caller": "initFindForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "callee": "ownersResults.iterator",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 124,
+      "evidence": "Line 124: call to ownersResults.iterator()"
+    },
+    {
+      "caller": "initFindForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "callee": "owner.getId",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 125,
+      "evidence": "Line 125: call to owner.getId()"
+    },
+    {
+      "caller": "addPaginationModel",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "callee": "paginated.getContent",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 133,
+      "evidence": "Line 133: call to paginated.getContent()"
+    },
+    {
+      "caller": "addPaginationModel",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "callee": "model.addAttribute",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 134,
+      "evidence": "Line 134: call to model.addAttribute()"
+    },
+    {
+      "caller": "addPaginationModel",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "callee": "model.addAttribute",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 135,
+      "evidence": "Line 135: call to model.addAttribute()"
+    },
+    {
+      "caller": "addPaginationModel",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "callee": "paginated.getTotalPages",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 135,
+      "evidence": "Line 135: call to paginated.getTotalPages()"
+    },
+    {
+      "caller": "addPaginationModel",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "callee": "model.addAttribute",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 136,
+      "evidence": "Line 136: call to model.addAttribute()"
+    },
+    {
+      "caller": "addPaginationModel",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "callee": "paginated.getTotalElements",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 136,
+      "evidence": "Line 136: call to paginated.getTotalElements()"
+    },
+    {
+      "caller": "addPaginationModel",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "callee": "model.addAttribute",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 137,
+      "evidence": "Line 137: call to model.addAttribute()"
+    },
+    {
+      "caller": "addPaginationModel",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "callee": "Math.max",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 143,
+      "evidence": "Line 143: call to Math.max()"
+    },
+    {
+      "caller": "addPaginationModel",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "callee": "PageRequest.of",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 144,
+      "evidence": "Line 144: call to PageRequest.of()"
+    },
+    {
+      "caller": "addPaginationModel",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "callee": "owners.findByLastNameStartingWith",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 145,
+      "evidence": "Line 145: call to owners.findByLastNameStartingWith()"
+    },
+    {
+      "caller": "initUpdateOwnerForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "callee": "result.hasErrors",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 156,
+      "evidence": "Line 156: call to result.hasErrors()"
+    },
+    {
+      "caller": "initUpdateOwnerForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "callee": "redirectAttributes.addFlashAttribute",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 157,
+      "evidence": "Line 157: call to redirectAttributes.addFlashAttribute()"
+    },
+    {
+      "caller": "initUpdateOwnerForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "callee": "Objects.equals",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 161,
+      "evidence": "Line 161: call to Objects.equals()"
+    },
+    {
+      "caller": "initUpdateOwnerForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "callee": "owner.getId",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 161,
+      "evidence": "Line 161: call to owner.getId()"
+    },
+    {
+      "caller": "initUpdateOwnerForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "callee": "result.rejectValue",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 162,
+      "evidence": "Line 162: call to result.rejectValue()"
+    },
+    {
+      "caller": "initUpdateOwnerForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "callee": "redirectAttributes.addFlashAttribute",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 163,
+      "evidence": "Line 163: call to redirectAttributes.addFlashAttribute()"
+    },
+    {
+      "caller": "initUpdateOwnerForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "callee": "owner.setId",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 167,
+      "evidence": "Line 167: call to owner.setId()"
+    },
+    {
+      "caller": "initUpdateOwnerForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "callee": "owners.save",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 168,
+      "evidence": "Line 168: call to owners.save()"
+    },
+    {
+      "caller": "initUpdateOwnerForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "callee": "redirectAttributes.addFlashAttribute",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 169,
+      "evidence": "Line 169: call to redirectAttributes.addFlashAttribute()"
+    },
+    {
+      "caller": "initUpdateOwnerForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "callee": "owners.findById",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 181,
+      "evidence": "Line 181: call to owners.findById()"
+    },
+    {
+      "caller": "initUpdateOwnerForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "callee": "optionalOwner.orElseThrow",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 182,
+      "evidence": "Line 182: call to optionalOwner.orElseThrow()"
+    },
+    {
+      "caller": "initUpdateOwnerForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "callee": "mav.addObject",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 184,
+      "evidence": "Line 184: call to mav.addObject()"
+    },
+    {
+      "caller": "PetController",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "types.findPetTypes",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 64,
+      "evidence": "Line 64: call to types.findPetTypes()"
+    },
+    {
+      "caller": "PetController",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "owners.findById",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 69,
+      "evidence": "Line 69: call to owners.findById()"
+    },
+    {
+      "caller": "PetController",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "optionalOwner.orElseThrow",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 70,
+      "evidence": "Line 70: call to optionalOwner.orElseThrow()"
+    },
+    {
+      "caller": "PetController",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "owners.findById",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 83,
+      "evidence": "Line 83: call to owners.findById()"
+    },
+    {
+      "caller": "PetController",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "optionalOwner.orElseThrow",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 84,
+      "evidence": "Line 84: call to optionalOwner.orElseThrow()"
+    },
+    {
+      "caller": "PetController",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "owner.getPet",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 86,
+      "evidence": "Line 86: call to owner.getPet()"
+    },
+    {
+      "caller": "initOwnerBinder",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "dataBinder.setDisallowedFields",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 91,
+      "evidence": "Line 91: call to dataBinder.setDisallowedFields()"
+    },
+    {
+      "caller": "initPetBinder",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "dataBinder.setValidator",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 96,
+      "evidence": "Line 96: call to dataBinder.setValidator()"
+    },
+    {
+      "caller": "initPetBinder",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "dataBinder.setDisallowedFields",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 97,
+      "evidence": "Line 97: call to dataBinder.setDisallowedFields()"
+    },
+    {
+      "caller": "initCreationForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "owner.addPet",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 103,
+      "evidence": "Line 103: call to owner.addPet()"
+    },
+    {
+      "caller": "processCreationForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "StringUtils.hasText",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 111,
+      "evidence": "Line 111: call to StringUtils.hasText()"
+    },
+    {
+      "caller": "processCreationForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "pet.getName",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 111,
+      "evidence": "Line 111: call to pet.getName()"
+    },
+    {
+      "caller": "processCreationForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "pet.isNew",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 111,
+      "evidence": "Line 111: call to pet.isNew()"
+    },
+    {
+      "caller": "processCreationForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "owner.getPet",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 111,
+      "evidence": "Line 111: call to owner.getPet()"
+    },
+    {
+      "caller": "processCreationForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "pet.getName",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 111,
+      "evidence": "Line 111: call to pet.getName()"
+    },
+    {
+      "caller": "processCreationForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "result.rejectValue",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 112,
+      "evidence": "Line 112: call to result.rejectValue()"
+    },
+    {
+      "caller": "processCreationForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "LocalDate.now",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 115,
+      "evidence": "Line 115: call to LocalDate.now()"
+    },
+    {
+      "caller": "processCreationForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "pet.getBirthDate",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 116,
+      "evidence": "Line 116: call to pet.getBirthDate()"
+    },
+    {
+      "caller": "processCreationForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "pet.getBirthDate",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 116,
+      "evidence": "Line 116: call to pet.getBirthDate()"
+    },
+    {
+      "caller": "processCreationForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "result.rejectValue",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 117,
+      "evidence": "Line 117: call to result.rejectValue()"
+    },
+    {
+      "caller": "processCreationForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "result.hasErrors",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 120,
+      "evidence": "Line 120: call to result.hasErrors()"
+    },
+    {
+      "caller": "processCreationForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "owner.addPet",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 125,
+      "evidence": "Line 125: call to owner.addPet()"
+    },
+    {
+      "caller": "processCreationForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "owners.saveAndFlush",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 126,
+      "evidence": "Line 126: call to owners.saveAndFlush()"
+    },
+    {
+      "caller": "processCreationForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "result.rejectValue",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 132,
+      "evidence": "Line 132: call to result.rejectValue()"
+    },
+    {
+      "caller": "processCreationForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "redirectAttributes.addFlashAttribute",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 135,
+      "evidence": "Line 135: call to redirectAttributes.addFlashAttribute()"
+    },
+    {
+      "caller": "processUpdateForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "pet.getName",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 148,
+      "evidence": "Line 148: call to pet.getName()"
+    },
+    {
+      "caller": "processUpdateForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "StringUtils.hasText",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 151,
+      "evidence": "Line 151: call to StringUtils.hasText()"
+    },
+    {
+      "caller": "processUpdateForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "owner.getPet",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 152,
+      "evidence": "Line 152: call to owner.getPet()"
+    },
+    {
+      "caller": "processUpdateForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "Objects.equals",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 153,
+      "evidence": "Line 153: call to Objects.equals()"
+    },
+    {
+      "caller": "processUpdateForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "existingPet.getId",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 153,
+      "evidence": "Line 153: call to existingPet.getId()"
+    },
+    {
+      "caller": "processUpdateForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "pet.getId",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 153,
+      "evidence": "Line 153: call to pet.getId()"
+    },
+    {
+      "caller": "processUpdateForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "result.rejectValue",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 154,
+      "evidence": "Line 154: call to result.rejectValue()"
+    },
+    {
+      "caller": "processUpdateForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "LocalDate.now",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 158,
+      "evidence": "Line 158: call to LocalDate.now()"
+    },
+    {
+      "caller": "processUpdateForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "pet.getBirthDate",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 159,
+      "evidence": "Line 159: call to pet.getBirthDate()"
+    },
+    {
+      "caller": "processUpdateForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "pet.getBirthDate",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 159,
+      "evidence": "Line 159: call to pet.getBirthDate()"
+    },
+    {
+      "caller": "processUpdateForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "result.rejectValue",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 160,
+      "evidence": "Line 160: call to result.rejectValue()"
+    },
+    {
+      "caller": "processUpdateForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "result.hasErrors",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 163,
+      "evidence": "Line 163: call to result.hasErrors()"
+    },
+    {
+      "caller": "processUpdateForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "result.rejectValue",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 174,
+      "evidence": "Line 174: call to result.rejectValue()"
+    },
+    {
+      "caller": "processUpdateForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "redirectAttributes.addFlashAttribute",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 177,
+      "evidence": "Line 177: call to redirectAttributes.addFlashAttribute()"
+    },
+    {
+      "caller": "updatePetDetails",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "pet.getId",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 187,
+      "evidence": "Line 187: call to pet.getId()"
+    },
+    {
+      "caller": "updatePetDetails",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "Assert.state",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 188,
+      "evidence": "Line 188: call to Assert.state()"
+    },
+    {
+      "caller": "updatePetDetails",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "pet.getId",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 188,
+      "evidence": "Line 188: call to pet.getId()"
+    },
+    {
+      "caller": "updatePetDetails",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "owner.getPet",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 189,
+      "evidence": "Line 189: call to owner.getPet()"
+    },
+    {
+      "caller": "updatePetDetails",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "existingPet.setName",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 192,
+      "evidence": "Line 192: call to existingPet.setName()"
+    },
+    {
+      "caller": "updatePetDetails",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "pet.getName",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 192,
+      "evidence": "Line 192: call to pet.getName()"
+    },
+    {
+      "caller": "updatePetDetails",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "existingPet.setBirthDate",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 193,
+      "evidence": "Line 193: call to existingPet.setBirthDate()"
+    },
+    {
+      "caller": "updatePetDetails",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "pet.getBirthDate",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 193,
+      "evidence": "Line 193: call to pet.getBirthDate()"
+    },
+    {
+      "caller": "updatePetDetails",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "existingPet.setType",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 194,
+      "evidence": "Line 194: call to existingPet.setType()"
+    },
+    {
+      "caller": "updatePetDetails",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "pet.getType",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 194,
+      "evidence": "Line 194: call to pet.getType()"
+    },
+    {
+      "caller": "updatePetDetails",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "owner.addPet",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 197,
+      "evidence": "Line 197: call to owner.addPet()"
+    },
+    {
+      "caller": "updatePetDetails",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "owners.saveAndFlush",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 199,
+      "evidence": "Line 199: call to owners.saveAndFlush()"
+    },
+    {
+      "caller": "isDuplicatePetNameViolation",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "ex.getMessage",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 203,
+      "evidence": "Line 203: call to ex.getMessage()"
+    },
+    {
+      "caller": "isDuplicatePetNameViolation",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "callee": "message.toLowerCase",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 204,
+      "evidence": "Line 204: call to message.toLowerCase()"
+    },
+    {
+      "caller": "Visit",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/Visit.java",
+      "callee": "LocalDate.now",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 51,
+      "evidence": "Line 51: call to LocalDate.now()"
+    },
+    {
+      "caller": "setAllowedFields",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+      "callee": "dataBinder.setDisallowedFields",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 53,
+      "evidence": "Line 53: call to dataBinder.setDisallowedFields()"
+    },
+    {
+      "caller": "setAllowedFields",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+      "callee": "owners.findById",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 66,
+      "evidence": "Line 66: call to owners.findById()"
+    },
+    {
+      "caller": "setAllowedFields",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+      "callee": "optionalOwner.orElseThrow",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 67,
+      "evidence": "Line 67: call to optionalOwner.orElseThrow()"
+    },
+    {
+      "caller": "setAllowedFields",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+      "callee": "owner.getPet",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 70,
+      "evidence": "Line 70: call to owner.getPet()"
+    },
+    {
+      "caller": "setAllowedFields",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+      "callee": "model.put",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 75,
+      "evidence": "Line 75: call to model.put()"
+    },
+    {
+      "caller": "setAllowedFields",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+      "callee": "model.put",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 76,
+      "evidence": "Line 76: call to model.put()"
+    },
+    {
+      "caller": "setAllowedFields",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+      "callee": "pet.addVisit",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 79,
+      "evidence": "Line 79: call to pet.addVisit()"
+    },
+    {
+      "caller": "minVisitDate",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+      "callee": "LocalDate.now",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 85,
+      "evidence": "Line 85: call to LocalDate.now()"
+    },
+    {
+      "caller": "processNewVisitForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+      "callee": "visit.getDate",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 100,
+      "evidence": "Line 100: call to visit.getDate()"
+    },
+    {
+      "caller": "processNewVisitForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+      "callee": "visit.getDate",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 100,
+      "evidence": "Line 100: call to visit.getDate()"
+    },
+    {
+      "caller": "processNewVisitForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+      "callee": "LocalDate.now",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 100,
+      "evidence": "Line 100: call to LocalDate.now()"
+    },
+    {
+      "caller": "processNewVisitForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+      "callee": "result.rejectValue",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 101,
+      "evidence": "Line 101: call to result.rejectValue()"
+    },
+    {
+      "caller": "processNewVisitForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+      "callee": "result.hasErrors",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 104,
+      "evidence": "Line 104: call to result.hasErrors()"
+    },
+    {
+      "caller": "processNewVisitForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+      "callee": "owner.addVisit",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 108,
+      "evidence": "Line 108: call to owner.addVisit()"
+    },
+    {
+      "caller": "processNewVisitForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+      "callee": "owners.save",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 109,
+      "evidence": "Line 109: call to owners.save()"
+    },
+    {
+      "caller": "processNewVisitForm",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+      "callee": "redirectAttributes.addFlashAttribute",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 110,
+      "evidence": "Line 110: call to redirectAttributes.addFlashAttribute()"
+    },
+    {
+      "caller": "VetController",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+      "callee": "Math.max",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 49,
+      "evidence": "Line 49: call to Math.max()"
+    },
+    {
+      "caller": "VetController",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+      "callee": "paginated.getTotalPages",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 49,
+      "evidence": "Line 49: call to paginated.getTotalPages()"
+    },
+    {
+      "caller": "VetController",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+      "callee": "redirectAttributes.addAttribute",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 50,
+      "evidence": "Line 50: call to redirectAttributes.addAttribute()"
+    },
+    {
+      "caller": "addPaginationModel",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+      "callee": "paginated.getContent",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 57,
+      "evidence": "Line 57: call to paginated.getContent()"
+    },
+    {
+      "caller": "addPaginationModel",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+      "callee": "model.addAttribute",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 58,
+      "evidence": "Line 58: call to model.addAttribute()"
+    },
+    {
+      "caller": "addPaginationModel",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+      "callee": "model.addAttribute",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 59,
+      "evidence": "Line 59: call to model.addAttribute()"
+    },
+    {
+      "caller": "addPaginationModel",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+      "callee": "paginated.getTotalPages",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 59,
+      "evidence": "Line 59: call to paginated.getTotalPages()"
+    },
+    {
+      "caller": "addPaginationModel",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+      "callee": "model.addAttribute",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 60,
+      "evidence": "Line 60: call to model.addAttribute()"
+    },
+    {
+      "caller": "addPaginationModel",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+      "callee": "paginated.getTotalElements",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 60,
+      "evidence": "Line 60: call to paginated.getTotalElements()"
+    },
+    {
+      "caller": "addPaginationModel",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+      "callee": "model.addAttribute",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 61,
+      "evidence": "Line 61: call to model.addAttribute()"
+    },
+    {
+      "caller": "addPaginationModel",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+      "callee": "Math.max",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 67,
+      "evidence": "Line 67: call to Math.max()"
+    },
+    {
+      "caller": "addPaginationModel",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+      "callee": "PageRequest.of",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 68,
+      "evidence": "Line 68: call to PageRequest.of()"
+    },
+    {
+      "caller": "addPaginationModel",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+      "callee": "vetRepository.findAll",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 69,
+      "evidence": "Line 69: call to vetRepository.findAll()"
+    },
+    {
+      "caller": "showResourcesVetList",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+      "callee": "vets.getVetList",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 77,
+      "evidence": "Line 77: call to vets.getVetList()"
+    },
+    {
+      "caller": "showResourcesVetList",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+      "callee": "vetRepository.findAll",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 77,
+      "evidence": "Line 77: call to vetRepository.findAll()"
+    },
+    {
+      "caller": "hideMessages",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\templates/owners/ownerDetails.html",
+      "callee": "document.getElementById",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 84,
+      "evidence": "Line 84: call to document.getElementById()"
+    },
+    {
+      "caller": "hideMessages",
+      "caller_file": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\templates/owners/ownerDetails.html",
+      "callee": "document.getElementById",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 85,
+      "evidence": "Line 85: call to document.getElementById()"
+    }
+  ],
+  "entry_points": []
+}

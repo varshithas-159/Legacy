@@ -1,0 +1,5224 @@
+{
+  "request_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+  "repository_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d",
+  "timestamp": "2026-12-04T08:12:38.156546+00:00",
+  "summary": {
+    "total_folders": 17,
+    "total_files": 27,
+    "source_files": 24,
+    "code_lines": 1319,
+    "parsing_metrics": {
+      "files_eligible": 24,
+      "files_attempted": 24,
+      "files_parsed": 15,
+      "files_partially_parsed": 0,
+      "files_failed": 0,
+      "files_unsupported": 9,
+      "files_skipped": 3,
+      "files_with_syntax_errors": 0,
+      "total_symbols": 108,
+      "classes_count": 15,
+      "methods_count": 70,
+      "functions_count": 0,
+      "api_endpoints_count": 17,
+      "database_definitions_count": 6,
+      "active_grammars_count": 13,
+      "supported_languages": [
+        "python",
+        "java",
+        "csharp",
+        "javascript",
+        "typescript",
+        "tsx",
+        "c",
+        "cpp",
+        "go",
+        "php",
+        "kotlin",
+        "sql",
+        "cobol"
+      ]
+    },
+    "semantic_metrics": {
+      "files_analyzed": 0,
+      "llm_available": false,
+      "provider_status": {
+        "available": false,
+        "provider": "none",
+        "model": "none",
+        "cached_entries": 27,
+        "error": null
+      }
+    }
+  },
+  "folder_tree": {
+    "name": "1639f0c0-4f07-4c84-ac48-b607852ca66d",
+    "path": "",
+    "type": "directory",
+    "children": [
+      {
+        "name": "messages",
+        "path": "messages",
+        "type": "directory",
+        "children": [
+          {
+            "name": "messages.properties",
+            "path": "messages/messages.properties",
+            "type": "file",
+            "file_type": "UNKNOWN",
+            "language": null,
+            "size": 1284,
+            "lines": 52
+          }
+        ]
+      },
+      {
+        "name": "src",
+        "path": "src",
+        "type": "directory",
+        "children": [
+          {
+            "name": "main",
+            "path": "src/main",
+            "type": "directory",
+            "children": [
+              {
+                "name": "java",
+                "path": "src/main/java",
+                "type": "directory",
+                "children": [
+                  {
+                    "name": "org",
+                    "path": "src/main/java/org",
+                    "type": "directory",
+                    "children": [
+                      {
+                        "name": "springframework",
+                        "path": "src/main/java/org/springframework",
+                        "type": "directory",
+                        "children": [
+                          {
+                            "name": "samples",
+                            "path": "src/main/java/org/springframework/samples",
+                            "type": "directory",
+                            "children": [
+                              {
+                                "name": "petclinic",
+                                "path": "src/main/java/org/springframework/samples/petclinic",
+                                "type": "directory",
+                                "children": [
+                                  {
+                                    "name": "model",
+                                    "path": "src/main/java/org/springframework/samples/petclinic/model",
+                                    "type": "directory",
+                                    "children": [
+                                      {
+                                        "name": "BaseEntity.java",
+                                        "path": "src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java",
+                                        "type": "file",
+                                        "file_type": "UNKNOWN",
+                                        "language": null,
+                                        "size": 1395,
+                                        "lines": 21
+                                      },
+                                      {
+                                        "name": "NamedEntity.java",
+                                        "path": "src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java",
+                                        "type": "file",
+                                        "file_type": "UNKNOWN",
+                                        "language": null,
+                                        "size": 1418,
+                                        "lines": 21
+                                      },
+                                      {
+                                        "name": "Person.java",
+                                        "path": "src/main/java/org/springframework/samples/petclinic/model/Person.java",
+                                        "type": "file",
+                                        "file_type": "UNKNOWN",
+                                        "language": null,
+                                        "size": 1488,
+                                        "lines": 28
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "name": "owner",
+                                    "path": "src/main/java/org/springframework/samples/petclinic/owner",
+                                    "type": "directory",
+                                    "children": [
+                                      {
+                                        "name": "Owner.java",
+                                        "path": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+                                        "type": "file",
+                                        "file_type": "UNKNOWN",
+                                        "language": null,
+                                        "size": 5016,
+                                        "lines": 116
+                                      },
+                                      {
+                                        "name": "OwnerController.java",
+                                        "path": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+                                        "type": "file",
+                                        "file_type": "UNKNOWN",
+                                        "language": null,
+                                        "size": 6788,
+                                        "lines": 129
+                                      },
+                                      {
+                                        "name": "Pet.java",
+                                        "path": "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+                                        "type": "file",
+                                        "file_type": "UNKNOWN",
+                                        "language": null,
+                                        "size": 2271,
+                                        "lines": 48
+                                      },
+                                      {
+                                        "name": "PetController.java",
+                                        "path": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+                                        "type": "file",
+                                        "file_type": "UNKNOWN",
+                                        "language": null,
+                                        "size": 6791,
+                                        "lines": 147
+                                      },
+                                      {
+                                        "name": "PetType.java",
+                                        "path": "src/main/java/org/springframework/samples/petclinic/owner/PetType.java",
+                                        "type": "file",
+                                        "file_type": "UNKNOWN",
+                                        "language": null,
+                                        "size": 981,
+                                        "lines": 8
+                                      },
+                                      {
+                                        "name": "Visit.java",
+                                        "path": "src/main/java/org/springframework/samples/petclinic/owner/Visit.java",
+                                        "type": "file",
+                                        "file_type": "UNKNOWN",
+                                        "language": null,
+                                        "size": 1830,
+                                        "lines": 34
+                                      },
+                                      {
+                                        "name": "VisitController.java",
+                                        "path": "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+                                        "type": "file",
+                                        "file_type": "UNKNOWN",
+                                        "language": null,
+                                        "size": 3903,
+                                        "lines": 64
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "name": "system",
+                                    "path": "src/main/java/org/springframework/samples/petclinic/system",
+                                    "type": "directory",
+                                    "children": [
+                                      {
+                                        "name": "CrashController.java",
+                                        "path": "src/main/java/org/springframework/samples/petclinic/system/CrashController.java",
+                                        "type": "file",
+                                        "file_type": "UNKNOWN",
+                                        "language": null,
+                                        "size": 1241,
+                                        "lines": 11
+                                      },
+                                      {
+                                        "name": "WelcomeController.java",
+                                        "path": "src/main/java/org/springframework/samples/petclinic/system/WelcomeController.java",
+                                        "type": "file",
+                                        "file_type": "UNKNOWN",
+                                        "language": null,
+                                        "size": 928,
+                                        "lines": 10
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "name": "vet",
+                                    "path": "src/main/java/org/springframework/samples/petclinic/vet",
+                                    "type": "directory",
+                                    "children": [
+                                      {
+                                        "name": "Specialty.java",
+                                        "path": "src/main/java/org/springframework/samples/petclinic/vet/Specialty.java",
+                                        "type": "file",
+                                        "file_type": "UNKNOWN",
+                                        "language": null,
+                                        "size": 1030,
+                                        "lines": 8
+                                      },
+                                      {
+                                        "name": "Vet.java",
+                                        "path": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+                                        "type": "file",
+                                        "file_type": "UNKNOWN",
+                                        "language": null,
+                                        "size": 2264,
+                                        "lines": 41
+                                      },
+                                      {
+                                        "name": "VetController.java",
+                                        "path": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+                                        "type": "file",
+                                        "file_type": "UNKNOWN",
+                                        "language": null,
+                                        "size": 2855,
+                                        "lines": 48
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "templates",
+        "path": "templates",
+        "type": "directory",
+        "children": [
+          {
+            "name": "fragments",
+            "path": "templates/fragments",
+            "type": "directory",
+            "children": [
+              {
+                "name": "inputField.html",
+                "path": "templates/fragments/inputField.html",
+                "type": "file",
+                "file_type": "UNKNOWN",
+                "language": null,
+                "size": 1118,
+                "lines": 24
+              },
+              {
+                "name": "layout.html",
+                "path": "templates/fragments/layout.html",
+                "type": "file",
+                "file_type": "UNKNOWN",
+                "language": null,
+                "size": 3298,
+                "lines": 68
+              },
+              {
+                "name": "selectField.html",
+                "path": "templates/fragments/selectField.html",
+                "type": "file",
+                "file_type": "UNKNOWN",
+                "language": null,
+                "size": 1006,
+                "lines": 23
+              }
+            ]
+          },
+          {
+            "name": "owners",
+            "path": "templates/owners",
+            "type": "directory",
+            "children": [
+              {
+                "name": "createOrUpdateOwnerForm.html",
+                "path": "templates/owners/createOrUpdateOwnerForm.html",
+                "type": "file",
+                "file_type": "UNKNOWN",
+                "language": null,
+                "size": 1097,
+                "lines": 21
+              },
+              {
+                "name": "findOwners.html",
+                "path": "templates/owners/findOwners.html",
+                "type": "file",
+                "file_type": "UNKNOWN",
+                "language": null,
+                "size": 1184,
+                "lines": 27
+              },
+              {
+                "name": "ownerDetails.html",
+                "path": "templates/owners/ownerDetails.html",
+                "type": "file",
+                "file_type": "UNKNOWN",
+                "language": null,
+                "size": 2982,
+                "lines": 81
+              },
+              {
+                "name": "ownersList.html",
+                "path": "templates/owners/ownersList.html",
+                "type": "file",
+                "file_type": "UNKNOWN",
+                "language": null,
+                "size": 2483,
+                "lines": 56
+              }
+            ]
+          },
+          {
+            "name": "vets",
+            "path": "templates/vets",
+            "type": "directory",
+            "children": [
+              {
+                "name": "vetList.html",
+                "path": "templates/vets/vetList.html",
+                "type": "file",
+                "file_type": "UNKNOWN",
+                "language": null,
+                "size": 2248,
+                "lines": 52
+              }
+            ]
+          },
+          {
+            "name": "welcome.html",
+            "path": "templates/welcome.html",
+            "type": "file",
+            "file_type": "UNKNOWN",
+            "language": null,
+            "size": 390,
+            "lines": 11
+          }
+        ]
+      },
+      {
+        "name": "LICENSE.txt",
+        "path": "LICENSE.txt",
+        "type": "file",
+        "file_type": "UNKNOWN",
+        "language": null,
+        "size": 11562,
+        "lines": 169
+      },
+      {
+        "name": "README.md",
+        "path": "README.md",
+        "type": "file",
+        "file_type": "UNKNOWN",
+        "language": null,
+        "size": 141,
+        "lines": 1
+      }
+    ]
+  },
+  "folders": [
+    {
+      "path": "",
+      "name": "1639f0c0-4f07-4c84-ac48-b607852ca66d",
+      "subfolders": [
+        "messages",
+        "src",
+        "templates"
+      ],
+      "files": [
+        "LICENSE.txt",
+        "README.md"
+      ],
+      "file_count": 2,
+      "is_empty": false
+    },
+    {
+      "path": "messages",
+      "name": "messages",
+      "subfolders": [],
+      "files": [
+        "messages/messages.properties"
+      ],
+      "file_count": 1,
+      "is_empty": false
+    },
+    {
+      "path": "src",
+      "name": "src",
+      "subfolders": [
+        "src/main"
+      ],
+      "files": [],
+      "file_count": 0,
+      "is_empty": false
+    },
+    {
+      "path": "src/main",
+      "name": "main",
+      "subfolders": [
+        "src/main/java"
+      ],
+      "files": [],
+      "file_count": 0,
+      "is_empty": false
+    },
+    {
+      "path": "src/main/java",
+      "name": "java",
+      "subfolders": [
+        "src/main/java/org"
+      ],
+      "files": [],
+      "file_count": 0,
+      "is_empty": false
+    },
+    {
+      "path": "src/main/java/org",
+      "name": "org",
+      "subfolders": [
+        "src/main/java/org/springframework"
+      ],
+      "files": [],
+      "file_count": 0,
+      "is_empty": false
+    },
+    {
+      "path": "src/main/java/org/springframework",
+      "name": "springframework",
+      "subfolders": [
+        "src/main/java/org/springframework/samples"
+      ],
+      "files": [],
+      "file_count": 0,
+      "is_empty": false
+    },
+    {
+      "path": "src/main/java/org/springframework/samples",
+      "name": "samples",
+      "subfolders": [
+        "src/main/java/org/springframework/samples/petclinic"
+      ],
+      "files": [],
+      "file_count": 0,
+      "is_empty": false
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic",
+      "name": "petclinic",
+      "subfolders": [
+        "src/main/java/org/springframework/samples/petclinic/model",
+        "src/main/java/org/springframework/samples/petclinic/owner",
+        "src/main/java/org/springframework/samples/petclinic/system",
+        "src/main/java/org/springframework/samples/petclinic/vet"
+      ],
+      "files": [],
+      "file_count": 0,
+      "is_empty": false
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/model",
+      "name": "model",
+      "subfolders": [],
+      "files": [
+        "src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java",
+        "src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java",
+        "src/main/java/org/springframework/samples/petclinic/model/Person.java"
+      ],
+      "file_count": 3,
+      "is_empty": false
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/owner",
+      "name": "owner",
+      "subfolders": [],
+      "files": [
+        "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+        "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+        "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+        "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+        "src/main/java/org/springframework/samples/petclinic/owner/PetType.java",
+        "src/main/java/org/springframework/samples/petclinic/owner/Visit.java",
+        "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java"
+      ],
+      "file_count": 7,
+      "is_empty": false
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/system",
+      "name": "system",
+      "subfolders": [],
+      "files": [
+        "src/main/java/org/springframework/samples/petclinic/system/CrashController.java",
+        "src/main/java/org/springframework/samples/petclinic/system/WelcomeController.java"
+      ],
+      "file_count": 2,
+      "is_empty": false
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/vet",
+      "name": "vet",
+      "subfolders": [],
+      "files": [
+        "src/main/java/org/springframework/samples/petclinic/vet/Specialty.java",
+        "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+        "src/main/java/org/springframework/samples/petclinic/vet/VetController.java"
+      ],
+      "file_count": 3,
+      "is_empty": false
+    },
+    {
+      "path": "templates",
+      "name": "templates",
+      "subfolders": [
+        "templates/fragments",
+        "templates/owners",
+        "templates/vets"
+      ],
+      "files": [
+        "templates/welcome.html"
+      ],
+      "file_count": 1,
+      "is_empty": false
+    },
+    {
+      "path": "templates/fragments",
+      "name": "fragments",
+      "subfolders": [],
+      "files": [
+        "templates/fragments/inputField.html",
+        "templates/fragments/layout.html",
+        "templates/fragments/selectField.html"
+      ],
+      "file_count": 3,
+      "is_empty": false
+    },
+    {
+      "path": "templates/owners",
+      "name": "owners",
+      "subfolders": [],
+      "files": [
+        "templates/owners/createOrUpdateOwnerForm.html",
+        "templates/owners/findOwners.html",
+        "templates/owners/ownerDetails.html",
+        "templates/owners/ownersList.html"
+      ],
+      "file_count": 4,
+      "is_empty": false
+    },
+    {
+      "path": "templates/vets",
+      "name": "vets",
+      "subfolders": [],
+      "files": [
+        "templates/vets/vetList.html"
+      ],
+      "file_count": 1,
+      "is_empty": false
+    }
+  ],
+  "files": [
+    {
+      "path": "LICENSE.txt",
+      "type": "DOCUMENTATION",
+      "language": "text",
+      "size": 11562,
+      "hash": "10e30e9bd8834d52c72cef7f67fc0adc1c14e3e83b816ed39e0c9b9b284b27e9",
+      "lines_total": 202,
+      "lines_blank": 33,
+      "lines_comment": 0,
+      "lines_code": 169,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 80,
+      "tree_sitter_status": "SKIPPED_NON_SOURCE",
+      "llm_status": "SKIPPED_NON_SOURCE",
+      "purpose": "DOCUMENTATION file: LICENSE.txt.",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Non-source or configuration file excluded from AST code parsing"
+      ]
+    },
+    {
+      "path": "README.md",
+      "type": "DOCUMENTATION",
+      "language": "markdown",
+      "size": 141,
+      "hash": "b21814871252bd1a1feb0316d919d8751ff10bed393bf5a7b28de41448c9993a",
+      "lines_total": 1,
+      "lines_blank": 0,
+      "lines_comment": 0,
+      "lines_code": 1,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "SKIPPED_NON_SOURCE",
+      "llm_status": "SKIPPED_NON_SOURCE",
+      "purpose": "DOCUMENTATION file: README.md.",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Non-source or configuration file excluded from AST code parsing"
+      ]
+    },
+    {
+      "path": "messages/messages.properties",
+      "type": "CONFIGURATION",
+      "language": "properties",
+      "size": 1284,
+      "hash": "c1f779e339da7e2a52d766c263ae5b8b147d24ba66b09000eb21c040f6ca8160",
+      "lines_total": 52,
+      "lines_blank": 0,
+      "lines_comment": 0,
+      "lines_code": 52,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "SKIPPED_NON_SOURCE",
+      "llm_status": "SKIPPED_NON_SOURCE",
+      "purpose": "CONFIGURATION file: messages.properties.",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Non-source or configuration file excluded from AST code parsing"
+      ]
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java",
+      "type": "SOURCE_CODE",
+      "language": "java",
+      "size": 1395,
+      "hash": "6357709d65cc587c4fb4fc3876c9e1cf5d4b0720f9e7b3ec92de9a4e7a2e5e9d",
+      "lines_total": 51,
+      "lines_blank": 8,
+      "lines_comment": 22,
+      "lines_code": 21,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "PARSED",
+      "llm_status": "LLM_UNAVAILABLE",
+      "purpose": "java file. Defines class/type structure: BaseEntity; implements 3 function/method declaration(s).",
+      "business_logic": [],
+      "classes_count": 1,
+      "methods_count": 3,
+      "functions_count": 0,
+      "symbols_count": 5,
+      "classes": [
+        {
+          "name": "BaseEntity",
+          "kind": "class",
+          "start_line": 32,
+          "end_line": 51,
+          "start_col": 0,
+          "end_col": 1,
+          "superclasses": [],
+          "interfaces": [],
+          "annotations": [
+            "@MappedSuperclass"
+          ],
+          "fields": [],
+          "methods": [],
+          "docstring": null
+        }
+      ],
+      "functions": [],
+      "methods": [
+        {
+          "name": "getId",
+          "kind": "method",
+          "start_line": 39,
+          "end_line": 41,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "BaseEntity",
+          "parameters": [],
+          "return_type": "Integer",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 3
+        },
+        {
+          "name": "setId",
+          "kind": "method",
+          "start_line": 43,
+          "end_line": 45,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "BaseEntity",
+          "parameters": [
+            {
+              "name": "id",
+              "type": "Integer",
+              "default_value": null
+            }
+          ],
+          "return_type": "void",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 3
+        },
+        {
+          "name": "isNew",
+          "kind": "method",
+          "start_line": 47,
+          "end_line": 49,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "BaseEntity",
+          "parameters": [],
+          "return_type": "boolean",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 3
+        }
+      ],
+      "imports": [
+        {
+          "module": "java.io.Serializable",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 18,
+          "end_line": 18
+        },
+        {
+          "module": "jakarta.persistence.GeneratedValue",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 20,
+          "end_line": 20
+        },
+        {
+          "module": "jakarta.persistence.GenerationType",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 21,
+          "end_line": 21
+        },
+        {
+          "module": "jakarta.persistence.Id",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 22,
+          "end_line": 22
+        },
+        {
+          "module": "jakarta.persistence.MappedSuperclass",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 23,
+          "end_line": 23
+        }
+      ],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [
+        "Imports java.io.Serializable",
+        "Imports jakarta.persistence.GeneratedValue",
+        "Imports jakarta.persistence.GenerationType",
+        "Imports jakarta.persistence.Id",
+        "Imports jakarta.persistence.MappedSuperclass"
+      ],
+      "syntax_errors": [],
+      "limitations": []
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java",
+      "type": "SOURCE_CODE",
+      "language": "java",
+      "size": 1418,
+      "hash": "a5ac1358e1ca18203172800226c71802e9ab84a8093ec74f9768c88c78c6bfe1",
+      "lines_total": 51,
+      "lines_blank": 7,
+      "lines_comment": 23,
+      "lines_code": 21,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "PARSED",
+      "llm_status": "LLM_UNAVAILABLE",
+      "purpose": "java file. Defines class/type structure: NamedEntity; implements 3 function/method declaration(s).",
+      "business_logic": [],
+      "classes_count": 1,
+      "methods_count": 3,
+      "functions_count": 0,
+      "symbols_count": 5,
+      "classes": [
+        {
+          "name": "NamedEntity",
+          "kind": "class",
+          "start_line": 30,
+          "end_line": 51,
+          "start_col": 0,
+          "end_col": 1,
+          "superclasses": [
+            "BaseEntity"
+          ],
+          "interfaces": [],
+          "annotations": [
+            "@MappedSuperclass"
+          ],
+          "fields": [],
+          "methods": [],
+          "docstring": null
+        }
+      ],
+      "functions": [],
+      "methods": [
+        {
+          "name": "getName",
+          "kind": "method",
+          "start_line": 37,
+          "end_line": 39,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "NamedEntity",
+          "parameters": [],
+          "return_type": "String",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 3
+        },
+        {
+          "name": "setName",
+          "kind": "method",
+          "start_line": 41,
+          "end_line": 43,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "NamedEntity",
+          "parameters": [
+            {
+              "name": "name",
+              "type": "String",
+              "default_value": null
+            }
+          ],
+          "return_type": "void",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 3
+        },
+        {
+          "name": "toString",
+          "kind": "method",
+          "start_line": 45,
+          "end_line": 49,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "NamedEntity",
+          "parameters": [],
+          "return_type": "String",
+          "annotations": [
+            "@Override"
+          ],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "getName"
+          ],
+          "docstring": null,
+          "complexity_lines": 5
+        }
+      ],
+      "imports": [
+        {
+          "module": "jakarta.persistence.Column",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 18,
+          "end_line": 18
+        },
+        {
+          "module": "jakarta.persistence.MappedSuperclass",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 19,
+          "end_line": 19
+        },
+        {
+          "module": "jakarta.validation.constraints.NotBlank",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 20,
+          "end_line": 20
+        }
+      ],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [
+        "Imports jakarta.persistence.Column",
+        "Imports jakarta.persistence.MappedSuperclass",
+        "Imports jakarta.validation.constraints.NotBlank"
+      ],
+      "syntax_errors": [],
+      "limitations": []
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/model/Person.java",
+      "type": "SOURCE_CODE",
+      "language": "java",
+      "size": 1488,
+      "hash": "2f91078a83a9e5306c7e62d112628221f9e4536347d7617c8e5980d7a9f420db",
+      "lines_total": 57,
+      "lines_blank": 9,
+      "lines_comment": 20,
+      "lines_code": 28,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "PARSED",
+      "llm_status": "LLM_UNAVAILABLE",
+      "purpose": "java file. Defines class/type structure: Person; implements 4 function/method declaration(s).",
+      "business_logic": [],
+      "classes_count": 1,
+      "methods_count": 4,
+      "functions_count": 0,
+      "symbols_count": 7,
+      "classes": [
+        {
+          "name": "Person",
+          "kind": "class",
+          "start_line": 28,
+          "end_line": 57,
+          "start_col": 0,
+          "end_col": 1,
+          "superclasses": [
+            "BaseEntity"
+          ],
+          "interfaces": [],
+          "annotations": [
+            "@MappedSuperclass"
+          ],
+          "fields": [],
+          "methods": [],
+          "docstring": null
+        }
+      ],
+      "functions": [],
+      "methods": [
+        {
+          "name": "getFirstName",
+          "kind": "method",
+          "start_line": 41,
+          "end_line": 43,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "Person",
+          "parameters": [],
+          "return_type": "String",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 3
+        },
+        {
+          "name": "setFirstName",
+          "kind": "method",
+          "start_line": 45,
+          "end_line": 47,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "Person",
+          "parameters": [
+            {
+              "name": "firstName",
+              "type": "String",
+              "default_value": null
+            }
+          ],
+          "return_type": "void",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 3
+        },
+        {
+          "name": "getLastName",
+          "kind": "method",
+          "start_line": 49,
+          "end_line": 51,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "Person",
+          "parameters": [],
+          "return_type": "String",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 3
+        },
+        {
+          "name": "setLastName",
+          "kind": "method",
+          "start_line": 53,
+          "end_line": 55,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "Person",
+          "parameters": [
+            {
+              "name": "lastName",
+              "type": "String",
+              "default_value": null
+            }
+          ],
+          "return_type": "void",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 3
+        }
+      ],
+      "imports": [
+        {
+          "module": "jakarta.persistence.Column",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 18,
+          "end_line": 18
+        },
+        {
+          "module": "jakarta.persistence.MappedSuperclass",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 19,
+          "end_line": 19
+        },
+        {
+          "module": "jakarta.validation.constraints.NotBlank",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 20,
+          "end_line": 20
+        },
+        {
+          "module": "jakarta.validation.constraints.Size",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 21,
+          "end_line": 21
+        }
+      ],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [
+        "Imports jakarta.persistence.Column",
+        "Imports jakarta.persistence.MappedSuperclass",
+        "Imports jakarta.validation.constraints.NotBlank",
+        "Imports jakarta.validation.constraints.Size"
+      ],
+      "syntax_errors": [],
+      "limitations": []
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+      "type": "SOURCE_CODE",
+      "language": "java",
+      "size": 5016,
+      "hash": "90158a670e5dce3dab6444261c695c6f7b1d76fcdeaec7f5bd094bfd9cce166e",
+      "lines_total": 188,
+      "lines_blank": 26,
+      "lines_comment": 46,
+      "lines_code": 116,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "PARSED",
+      "llm_status": "LLM_UNAVAILABLE",
+      "purpose": "java file. Defines class/type structure: Owner; implements 13 function/method declaration(s); defines database model/table: owners.",
+      "business_logic": [],
+      "classes_count": 1,
+      "methods_count": 13,
+      "functions_count": 0,
+      "symbols_count": 19,
+      "classes": [
+        {
+          "name": "Owner",
+          "kind": "class",
+          "start_line": 48,
+          "end_line": 188,
+          "start_col": 0,
+          "end_col": 1,
+          "superclasses": [
+            "Person"
+          ],
+          "interfaces": [],
+          "annotations": [
+            "@Entity",
+            "@Table(name = \"owners\")"
+          ],
+          "fields": [],
+          "methods": [],
+          "docstring": null
+        }
+      ],
+      "functions": [],
+      "methods": [
+        {
+          "name": "getAddress",
+          "kind": "method",
+          "start_line": 72,
+          "end_line": 74,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "Owner",
+          "parameters": [],
+          "return_type": "String",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 3
+        },
+        {
+          "name": "setAddress",
+          "kind": "method",
+          "start_line": 76,
+          "end_line": 78,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "Owner",
+          "parameters": [
+            {
+              "name": "address",
+              "type": "String",
+              "default_value": null
+            }
+          ],
+          "return_type": "void",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 3
+        },
+        {
+          "name": "getCity",
+          "kind": "method",
+          "start_line": 80,
+          "end_line": 82,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "Owner",
+          "parameters": [],
+          "return_type": "String",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 3
+        },
+        {
+          "name": "setCity",
+          "kind": "method",
+          "start_line": 84,
+          "end_line": 86,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "Owner",
+          "parameters": [
+            {
+              "name": "city",
+              "type": "String",
+              "default_value": null
+            }
+          ],
+          "return_type": "void",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 3
+        },
+        {
+          "name": "getTelephone",
+          "kind": "method",
+          "start_line": 88,
+          "end_line": 90,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "Owner",
+          "parameters": [],
+          "return_type": "String",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 3
+        },
+        {
+          "name": "setTelephone",
+          "kind": "method",
+          "start_line": 92,
+          "end_line": 94,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "Owner",
+          "parameters": [
+            {
+              "name": "telephone",
+              "type": "String",
+              "default_value": null
+            }
+          ],
+          "return_type": "void",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 3
+        },
+        {
+          "name": "getPets",
+          "kind": "method",
+          "start_line": 96,
+          "end_line": 98,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "Owner",
+          "parameters": [],
+          "return_type": "List<Pet>",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 3
+        },
+        {
+          "name": "addPet",
+          "kind": "method",
+          "start_line": 100,
+          "end_line": 113,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "Owner",
+          "parameters": [
+            {
+              "name": "pet",
+              "type": "Pet",
+              "default_value": null
+            }
+          ],
+          "return_type": "void",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "contains",
+            "getPets",
+            "isNew",
+            "equals",
+            "getId",
+            "add"
+          ],
+          "docstring": null,
+          "complexity_lines": 14
+        },
+        {
+          "name": "getPet",
+          "kind": "method",
+          "start_line": 120,
+          "end_line": 122,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "Owner",
+          "parameters": [
+            {
+              "name": "name",
+              "type": "String",
+              "default_value": null
+            }
+          ],
+          "return_type": "Pet",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "getPet"
+          ],
+          "docstring": null,
+          "complexity_lines": 3
+        },
+        {
+          "name": "getPet",
+          "kind": "method",
+          "start_line": 129,
+          "end_line": 139,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "Owner",
+          "parameters": [
+            {
+              "name": "id",
+              "type": "Integer",
+              "default_value": null
+            }
+          ],
+          "return_type": "Pet",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "getPets",
+            "isNew",
+            "getId",
+            "equals"
+          ],
+          "docstring": null,
+          "complexity_lines": 11
+        },
+        {
+          "name": "getPet",
+          "kind": "method",
+          "start_line": 147,
+          "end_line": 157,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "Owner",
+          "parameters": [
+            {
+              "name": "name",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "ignoreNew",
+              "type": "boolean",
+              "default_value": null
+            }
+          ],
+          "return_type": "Pet",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "getPets",
+            "getName",
+            "equalsIgnoreCase",
+            "isNew"
+          ],
+          "docstring": null,
+          "complexity_lines": 11
+        },
+        {
+          "name": "toString",
+          "kind": "method",
+          "start_line": 159,
+          "end_line": 169,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "Owner",
+          "parameters": [],
+          "return_type": "String",
+          "annotations": [
+            "@Override"
+          ],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "toString",
+            "append",
+            "getId",
+            "isNew",
+            "getLastName",
+            "getFirstName"
+          ],
+          "docstring": null,
+          "complexity_lines": 11
+        },
+        {
+          "name": "addVisit",
+          "kind": "method",
+          "start_line": 176,
+          "end_line": 186,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "Owner",
+          "parameters": [
+            {
+              "name": "petId",
+              "type": "Integer",
+              "default_value": null
+            },
+            {
+              "name": "visit",
+              "type": "Visit",
+              "default_value": null
+            }
+          ],
+          "return_type": "void",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "notNull",
+            "getPet",
+            "addVisit"
+          ],
+          "docstring": null,
+          "complexity_lines": 11
+        }
+      ],
+      "imports": [
+        {
+          "module": "java.util.ArrayList",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 18,
+          "end_line": 18
+        },
+        {
+          "module": "java.util.List",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 19,
+          "end_line": 19
+        },
+        {
+          "module": "java.util.Objects",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 20,
+          "end_line": 20
+        },
+        {
+          "module": "org.springframework.core.style.ToStringCreator",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 22,
+          "end_line": 22
+        },
+        {
+          "module": "org.springframework.samples.petclinic.model.Person",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 23,
+          "end_line": 23
+        },
+        {
+          "module": "org.springframework.util.Assert",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 24,
+          "end_line": 24
+        },
+        {
+          "module": "jakarta.persistence.CascadeType",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 26,
+          "end_line": 26
+        },
+        {
+          "module": "jakarta.persistence.Column",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 27,
+          "end_line": 27
+        },
+        {
+          "module": "jakarta.persistence.Entity",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 28,
+          "end_line": 28
+        },
+        {
+          "module": "jakarta.persistence.FetchType",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 29,
+          "end_line": 29
+        },
+        {
+          "module": "jakarta.persistence.JoinColumn",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 30,
+          "end_line": 30
+        },
+        {
+          "module": "jakarta.persistence.OneToMany",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 31,
+          "end_line": 31
+        },
+        {
+          "module": "jakarta.persistence.OrderBy",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 32,
+          "end_line": 32
+        },
+        {
+          "module": "jakarta.persistence.Table",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 33,
+          "end_line": 33
+        },
+        {
+          "module": "jakarta.validation.constraints.NotBlank",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 34,
+          "end_line": 34
+        },
+        {
+          "module": "jakarta.validation.constraints.Pattern",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 35,
+          "end_line": 35
+        },
+        {
+          "module": "jakarta.validation.constraints.Size",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 36,
+          "end_line": 36
+        }
+      ],
+      "api_endpoints": [],
+      "database_definitions": [
+        {
+          "name": "owners",
+          "kind": "table",
+          "fields": [],
+          "framework_or_dialect": "JPA/Hibernate",
+          "start_line": 48,
+          "end_line": 188
+        }
+      ],
+      "entry_points": [],
+      "connections": [
+        "Imports java.util.ArrayList",
+        "Imports java.util.List",
+        "Imports java.util.Objects",
+        "Imports org.springframework.core.style.ToStringCreator",
+        "Imports org.springframework.samples.petclinic.model.Person",
+        "Imports org.springframework.util.Assert",
+        "Imports jakarta.persistence.CascadeType",
+        "Imports jakarta.persistence.Column",
+        "Imports jakarta.persistence.Entity",
+        "Imports jakarta.persistence.FetchType"
+      ],
+      "syntax_errors": [],
+      "limitations": []
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "type": "SOURCE_CODE",
+      "language": "java",
+      "size": 6788,
+      "hash": "bda6d31c71635b39d7bf9d1a22d11997a4425b163be5a8439579c56f43bc8e75",
+      "lines_total": 188,
+      "lines_blank": 27,
+      "lines_comment": 32,
+      "lines_code": 129,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "PARSED",
+      "llm_status": "LLM_UNAVAILABLE",
+      "purpose": "java file. Defines class/type structure: OwnerController; implements 11 function/method declaration(s); exposes 7 HTTP API endpoint(s).",
+      "business_logic": [],
+      "classes_count": 1,
+      "methods_count": 11,
+      "functions_count": 0,
+      "symbols_count": 22,
+      "classes": [
+        {
+          "name": "OwnerController",
+          "kind": "class",
+          "start_line": 48,
+          "end_line": 188,
+          "start_col": 0,
+          "end_col": 1,
+          "superclasses": [],
+          "interfaces": [],
+          "annotations": [
+            "@Controller"
+          ],
+          "fields": [],
+          "methods": [],
+          "docstring": null
+        }
+      ],
+      "functions": [],
+      "methods": [
+        {
+          "name": "setAllowedFields",
+          "kind": "method",
+          "start_line": 59,
+          "end_line": 62,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "OwnerController",
+          "parameters": [
+            {
+              "name": "dataBinder",
+              "type": "WebDataBinder",
+              "default_value": null
+            }
+          ],
+          "return_type": "void",
+          "annotations": [
+            "@InitBinder"
+          ],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "setDisallowedFields"
+          ],
+          "docstring": null,
+          "complexity_lines": 4
+        },
+        {
+          "name": "findOwner",
+          "kind": "method",
+          "start_line": 64,
+          "end_line": 70,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "OwnerController",
+          "parameters": [
+            {
+              "name": "ownerId",
+              "type": "Integer",
+              "default_value": null
+            }
+          ],
+          "return_type": "Owner",
+          "annotations": [
+            "@ModelAttribute(\"owner\")"
+          ],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "orElseThrow",
+            "findById"
+          ],
+          "docstring": null,
+          "complexity_lines": 7
+        },
+        {
+          "name": "initCreationForm",
+          "kind": "method",
+          "start_line": 72,
+          "end_line": 75,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "OwnerController",
+          "parameters": [],
+          "return_type": "String",
+          "annotations": [
+            "@GetMapping(\"/owners/new\")"
+          ],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 4
+        },
+        {
+          "name": "processCreationForm",
+          "kind": "method",
+          "start_line": 77,
+          "end_line": 87,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "OwnerController",
+          "parameters": [
+            {
+              "name": "owner",
+              "type": "Owner",
+              "default_value": null
+            },
+            {
+              "name": "result",
+              "type": "BindingResult",
+              "default_value": null
+            },
+            {
+              "name": "redirectAttributes",
+              "type": "RedirectAttributes",
+              "default_value": null
+            }
+          ],
+          "return_type": "String",
+          "annotations": [
+            "@PostMapping(\"/owners/new\")"
+          ],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "hasErrors",
+            "addFlashAttribute",
+            "save",
+            "getId"
+          ],
+          "docstring": null,
+          "complexity_lines": 11
+        },
+        {
+          "name": "initFindForm",
+          "kind": "method",
+          "start_line": 89,
+          "end_line": 92,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "OwnerController",
+          "parameters": [],
+          "return_type": "String",
+          "annotations": [
+            "@GetMapping(\"/owners/find\")"
+          ],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 4
+        },
+        {
+          "name": "processFindForm",
+          "kind": "method",
+          "start_line": 94,
+          "end_line": 130,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "OwnerController",
+          "parameters": [
+            {
+              "name": "page",
+              "type": "int",
+              "default_value": null
+            },
+            {
+              "name": "owner",
+              "type": "Owner",
+              "default_value": null
+            },
+            {
+              "name": "result",
+              "type": "BindingResult",
+              "default_value": null
+            },
+            {
+              "name": "model",
+              "type": "Model",
+              "default_value": null
+            },
+            {
+              "name": "redirectAttributes",
+              "type": "RedirectAttributes",
+              "default_value": null
+            }
+          ],
+          "return_type": "String",
+          "annotations": [
+            "@GetMapping(\"/owners\")"
+          ],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "getLastName",
+            "strip",
+            "findPaginatedForOwnersLastName",
+            "max",
+            "getTotalPages",
+            "addAttribute",
+            "isEmpty",
+            "rejectValue",
+            "getTotalElements",
+            "next",
+            "iterator",
+            "getId",
+            "addPaginationModel"
+          ],
+          "docstring": null,
+          "complexity_lines": 37
+        },
+        {
+          "name": "addPaginationModel",
+          "kind": "method",
+          "start_line": 132,
+          "end_line": 139,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "OwnerController",
+          "parameters": [
+            {
+              "name": "page",
+              "type": "int",
+              "default_value": null
+            },
+            {
+              "name": "model",
+              "type": "Model",
+              "default_value": null
+            },
+            {
+              "name": "paginated",
+              "type": "Page<Owner>",
+              "default_value": null
+            }
+          ],
+          "return_type": "String",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "getContent",
+            "addAttribute",
+            "getTotalPages",
+            "getTotalElements"
+          ],
+          "docstring": null,
+          "complexity_lines": 8
+        },
+        {
+          "name": "findPaginatedForOwnersLastName",
+          "kind": "method",
+          "start_line": 141,
+          "end_line": 146,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "OwnerController",
+          "parameters": [
+            {
+              "name": "page",
+              "type": "int",
+              "default_value": null
+            },
+            {
+              "name": "lastname",
+              "type": "String",
+              "default_value": null
+            }
+          ],
+          "return_type": "Page<Owner>",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "max",
+            "of",
+            "findByLastNameStartingWith"
+          ],
+          "docstring": null,
+          "complexity_lines": 6
+        },
+        {
+          "name": "initUpdateOwnerForm",
+          "kind": "method",
+          "start_line": 148,
+          "end_line": 151,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "OwnerController",
+          "parameters": [],
+          "return_type": "String",
+          "annotations": [
+            "@GetMapping(\"/owners/{ownerId}/edit\")"
+          ],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 4
+        },
+        {
+          "name": "processUpdateOwnerForm",
+          "kind": "method",
+          "start_line": 153,
+          "end_line": 171,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "OwnerController",
+          "parameters": [
+            {
+              "name": "owner",
+              "type": "Owner",
+              "default_value": null
+            },
+            {
+              "name": "result",
+              "type": "BindingResult",
+              "default_value": null
+            },
+            {
+              "name": "ownerId",
+              "type": "int",
+              "default_value": null
+            },
+            {
+              "name": "redirectAttributes",
+              "type": "RedirectAttributes",
+              "default_value": null
+            }
+          ],
+          "return_type": "String",
+          "annotations": [
+            "@PostMapping(\"/owners/{ownerId}/edit\")"
+          ],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "hasErrors",
+            "addFlashAttribute",
+            "equals",
+            "getId",
+            "rejectValue",
+            "setId",
+            "save"
+          ],
+          "docstring": null,
+          "complexity_lines": 19
+        },
+        {
+          "name": "showOwner",
+          "kind": "method",
+          "start_line": 178,
+          "end_line": 186,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "OwnerController",
+          "parameters": [
+            {
+              "name": "ownerId",
+              "type": "int",
+              "default_value": null
+            }
+          ],
+          "return_type": "ModelAndView",
+          "annotations": [
+            "@GetMapping(\"/owners/{ownerId}\")"
+          ],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "findById",
+            "orElseThrow",
+            "addObject"
+          ],
+          "docstring": null,
+          "complexity_lines": 9
+        }
+      ],
+      "imports": [
+        {
+          "module": "java.util.List",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 18,
+          "end_line": 18
+        },
+        {
+          "module": "java.util.Objects",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 19,
+          "end_line": 19
+        },
+        {
+          "module": "java.util.Optional",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 20,
+          "end_line": 20
+        },
+        {
+          "module": "org.springframework.data.domain.Page",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 22,
+          "end_line": 22
+        },
+        {
+          "module": "org.springframework.data.domain.PageRequest",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 23,
+          "end_line": 23
+        },
+        {
+          "module": "org.springframework.data.domain.Pageable",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 24,
+          "end_line": 24
+        },
+        {
+          "module": "org.springframework.stereotype.Controller",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 25,
+          "end_line": 25
+        },
+        {
+          "module": "org.springframework.ui.Model",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 26,
+          "end_line": 26
+        },
+        {
+          "module": "org.springframework.validation.BindingResult",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 27,
+          "end_line": 27
+        },
+        {
+          "module": "org.springframework.web.bind.WebDataBinder",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 28,
+          "end_line": 28
+        },
+        {
+          "module": "org.springframework.web.bind.annotation.GetMapping",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 29,
+          "end_line": 29
+        },
+        {
+          "module": "org.springframework.web.bind.annotation.InitBinder",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 30,
+          "end_line": 30
+        },
+        {
+          "module": "org.springframework.web.bind.annotation.ModelAttribute",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 31,
+          "end_line": 31
+        },
+        {
+          "module": "org.springframework.web.bind.annotation.PathVariable",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 32,
+          "end_line": 32
+        },
+        {
+          "module": "org.springframework.web.bind.annotation.PostMapping",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 33,
+          "end_line": 33
+        },
+        {
+          "module": "org.springframework.web.bind.annotation.RequestParam",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 34,
+          "end_line": 34
+        },
+        {
+          "module": "org.springframework.web.servlet.ModelAndView",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 35,
+          "end_line": 35
+        },
+        {
+          "module": "jakarta.validation.Valid",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 37,
+          "end_line": 37
+        },
+        {
+          "module": "org.springframework.web.servlet.mvc.support.RedirectAttributes",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 39,
+          "end_line": 39
+        }
+      ],
+      "api_endpoints": [
+        {
+          "http_method": "GET",
+          "path": "/owners/new",
+          "handler_name": "OwnerController.initCreationForm",
+          "framework": "Spring Web",
+          "start_line": 72,
+          "end_line": 75
+        },
+        {
+          "http_method": "POST",
+          "path": "/owners/new",
+          "handler_name": "OwnerController.processCreationForm",
+          "framework": "Spring Web",
+          "start_line": 77,
+          "end_line": 87
+        },
+        {
+          "http_method": "GET",
+          "path": "/owners/find",
+          "handler_name": "OwnerController.initFindForm",
+          "framework": "Spring Web",
+          "start_line": 89,
+          "end_line": 92
+        },
+        {
+          "http_method": "GET",
+          "path": "/owners",
+          "handler_name": "OwnerController.processFindForm",
+          "framework": "Spring Web",
+          "start_line": 94,
+          "end_line": 130
+        },
+        {
+          "http_method": "GET",
+          "path": "/owners/{ownerId}/edit",
+          "handler_name": "OwnerController.initUpdateOwnerForm",
+          "framework": "Spring Web",
+          "start_line": 148,
+          "end_line": 151
+        },
+        {
+          "http_method": "POST",
+          "path": "/owners/{ownerId}/edit",
+          "handler_name": "OwnerController.processUpdateOwnerForm",
+          "framework": "Spring Web",
+          "start_line": 153,
+          "end_line": 171
+        },
+        {
+          "http_method": "GET",
+          "path": "/owners/{ownerId}",
+          "handler_name": "OwnerController.showOwner",
+          "framework": "Spring Web",
+          "start_line": 178,
+          "end_line": 186
+        }
+      ],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [
+        "Imports java.util.List",
+        "Imports java.util.Objects",
+        "Imports java.util.Optional",
+        "Imports org.springframework.data.domain.Page",
+        "Imports org.springframework.data.domain.PageRequest",
+        "Imports org.springframework.data.domain.Pageable",
+        "Imports org.springframework.stereotype.Controller",
+        "Imports org.springframework.ui.Model",
+        "Imports org.springframework.validation.BindingResult",
+        "Imports org.springframework.web.bind.WebDataBinder"
+      ],
+      "syntax_errors": [],
+      "limitations": []
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+      "type": "SOURCE_CODE",
+      "language": "java",
+      "size": 2271,
+      "hash": "a2fef37a36ea424ea8780f3bc8b2d507ce2eb56d911bf64beced4266167f9afc",
+      "lines_total": 85,
+      "lines_blank": 14,
+      "lines_comment": 23,
+      "lines_code": 48,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "PARSED",
+      "llm_status": "LLM_UNAVAILABLE",
+      "purpose": "java file. Defines class/type structure: Pet; implements 6 function/method declaration(s); defines database model/table: pets.",
+      "business_logic": [],
+      "classes_count": 1,
+      "methods_count": 6,
+      "functions_count": 0,
+      "symbols_count": 11,
+      "classes": [
+        {
+          "name": "Pet",
+          "kind": "class",
+          "start_line": 44,
+          "end_line": 85,
+          "start_col": 0,
+          "end_col": 1,
+          "superclasses": [
+            "NamedEntity"
+          ],
+          "interfaces": [],
+          "annotations": [
+            "@Entity",
+            "@Table(name = \"pets\")"
+          ],
+          "fields": [],
+          "methods": [],
+          "docstring": null
+        }
+      ],
+      "functions": [],
+      "methods": [
+        {
+          "name": "setBirthDate",
+          "kind": "method",
+          "start_line": 61,
+          "end_line": 63,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "Pet",
+          "parameters": [
+            {
+              "name": "birthDate",
+              "type": "LocalDate",
+              "default_value": null
+            }
+          ],
+          "return_type": "void",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 3
+        },
+        {
+          "name": "getBirthDate",
+          "kind": "method",
+          "start_line": 65,
+          "end_line": 67,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "Pet",
+          "parameters": [],
+          "return_type": "LocalDate",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 3
+        },
+        {
+          "name": "getType",
+          "kind": "method",
+          "start_line": 69,
+          "end_line": 71,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "Pet",
+          "parameters": [],
+          "return_type": "PetType",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 3
+        },
+        {
+          "name": "setType",
+          "kind": "method",
+          "start_line": 73,
+          "end_line": 75,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "Pet",
+          "parameters": [
+            {
+              "name": "type",
+              "type": "PetType",
+              "default_value": null
+            }
+          ],
+          "return_type": "void",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 3
+        },
+        {
+          "name": "getVisits",
+          "kind": "method",
+          "start_line": 77,
+          "end_line": 79,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "Pet",
+          "parameters": [],
+          "return_type": "Collection<Visit>",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 3
+        },
+        {
+          "name": "addVisit",
+          "kind": "method",
+          "start_line": 81,
+          "end_line": 83,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "Pet",
+          "parameters": [
+            {
+              "name": "visit",
+              "type": "Visit",
+              "default_value": null
+            }
+          ],
+          "return_type": "void",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "add",
+            "getVisits"
+          ],
+          "docstring": null,
+          "complexity_lines": 3
+        }
+      ],
+      "imports": [
+        {
+          "module": "java.time.LocalDate",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 18,
+          "end_line": 18
+        },
+        {
+          "module": "java.util.Collection",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 19,
+          "end_line": 19
+        },
+        {
+          "module": "java.util.LinkedHashSet",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 20,
+          "end_line": 20
+        },
+        {
+          "module": "java.util.Set",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 21,
+          "end_line": 21
+        },
+        {
+          "module": "org.springframework.format.annotation.DateTimeFormat",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 23,
+          "end_line": 23
+        },
+        {
+          "module": "org.springframework.samples.petclinic.model.NamedEntity",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 24,
+          "end_line": 24
+        },
+        {
+          "module": "jakarta.persistence.CascadeType",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 26,
+          "end_line": 26
+        },
+        {
+          "module": "jakarta.persistence.Column",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 27,
+          "end_line": 27
+        },
+        {
+          "module": "jakarta.persistence.Entity",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 28,
+          "end_line": 28
+        },
+        {
+          "module": "jakarta.persistence.FetchType",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 29,
+          "end_line": 29
+        },
+        {
+          "module": "jakarta.persistence.JoinColumn",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 30,
+          "end_line": 30
+        },
+        {
+          "module": "jakarta.persistence.ManyToOne",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 31,
+          "end_line": 31
+        },
+        {
+          "module": "jakarta.persistence.OneToMany",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 32,
+          "end_line": 32
+        },
+        {
+          "module": "jakarta.persistence.OrderBy",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 33,
+          "end_line": 33
+        },
+        {
+          "module": "jakarta.persistence.Table",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 34,
+          "end_line": 34
+        }
+      ],
+      "api_endpoints": [],
+      "database_definitions": [
+        {
+          "name": "pets",
+          "kind": "table",
+          "fields": [],
+          "framework_or_dialect": "JPA/Hibernate",
+          "start_line": 44,
+          "end_line": 85
+        }
+      ],
+      "entry_points": [],
+      "connections": [
+        "Imports java.time.LocalDate",
+        "Imports java.util.Collection",
+        "Imports java.util.LinkedHashSet",
+        "Imports java.util.Set",
+        "Imports org.springframework.format.annotation.DateTimeFormat",
+        "Imports org.springframework.samples.petclinic.model.NamedEntity",
+        "Imports jakarta.persistence.CascadeType",
+        "Imports jakarta.persistence.Column",
+        "Imports jakarta.persistence.Entity",
+        "Imports jakarta.persistence.FetchType"
+      ],
+      "syntax_errors": [],
+      "limitations": []
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "type": "SOURCE_CODE",
+      "language": "java",
+      "size": 6791,
+      "hash": "6c8ba1847d87004da9652ccb1ee64237f9117e31e6a57cd937539d2092d05e1b",
+      "lines_total": 207,
+      "lines_blank": 32,
+      "lines_comment": 28,
+      "lines_code": 147,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "PARSED",
+      "llm_status": "LLM_UNAVAILABLE",
+      "purpose": "java file. Defines class/type structure: PetController; implements 11 function/method declaration(s); exposes 4 HTTP API endpoint(s).",
+      "business_logic": [],
+      "classes_count": 1,
+      "methods_count": 11,
+      "functions_count": 0,
+      "symbols_count": 20,
+      "classes": [
+        {
+          "name": "PetController",
+          "kind": "class",
+          "start_line": 47,
+          "end_line": 207,
+          "start_col": 0,
+          "end_col": 1,
+          "superclasses": [],
+          "interfaces": [],
+          "annotations": [
+            "@Controller",
+            "@RequestMapping(\"/owners/{ownerId}\")"
+          ],
+          "fields": [],
+          "methods": [],
+          "docstring": null
+        }
+      ],
+      "functions": [],
+      "methods": [
+        {
+          "name": "populatePetTypes",
+          "kind": "method",
+          "start_line": 62,
+          "end_line": 65,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "PetController",
+          "parameters": [],
+          "return_type": "Collection<PetType>",
+          "annotations": [
+            "@ModelAttribute(\"types\")"
+          ],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "findPetTypes"
+          ],
+          "docstring": null,
+          "complexity_lines": 4
+        },
+        {
+          "name": "findOwner",
+          "kind": "method",
+          "start_line": 67,
+          "end_line": 73,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "PetController",
+          "parameters": [
+            {
+              "name": "ownerId",
+              "type": "int",
+              "default_value": null
+            }
+          ],
+          "return_type": "Owner",
+          "annotations": [
+            "@ModelAttribute(\"owner\")"
+          ],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "findById",
+            "orElseThrow"
+          ],
+          "docstring": null,
+          "complexity_lines": 7
+        },
+        {
+          "name": "findPet",
+          "kind": "method",
+          "start_line": 75,
+          "end_line": 87,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "PetController",
+          "parameters": [
+            {
+              "name": "ownerId",
+              "type": "int",
+              "default_value": null
+            },
+            {
+              "name": "petId",
+              "type": "Integer",
+              "default_value": null
+            }
+          ],
+          "return_type": "Pet",
+          "annotations": [
+            "@ModelAttribute(\"pet\")"
+          ],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "findById",
+            "orElseThrow",
+            "getPet"
+          ],
+          "docstring": null,
+          "complexity_lines": 13
+        },
+        {
+          "name": "initOwnerBinder",
+          "kind": "method",
+          "start_line": 89,
+          "end_line": 92,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "PetController",
+          "parameters": [
+            {
+              "name": "dataBinder",
+              "type": "WebDataBinder",
+              "default_value": null
+            }
+          ],
+          "return_type": "void",
+          "annotations": [
+            "@InitBinder(\"owner\")"
+          ],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "setDisallowedFields"
+          ],
+          "docstring": null,
+          "complexity_lines": 4
+        },
+        {
+          "name": "initPetBinder",
+          "kind": "method",
+          "start_line": 94,
+          "end_line": 98,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "PetController",
+          "parameters": [
+            {
+              "name": "dataBinder",
+              "type": "WebDataBinder",
+              "default_value": null
+            }
+          ],
+          "return_type": "void",
+          "annotations": [
+            "@InitBinder(\"pet\")"
+          ],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "setValidator",
+            "setDisallowedFields"
+          ],
+          "docstring": null,
+          "complexity_lines": 5
+        },
+        {
+          "name": "initCreationForm",
+          "kind": "method",
+          "start_line": 100,
+          "end_line": 105,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "PetController",
+          "parameters": [
+            {
+              "name": "owner",
+              "type": "Owner",
+              "default_value": null
+            },
+            {
+              "name": "model",
+              "type": "ModelMap",
+              "default_value": null
+            }
+          ],
+          "return_type": "String",
+          "annotations": [
+            "@GetMapping(\"/pets/new\")"
+          ],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "addPet"
+          ],
+          "docstring": null,
+          "complexity_lines": 6
+        },
+        {
+          "name": "processCreationForm",
+          "kind": "method",
+          "start_line": 107,
+          "end_line": 137,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "PetController",
+          "parameters": [
+            {
+              "name": "owner",
+              "type": "Owner",
+              "default_value": null
+            },
+            {
+              "name": "pet",
+              "type": "Pet",
+              "default_value": null
+            },
+            {
+              "name": "result",
+              "type": "BindingResult",
+              "default_value": null
+            },
+            {
+              "name": "redirectAttributes",
+              "type": "RedirectAttributes",
+              "default_value": null
+            }
+          ],
+          "return_type": "String",
+          "annotations": [
+            "@PostMapping(\"/pets/new\")"
+          ],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "hasText",
+            "getName",
+            "isNew",
+            "getPet",
+            "rejectValue",
+            "now",
+            "getBirthDate",
+            "isAfter",
+            "hasErrors",
+            "addPet",
+            "saveAndFlush",
+            "isDuplicatePetNameViolation",
+            "addFlashAttribute"
+          ],
+          "docstring": null,
+          "complexity_lines": 31
+        },
+        {
+          "name": "initUpdateForm",
+          "kind": "method",
+          "start_line": 139,
+          "end_line": 142,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "PetController",
+          "parameters": [],
+          "return_type": "String",
+          "annotations": [
+            "@GetMapping(\"/pets/{petId}/edit\")"
+          ],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 4
+        },
+        {
+          "name": "processUpdateForm",
+          "kind": "method",
+          "start_line": 144,
+          "end_line": 179,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "PetController",
+          "parameters": [
+            {
+              "name": "owner",
+              "type": "Owner",
+              "default_value": null
+            },
+            {
+              "name": "pet",
+              "type": "Pet",
+              "default_value": null
+            },
+            {
+              "name": "result",
+              "type": "BindingResult",
+              "default_value": null
+            },
+            {
+              "name": "redirectAttributes",
+              "type": "RedirectAttributes",
+              "default_value": null
+            }
+          ],
+          "return_type": "String",
+          "annotations": [
+            "@PostMapping(\"/pets/{petId}/edit\")"
+          ],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "getName",
+            "hasText",
+            "getPet",
+            "equals",
+            "getId",
+            "rejectValue",
+            "now",
+            "getBirthDate",
+            "isAfter",
+            "hasErrors",
+            "updatePetDetails",
+            "isDuplicatePetNameViolation",
+            "addFlashAttribute"
+          ],
+          "docstring": null,
+          "complexity_lines": 36
+        },
+        {
+          "name": "updatePetDetails",
+          "kind": "method",
+          "start_line": 186,
+          "end_line": 200,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "PetController",
+          "parameters": [
+            {
+              "name": "owner",
+              "type": "Owner",
+              "default_value": null
+            },
+            {
+              "name": "pet",
+              "type": "Pet",
+              "default_value": null
+            }
+          ],
+          "return_type": "void",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "getId",
+            "state",
+            "getPet",
+            "setName",
+            "getName",
+            "setBirthDate",
+            "getBirthDate",
+            "setType",
+            "getType",
+            "addPet",
+            "saveAndFlush"
+          ],
+          "docstring": null,
+          "complexity_lines": 15
+        },
+        {
+          "name": "isDuplicatePetNameViolation",
+          "kind": "method",
+          "start_line": 202,
+          "end_line": 205,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "PetController",
+          "parameters": [
+            {
+              "name": "ex",
+              "type": "DataIntegrityViolationException",
+              "default_value": null
+            }
+          ],
+          "return_type": "boolean",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "getMessage",
+            "contains",
+            "toLowerCase"
+          ],
+          "docstring": null,
+          "complexity_lines": 4
+        }
+      ],
+      "imports": [
+        {
+          "module": "java.time.LocalDate",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 18,
+          "end_line": 18
+        },
+        {
+          "module": "java.util.Collection",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 19,
+          "end_line": 19
+        },
+        {
+          "module": "java.util.Objects",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 20,
+          "end_line": 20
+        },
+        {
+          "module": "java.util.Optional",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 21,
+          "end_line": 21
+        },
+        {
+          "module": "org.springframework.dao.DataIntegrityViolationException",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 23,
+          "end_line": 23
+        },
+        {
+          "module": "org.springframework.stereotype.Controller",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 24,
+          "end_line": 24
+        },
+        {
+          "module": "org.springframework.ui.ModelMap",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 25,
+          "end_line": 25
+        },
+        {
+          "module": "org.springframework.util.Assert",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 26,
+          "end_line": 26
+        },
+        {
+          "module": "org.springframework.util.StringUtils",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 27,
+          "end_line": 27
+        },
+        {
+          "module": "org.springframework.validation.BindingResult",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 28,
+          "end_line": 28
+        },
+        {
+          "module": "org.springframework.web.bind.WebDataBinder",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 29,
+          "end_line": 29
+        },
+        {
+          "module": "org.springframework.web.bind.annotation.GetMapping",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 30,
+          "end_line": 30
+        },
+        {
+          "module": "org.springframework.web.bind.annotation.InitBinder",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 31,
+          "end_line": 31
+        },
+        {
+          "module": "org.springframework.web.bind.annotation.ModelAttribute",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 32,
+          "end_line": 32
+        },
+        {
+          "module": "org.springframework.web.bind.annotation.PathVariable",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 33,
+          "end_line": 33
+        },
+        {
+          "module": "org.springframework.web.bind.annotation.PostMapping",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 34,
+          "end_line": 34
+        },
+        {
+          "module": "org.springframework.web.bind.annotation.RequestMapping",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 35,
+          "end_line": 35
+        },
+        {
+          "module": "jakarta.validation.Valid",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 37,
+          "end_line": 37
+        },
+        {
+          "module": "org.springframework.web.servlet.mvc.support.RedirectAttributes",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 39,
+          "end_line": 39
+        }
+      ],
+      "api_endpoints": [
+        {
+          "http_method": "GET",
+          "path": "/owners/{ownerId}/pets/new",
+          "handler_name": "PetController.initCreationForm",
+          "framework": "Spring Web",
+          "start_line": 100,
+          "end_line": 105
+        },
+        {
+          "http_method": "POST",
+          "path": "/owners/{ownerId}/pets/new",
+          "handler_name": "PetController.processCreationForm",
+          "framework": "Spring Web",
+          "start_line": 107,
+          "end_line": 137
+        },
+        {
+          "http_method": "GET",
+          "path": "/owners/{ownerId}/pets/{petId}/edit",
+          "handler_name": "PetController.initUpdateForm",
+          "framework": "Spring Web",
+          "start_line": 139,
+          "end_line": 142
+        },
+        {
+          "http_method": "POST",
+          "path": "/owners/{ownerId}/pets/{petId}/edit",
+          "handler_name": "PetController.processUpdateForm",
+          "framework": "Spring Web",
+          "start_line": 144,
+          "end_line": 179
+        }
+      ],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [
+        "Imports java.time.LocalDate",
+        "Imports java.util.Collection",
+        "Imports java.util.Objects",
+        "Imports java.util.Optional",
+        "Imports org.springframework.dao.DataIntegrityViolationException",
+        "Imports org.springframework.stereotype.Controller",
+        "Imports org.springframework.ui.ModelMap",
+        "Imports org.springframework.util.Assert",
+        "Imports org.springframework.util.StringUtils",
+        "Imports org.springframework.validation.BindingResult"
+      ],
+      "syntax_errors": [],
+      "limitations": []
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/owner/PetType.java",
+      "type": "SOURCE_CODE",
+      "language": "java",
+      "size": 981,
+      "hash": "8f6b033527bb9fcb3887bd5937e83616307ba9ae2b85c0b46c63cd0722b5c6a6",
+      "lines_total": 30,
+      "lines_blank": 4,
+      "lines_comment": 18,
+      "lines_code": 8,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "PARSED",
+      "llm_status": "LLM_UNAVAILABLE",
+      "purpose": "java file. Defines class/type structure: PetType; defines database model/table: types.",
+      "business_logic": [],
+      "classes_count": 1,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 2,
+      "classes": [
+        {
+          "name": "PetType",
+          "kind": "class",
+          "start_line": 26,
+          "end_line": 30,
+          "start_col": 0,
+          "end_col": 1,
+          "superclasses": [
+            "NamedEntity"
+          ],
+          "interfaces": [],
+          "annotations": [
+            "@Entity",
+            "@Table(name = \"types\")"
+          ],
+          "fields": [],
+          "methods": [],
+          "docstring": null
+        }
+      ],
+      "functions": [],
+      "methods": [],
+      "imports": [
+        {
+          "module": "org.springframework.samples.petclinic.model.NamedEntity",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 18,
+          "end_line": 18
+        },
+        {
+          "module": "jakarta.persistence.Entity",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 20,
+          "end_line": 20
+        },
+        {
+          "module": "jakarta.persistence.Table",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 21,
+          "end_line": 21
+        }
+      ],
+      "api_endpoints": [],
+      "database_definitions": [
+        {
+          "name": "types",
+          "kind": "table",
+          "fields": [],
+          "framework_or_dialect": "JPA/Hibernate",
+          "start_line": 26,
+          "end_line": 30
+        }
+      ],
+      "entry_points": [],
+      "connections": [
+        "Imports org.springframework.samples.petclinic.model.NamedEntity",
+        "Imports jakarta.persistence.Entity",
+        "Imports jakarta.persistence.Table"
+      ],
+      "syntax_errors": [],
+      "limitations": []
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/owner/Visit.java",
+      "type": "SOURCE_CODE",
+      "language": "java",
+      "size": 1830,
+      "hash": "3bd0439f3065032b10b983f54f15f3d0a8f680790b52df0ed184e38195a4dc11",
+      "lines_total": 70,
+      "lines_blank": 12,
+      "lines_comment": 24,
+      "lines_code": 34,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "PARSED",
+      "llm_status": "LLM_UNAVAILABLE",
+      "purpose": "java file. Defines class/type structure: Visit; implements 4 function/method declaration(s); defines database model/table: visits.",
+      "business_logic": [],
+      "classes_count": 1,
+      "methods_count": 4,
+      "functions_count": 0,
+      "symbols_count": 9,
+      "classes": [
+        {
+          "name": "Visit",
+          "kind": "class",
+          "start_line": 35,
+          "end_line": 70,
+          "start_col": 0,
+          "end_col": 1,
+          "superclasses": [
+            "BaseEntity"
+          ],
+          "interfaces": [],
+          "annotations": [
+            "@Entity",
+            "@Table(name = \"visits\")"
+          ],
+          "fields": [],
+          "methods": [],
+          "docstring": null
+        }
+      ],
+      "functions": [],
+      "methods": [
+        {
+          "name": "getDate",
+          "kind": "method",
+          "start_line": 54,
+          "end_line": 56,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "Visit",
+          "parameters": [],
+          "return_type": "LocalDate",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 3
+        },
+        {
+          "name": "setDate",
+          "kind": "method",
+          "start_line": 58,
+          "end_line": 60,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "Visit",
+          "parameters": [
+            {
+              "name": "date",
+              "type": "LocalDate",
+              "default_value": null
+            }
+          ],
+          "return_type": "void",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 3
+        },
+        {
+          "name": "getDescription",
+          "kind": "method",
+          "start_line": 62,
+          "end_line": 64,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "Visit",
+          "parameters": [],
+          "return_type": "String",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 3
+        },
+        {
+          "name": "setDescription",
+          "kind": "method",
+          "start_line": 66,
+          "end_line": 68,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "Visit",
+          "parameters": [
+            {
+              "name": "description",
+              "type": "String",
+              "default_value": null
+            }
+          ],
+          "return_type": "void",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 3
+        }
+      ],
+      "imports": [
+        {
+          "module": "java.time.LocalDate",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 18,
+          "end_line": 18
+        },
+        {
+          "module": "org.springframework.format.annotation.DateTimeFormat",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 20,
+          "end_line": 20
+        },
+        {
+          "module": "org.springframework.samples.petclinic.model.BaseEntity",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 21,
+          "end_line": 21
+        },
+        {
+          "module": "jakarta.persistence.Column",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 23,
+          "end_line": 23
+        },
+        {
+          "module": "jakarta.persistence.Entity",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 24,
+          "end_line": 24
+        },
+        {
+          "module": "jakarta.persistence.Table",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 25,
+          "end_line": 25
+        },
+        {
+          "module": "jakarta.validation.constraints.NotBlank",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 26,
+          "end_line": 26
+        },
+        {
+          "module": "jakarta.validation.constraints.Size",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 27,
+          "end_line": 27
+        }
+      ],
+      "api_endpoints": [],
+      "database_definitions": [
+        {
+          "name": "visits",
+          "kind": "table",
+          "fields": [],
+          "framework_or_dialect": "JPA/Hibernate",
+          "start_line": 35,
+          "end_line": 70
+        }
+      ],
+      "entry_points": [],
+      "connections": [
+        "Imports java.time.LocalDate",
+        "Imports org.springframework.format.annotation.DateTimeFormat",
+        "Imports org.springframework.samples.petclinic.model.BaseEntity",
+        "Imports jakarta.persistence.Column",
+        "Imports jakarta.persistence.Entity",
+        "Imports jakarta.persistence.Table",
+        "Imports jakarta.validation.constraints.NotBlank",
+        "Imports jakarta.validation.constraints.Size"
+      ],
+      "syntax_errors": [],
+      "limitations": []
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+      "type": "SOURCE_CODE",
+      "language": "java",
+      "size": 3903,
+      "hash": "623831d143a61cbe627477f9030428138f3818f5868fddfcd5f6a5c82cee1310",
+      "lines_total": 114,
+      "lines_blank": 16,
+      "lines_comment": 34,
+      "lines_code": 64,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "PARSED",
+      "llm_status": "LLM_UNAVAILABLE",
+      "purpose": "java file. Defines class/type structure: VisitController; implements 5 function/method declaration(s); exposes 2 HTTP API endpoint(s).",
+      "business_logic": [],
+      "classes_count": 1,
+      "methods_count": 5,
+      "functions_count": 0,
+      "symbols_count": 10,
+      "classes": [
+        {
+          "name": "VisitController",
+          "kind": "class",
+          "start_line": 42,
+          "end_line": 114,
+          "start_col": 0,
+          "end_col": 1,
+          "superclasses": [],
+          "interfaces": [],
+          "annotations": [
+            "@Controller"
+          ],
+          "fields": [],
+          "methods": [],
+          "docstring": null
+        }
+      ],
+      "functions": [],
+      "methods": [
+        {
+          "name": "setAllowedFields",
+          "kind": "method",
+          "start_line": 51,
+          "end_line": 54,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "VisitController",
+          "parameters": [
+            {
+              "name": "dataBinder",
+              "type": "WebDataBinder",
+              "default_value": null
+            }
+          ],
+          "return_type": "void",
+          "annotations": [
+            "@InitBinder"
+          ],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "setDisallowedFields"
+          ],
+          "docstring": null,
+          "complexity_lines": 4
+        },
+        {
+          "name": "loadPetWithVisit",
+          "kind": "method",
+          "start_line": 63,
+          "end_line": 81,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "VisitController",
+          "parameters": [
+            {
+              "name": "ownerId",
+              "type": "int",
+              "default_value": null
+            },
+            {
+              "name": "petId",
+              "type": "int",
+              "default_value": null
+            },
+            {
+              "name": "model",
+              "type": "Map<String, Object>",
+              "default_value": null
+            }
+          ],
+          "return_type": "Visit",
+          "annotations": [
+            "@ModelAttribute(\"visit\")"
+          ],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "findById",
+            "orElseThrow",
+            "getPet",
+            "put",
+            "addVisit"
+          ],
+          "docstring": null,
+          "complexity_lines": 19
+        },
+        {
+          "name": "minVisitDate",
+          "kind": "method",
+          "start_line": 83,
+          "end_line": 86,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "VisitController",
+          "parameters": [],
+          "return_type": "LocalDate",
+          "annotations": [
+            "@ModelAttribute(\"minVisitDate\")"
+          ],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "plusDays",
+            "now"
+          ],
+          "docstring": null,
+          "complexity_lines": 4
+        },
+        {
+          "name": "initNewVisitForm",
+          "kind": "method",
+          "start_line": 90,
+          "end_line": 93,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "VisitController",
+          "parameters": [],
+          "return_type": "String",
+          "annotations": [
+            "@GetMapping(\"/owners/{ownerId}/pets/{petId}/visits/new\")"
+          ],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 4
+        },
+        {
+          "name": "processNewVisitForm",
+          "kind": "method",
+          "start_line": 97,
+          "end_line": 112,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "VisitController",
+          "parameters": [
+            {
+              "name": "owner",
+              "type": "Owner",
+              "default_value": null
+            },
+            {
+              "name": "petId",
+              "type": "int",
+              "default_value": null
+            },
+            {
+              "name": "visit",
+              "type": "Visit",
+              "default_value": null
+            },
+            {
+              "name": "result",
+              "type": "BindingResult",
+              "default_value": null
+            },
+            {
+              "name": "redirectAttributes",
+              "type": "RedirectAttributes",
+              "default_value": null
+            }
+          ],
+          "return_type": "String",
+          "annotations": [
+            "@PostMapping(\"/owners/{ownerId}/pets/{petId}/visits/new\")"
+          ],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "getDate",
+            "isAfter",
+            "now",
+            "rejectValue",
+            "hasErrors",
+            "addVisit",
+            "save",
+            "addFlashAttribute"
+          ],
+          "docstring": null,
+          "complexity_lines": 16
+        }
+      ],
+      "imports": [
+        {
+          "module": "java.time.LocalDate",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 18,
+          "end_line": 18
+        },
+        {
+          "module": "java.util.Map",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 19,
+          "end_line": 19
+        },
+        {
+          "module": "java.util.Optional",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 20,
+          "end_line": 20
+        },
+        {
+          "module": "org.springframework.stereotype.Controller",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 22,
+          "end_line": 22
+        },
+        {
+          "module": "org.springframework.validation.BindingResult",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 23,
+          "end_line": 23
+        },
+        {
+          "module": "org.springframework.web.bind.WebDataBinder",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 24,
+          "end_line": 24
+        },
+        {
+          "module": "org.springframework.web.bind.annotation.GetMapping",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 25,
+          "end_line": 25
+        },
+        {
+          "module": "org.springframework.web.bind.annotation.InitBinder",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 26,
+          "end_line": 26
+        },
+        {
+          "module": "org.springframework.web.bind.annotation.ModelAttribute",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 27,
+          "end_line": 27
+        },
+        {
+          "module": "org.springframework.web.bind.annotation.PathVariable",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 28,
+          "end_line": 28
+        },
+        {
+          "module": "org.springframework.web.bind.annotation.PostMapping",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 29,
+          "end_line": 29
+        },
+        {
+          "module": "jakarta.validation.Valid",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 31,
+          "end_line": 31
+        },
+        {
+          "module": "org.springframework.web.servlet.mvc.support.RedirectAttributes",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 32,
+          "end_line": 32
+        }
+      ],
+      "api_endpoints": [
+        {
+          "http_method": "GET",
+          "path": "/owners/{ownerId}/pets/{petId}/visits/new",
+          "handler_name": "VisitController.initNewVisitForm",
+          "framework": "Spring Web",
+          "start_line": 90,
+          "end_line": 93
+        },
+        {
+          "http_method": "POST",
+          "path": "/owners/{ownerId}/pets/{petId}/visits/new",
+          "handler_name": "VisitController.processNewVisitForm",
+          "framework": "Spring Web",
+          "start_line": 97,
+          "end_line": 112
+        }
+      ],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [
+        "Imports java.time.LocalDate",
+        "Imports java.util.Map",
+        "Imports java.util.Optional",
+        "Imports org.springframework.stereotype.Controller",
+        "Imports org.springframework.validation.BindingResult",
+        "Imports org.springframework.web.bind.WebDataBinder",
+        "Imports org.springframework.web.bind.annotation.GetMapping",
+        "Imports org.springframework.web.bind.annotation.InitBinder",
+        "Imports org.springframework.web.bind.annotation.ModelAttribute",
+        "Imports org.springframework.web.bind.annotation.PathVariable"
+      ],
+      "syntax_errors": [],
+      "limitations": []
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/system/CrashController.java",
+      "type": "SOURCE_CODE",
+      "language": "java",
+      "size": 1241,
+      "hash": "3ea373f2603ef9e9797833953a2bbe12a51e95aaa00cfc6bb2e7c041b4d70eca",
+      "lines_total": 37,
+      "lines_blank": 4,
+      "lines_comment": 22,
+      "lines_code": 11,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "PARSED",
+      "llm_status": "LLM_UNAVAILABLE",
+      "purpose": "java file. Defines class/type structure: CrashController; implements 1 function/method declaration(s); exposes 1 HTTP API endpoint(s).",
+      "business_logic": [],
+      "classes_count": 1,
+      "methods_count": 1,
+      "functions_count": 0,
+      "symbols_count": 3,
+      "classes": [
+        {
+          "name": "CrashController",
+          "kind": "class",
+          "start_line": 28,
+          "end_line": 37,
+          "start_col": 0,
+          "end_col": 1,
+          "superclasses": [],
+          "interfaces": [],
+          "annotations": [
+            "@Controller"
+          ],
+          "fields": [],
+          "methods": [],
+          "docstring": null
+        }
+      ],
+      "functions": [],
+      "methods": [
+        {
+          "name": "triggerException",
+          "kind": "method",
+          "start_line": 31,
+          "end_line": 35,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "CrashController",
+          "parameters": [],
+          "return_type": "String",
+          "annotations": [
+            "@GetMapping(\"/oups\")"
+          ],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 5
+        }
+      ],
+      "imports": [
+        {
+          "module": "org.springframework.stereotype.Controller",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 18,
+          "end_line": 18
+        },
+        {
+          "module": "org.springframework.web.bind.annotation.GetMapping",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 19,
+          "end_line": 19
+        }
+      ],
+      "api_endpoints": [
+        {
+          "http_method": "GET",
+          "path": "/oups",
+          "handler_name": "CrashController.triggerException",
+          "framework": "Spring Web",
+          "start_line": 31,
+          "end_line": 35
+        }
+      ],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [
+        "Imports org.springframework.stereotype.Controller",
+        "Imports org.springframework.web.bind.annotation.GetMapping"
+      ],
+      "syntax_errors": [],
+      "limitations": []
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/system/WelcomeController.java",
+      "type": "SOURCE_CODE",
+      "language": "java",
+      "size": 928,
+      "hash": "fb89f3b743372327f55ab72b31b8633fc78a30a3b2097f02ada68ec8718e6393",
+      "lines_total": 30,
+      "lines_blank": 5,
+      "lines_comment": 15,
+      "lines_code": 10,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "PARSED",
+      "llm_status": "LLM_UNAVAILABLE",
+      "purpose": "java file. Defines class/type structure: WelcomeController; implements 1 function/method declaration(s); exposes 1 HTTP API endpoint(s).",
+      "business_logic": [],
+      "classes_count": 1,
+      "methods_count": 1,
+      "functions_count": 0,
+      "symbols_count": 3,
+      "classes": [
+        {
+          "name": "WelcomeController",
+          "kind": "class",
+          "start_line": 22,
+          "end_line": 30,
+          "start_col": 0,
+          "end_col": 1,
+          "superclasses": [],
+          "interfaces": [],
+          "annotations": [
+            "@Controller"
+          ],
+          "fields": [],
+          "methods": [],
+          "docstring": null
+        }
+      ],
+      "functions": [],
+      "methods": [
+        {
+          "name": "welcome",
+          "kind": "method",
+          "start_line": 25,
+          "end_line": 28,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "WelcomeController",
+          "parameters": [],
+          "return_type": "String",
+          "annotations": [
+            "@GetMapping(\"/\")"
+          ],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 4
+        }
+      ],
+      "imports": [
+        {
+          "module": "org.springframework.stereotype.Controller",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 19,
+          "end_line": 19
+        },
+        {
+          "module": "org.springframework.web.bind.annotation.GetMapping",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 20,
+          "end_line": 20
+        }
+      ],
+      "api_endpoints": [
+        {
+          "http_method": "GET",
+          "path": "/",
+          "handler_name": "WelcomeController.welcome",
+          "framework": "Spring Web",
+          "start_line": 25,
+          "end_line": 28
+        }
+      ],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [
+        "Imports org.springframework.stereotype.Controller",
+        "Imports org.springframework.web.bind.annotation.GetMapping"
+      ],
+      "syntax_errors": [],
+      "limitations": []
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/vet/Specialty.java",
+      "type": "SOURCE_CODE",
+      "language": "java",
+      "size": 1030,
+      "hash": "7190f03d5b8e4d0db1d484d068ed9f1d8247e99a3a3eda6496409f13ee8f05c2",
+      "lines_total": 32,
+      "lines_blank": 4,
+      "lines_comment": 20,
+      "lines_code": 8,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "PARSED",
+      "llm_status": "LLM_UNAVAILABLE",
+      "purpose": "java file. Defines class/type structure: Specialty; defines database model/table: specialties.",
+      "business_logic": [],
+      "classes_count": 1,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 2,
+      "classes": [
+        {
+          "name": "Specialty",
+          "kind": "class",
+          "start_line": 28,
+          "end_line": 32,
+          "start_col": 0,
+          "end_col": 1,
+          "superclasses": [
+            "NamedEntity"
+          ],
+          "interfaces": [],
+          "annotations": [
+            "@Entity",
+            "@Table(name = \"specialties\")"
+          ],
+          "fields": [],
+          "methods": [],
+          "docstring": null
+        }
+      ],
+      "functions": [],
+      "methods": [],
+      "imports": [
+        {
+          "module": "org.springframework.samples.petclinic.model.NamedEntity",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 18,
+          "end_line": 18
+        },
+        {
+          "module": "jakarta.persistence.Entity",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 20,
+          "end_line": 20
+        },
+        {
+          "module": "jakarta.persistence.Table",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 21,
+          "end_line": 21
+        }
+      ],
+      "api_endpoints": [],
+      "database_definitions": [
+        {
+          "name": "specialties",
+          "kind": "table",
+          "fields": [],
+          "framework_or_dialect": "JPA/Hibernate",
+          "start_line": 28,
+          "end_line": 32
+        }
+      ],
+      "entry_points": [],
+      "connections": [
+        "Imports org.springframework.samples.petclinic.model.NamedEntity",
+        "Imports jakarta.persistence.Entity",
+        "Imports jakarta.persistence.Table"
+      ],
+      "syntax_errors": [],
+      "limitations": []
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+      "type": "SOURCE_CODE",
+      "language": "java",
+      "size": 2264,
+      "hash": "e22c3b4ea8f5d169d184b94830273a65a9b7659579f4c12a57d22c42b835c595",
+      "lines_total": 74,
+      "lines_blank": 10,
+      "lines_comment": 23,
+      "lines_code": 41,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "PARSED",
+      "llm_status": "LLM_UNAVAILABLE",
+      "purpose": "java file. Defines class/type structure: Vet; implements 4 function/method declaration(s); defines database model/table: vets.",
+      "business_logic": [],
+      "classes_count": 1,
+      "methods_count": 4,
+      "functions_count": 0,
+      "symbols_count": 7,
+      "classes": [
+        {
+          "name": "Vet",
+          "kind": "class",
+          "start_line": 43,
+          "end_line": 74,
+          "start_col": 0,
+          "end_col": 1,
+          "superclasses": [
+            "Person"
+          ],
+          "interfaces": [],
+          "annotations": [
+            "@Entity",
+            "@Table(name = \"vets\")"
+          ],
+          "fields": [],
+          "methods": [],
+          "docstring": null
+        }
+      ],
+      "functions": [],
+      "methods": [
+        {
+          "name": "getSpecialtiesInternal",
+          "kind": "method",
+          "start_line": 52,
+          "end_line": 57,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "Vet",
+          "parameters": [],
+          "return_type": "Set<Specialty>",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 6
+        },
+        {
+          "name": "getSpecialties",
+          "kind": "method",
+          "start_line": 59,
+          "end_line": 64,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "Vet",
+          "parameters": [],
+          "return_type": "List<Specialty>",
+          "annotations": [
+            "@XmlElement"
+          ],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "collect",
+            "sorted",
+            "stream",
+            "getSpecialtiesInternal",
+            "comparing",
+            "toList"
+          ],
+          "docstring": null,
+          "complexity_lines": 6
+        },
+        {
+          "name": "getNrOfSpecialties",
+          "kind": "method",
+          "start_line": 66,
+          "end_line": 68,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "Vet",
+          "parameters": [],
+          "return_type": "int",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "size",
+            "getSpecialtiesInternal"
+          ],
+          "docstring": null,
+          "complexity_lines": 3
+        },
+        {
+          "name": "addSpecialty",
+          "kind": "method",
+          "start_line": 70,
+          "end_line": 72,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "Vet",
+          "parameters": [
+            {
+              "name": "specialty",
+              "type": "Specialty",
+              "default_value": null
+            }
+          ],
+          "return_type": "void",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "add",
+            "getSpecialtiesInternal"
+          ],
+          "docstring": null,
+          "complexity_lines": 3
+        }
+      ],
+      "imports": [
+        {
+          "module": "java.util.Comparator",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 18,
+          "end_line": 18
+        },
+        {
+          "module": "java.util.HashSet",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 19,
+          "end_line": 19
+        },
+        {
+          "module": "java.util.List",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 20,
+          "end_line": 20
+        },
+        {
+          "module": "java.util.Set",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 21,
+          "end_line": 21
+        },
+        {
+          "module": "java.util.stream.Collectors",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 22,
+          "end_line": 22
+        },
+        {
+          "module": "org.springframework.samples.petclinic.model.NamedEntity",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 24,
+          "end_line": 24
+        },
+        {
+          "module": "org.springframework.samples.petclinic.model.Person",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 25,
+          "end_line": 25
+        },
+        {
+          "module": "jakarta.persistence.Entity",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 27,
+          "end_line": 27
+        },
+        {
+          "module": "jakarta.persistence.FetchType",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 28,
+          "end_line": 28
+        },
+        {
+          "module": "jakarta.persistence.JoinColumn",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 29,
+          "end_line": 29
+        },
+        {
+          "module": "jakarta.persistence.JoinTable",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 30,
+          "end_line": 30
+        },
+        {
+          "module": "jakarta.persistence.ManyToMany",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 31,
+          "end_line": 31
+        },
+        {
+          "module": "jakarta.persistence.Table",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 32,
+          "end_line": 32
+        },
+        {
+          "module": "jakarta.xml.bind.annotation.XmlElement",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 33,
+          "end_line": 33
+        }
+      ],
+      "api_endpoints": [],
+      "database_definitions": [
+        {
+          "name": "vets",
+          "kind": "table",
+          "fields": [],
+          "framework_or_dialect": "JPA/Hibernate",
+          "start_line": 43,
+          "end_line": 74
+        }
+      ],
+      "entry_points": [],
+      "connections": [
+        "Imports java.util.Comparator",
+        "Imports java.util.HashSet",
+        "Imports java.util.List",
+        "Imports java.util.Set",
+        "Imports java.util.stream.Collectors",
+        "Imports org.springframework.samples.petclinic.model.NamedEntity",
+        "Imports org.springframework.samples.petclinic.model.Person",
+        "Imports jakarta.persistence.Entity",
+        "Imports jakarta.persistence.FetchType",
+        "Imports jakarta.persistence.JoinColumn"
+      ],
+      "syntax_errors": [],
+      "limitations": []
+    },
+    {
+      "path": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+      "type": "SOURCE_CODE",
+      "language": "java",
+      "size": 2855,
+      "hash": "db52eec984411659d5cd17fdb6305f8984558616fdee87c9298de1a9171f7003",
+      "lines_total": 81,
+      "lines_blank": 10,
+      "lines_comment": 23,
+      "lines_code": 48,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "PARSED",
+      "llm_status": "LLM_UNAVAILABLE",
+      "purpose": "java file. Defines class/type structure: VetController; implements 4 function/method declaration(s); exposes 2 HTTP API endpoint(s).",
+      "business_logic": [],
+      "classes_count": 1,
+      "methods_count": 4,
+      "functions_count": 0,
+      "symbols_count": 9,
+      "classes": [
+        {
+          "name": "VetController",
+          "kind": "class",
+          "start_line": 36,
+          "end_line": 81,
+          "start_col": 0,
+          "end_col": 1,
+          "superclasses": [],
+          "interfaces": [],
+          "annotations": [
+            "@Controller"
+          ],
+          "fields": [],
+          "methods": [],
+          "docstring": null
+        }
+      ],
+      "functions": [],
+      "methods": [
+        {
+          "name": "showVetList",
+          "kind": "method",
+          "start_line": 45,
+          "end_line": 54,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "VetController",
+          "parameters": [
+            {
+              "name": "page",
+              "type": "int",
+              "default_value": null
+            },
+            {
+              "name": "model",
+              "type": "Model",
+              "default_value": null
+            },
+            {
+              "name": "redirectAttributes",
+              "type": "RedirectAttributes",
+              "default_value": null
+            }
+          ],
+          "return_type": "String",
+          "annotations": [
+            "@GetMapping(\"/vets.html\")"
+          ],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "findPaginated",
+            "max",
+            "getTotalPages",
+            "addAttribute",
+            "addPaginationModel"
+          ],
+          "docstring": null,
+          "complexity_lines": 10
+        },
+        {
+          "name": "addPaginationModel",
+          "kind": "method",
+          "start_line": 56,
+          "end_line": 63,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "VetController",
+          "parameters": [
+            {
+              "name": "page",
+              "type": "int",
+              "default_value": null
+            },
+            {
+              "name": "paginated",
+              "type": "Page<Vet>",
+              "default_value": null
+            },
+            {
+              "name": "model",
+              "type": "Model",
+              "default_value": null
+            }
+          ],
+          "return_type": "String",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "getContent",
+            "addAttribute",
+            "getTotalPages",
+            "getTotalElements"
+          ],
+          "docstring": null,
+          "complexity_lines": 8
+        },
+        {
+          "name": "findPaginated",
+          "kind": "method",
+          "start_line": 65,
+          "end_line": 70,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "VetController",
+          "parameters": [
+            {
+              "name": "page",
+              "type": "int",
+              "default_value": null
+            }
+          ],
+          "return_type": "Page<Vet>",
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "max",
+            "of",
+            "findAll"
+          ],
+          "docstring": null,
+          "complexity_lines": 6
+        },
+        {
+          "name": "showResourcesVetList",
+          "kind": "method",
+          "start_line": 72,
+          "end_line": 79,
+          "start_col": 1,
+          "end_col": 2,
+          "parent_class": "VetController",
+          "parameters": [],
+          "return_type": "Vets",
+          "annotations": [
+            "@GetMapping({ \"/vets\" })",
+            "@ResponseBody"
+          ],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "addAll",
+            "getVetList",
+            "findAll"
+          ],
+          "docstring": null,
+          "complexity_lines": 8
+        }
+      ],
+      "imports": [
+        {
+          "module": "java.util.List",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 18,
+          "end_line": 18
+        },
+        {
+          "module": "org.springframework.data.domain.Page",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 20,
+          "end_line": 20
+        },
+        {
+          "module": "org.springframework.data.domain.PageRequest",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 21,
+          "end_line": 21
+        },
+        {
+          "module": "org.springframework.data.domain.Pageable",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 22,
+          "end_line": 22
+        },
+        {
+          "module": "org.springframework.stereotype.Controller",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 23,
+          "end_line": 23
+        },
+        {
+          "module": "org.springframework.ui.Model",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 24,
+          "end_line": 24
+        },
+        {
+          "module": "org.springframework.web.bind.annotation.GetMapping",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 25,
+          "end_line": 25
+        },
+        {
+          "module": "org.springframework.web.bind.annotation.RequestParam",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 26,
+          "end_line": 26
+        },
+        {
+          "module": "org.springframework.web.bind.annotation.ResponseBody",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 27,
+          "end_line": 27
+        },
+        {
+          "module": "org.springframework.web.servlet.mvc.support.RedirectAttributes",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 28,
+          "end_line": 28
+        }
+      ],
+      "api_endpoints": [
+        {
+          "http_method": "GET",
+          "path": "/vets.html",
+          "handler_name": "VetController.showVetList",
+          "framework": "Spring Web",
+          "start_line": 45,
+          "end_line": 54
+        },
+        {
+          "http_method": "GET",
+          "path": "/",
+          "handler_name": "VetController.showResourcesVetList",
+          "framework": "Spring Web",
+          "start_line": 72,
+          "end_line": 79
+        }
+      ],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [
+        "Imports java.util.List",
+        "Imports org.springframework.data.domain.Page",
+        "Imports org.springframework.data.domain.PageRequest",
+        "Imports org.springframework.data.domain.Pageable",
+        "Imports org.springframework.stereotype.Controller",
+        "Imports org.springframework.ui.Model",
+        "Imports org.springframework.web.bind.annotation.GetMapping",
+        "Imports org.springframework.web.bind.annotation.RequestParam",
+        "Imports org.springframework.web.bind.annotation.ResponseBody",
+        "Imports org.springframework.web.servlet.mvc.support.RedirectAttributes"
+      ],
+      "syntax_errors": [],
+      "limitations": []
+    },
+    {
+      "path": "templates/welcome.html",
+      "type": "WEB_PAGE",
+      "language": "html",
+      "size": 390,
+      "hash": "63cd6c21e3a7e455994707609a99b1c827438b6a31ea24c5938e0f2f8b70b917",
+      "lines_total": 16,
+      "lines_blank": 5,
+      "lines_comment": 0,
+      "lines_code": 11,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "UNSUPPORTED",
+      "llm_status": "LLM_UNAVAILABLE",
+      "purpose": "WEB_PAGE file (11 lines of code, language: html).",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Language 'html' has no compatible Tree-sitter grammar loaded."
+      ]
+    },
+    {
+      "path": "templates/fragments/inputField.html",
+      "type": "WEB_PAGE",
+      "language": "html",
+      "size": 1118,
+      "hash": "fc1f804ed35acdff0aa1f147a6f9d9e1d0f2f99aaaacda6fd68521fc5dcf9373",
+      "lines_total": 27,
+      "lines_blank": 3,
+      "lines_comment": 0,
+      "lines_code": 24,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "UNSUPPORTED",
+      "llm_status": "LLM_UNAVAILABLE",
+      "purpose": "WEB_PAGE file (24 lines of code, language: html).",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Language 'html' has no compatible Tree-sitter grammar loaded."
+      ]
+    },
+    {
+      "path": "templates/fragments/layout.html",
+      "type": "WEB_PAGE",
+      "language": "html",
+      "size": 3298,
+      "hash": "c9897dfc448b160eb581f7c7a69c6dba85f0d8ac2e434ecd63109db304370e20",
+      "lines_total": 88,
+      "lines_blank": 20,
+      "lines_comment": 0,
+      "lines_code": 68,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "UNSUPPORTED",
+      "llm_status": "LLM_UNAVAILABLE",
+      "purpose": "WEB_PAGE file (68 lines of code, language: html).",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Language 'html' has no compatible Tree-sitter grammar loaded."
+      ]
+    },
+    {
+      "path": "templates/fragments/selectField.html",
+      "type": "WEB_PAGE",
+      "language": "html",
+      "size": 1006,
+      "hash": "3e7246337d006a87e68397118aa064ff11921958ce44a0c0b2022e54364a7f4b",
+      "lines_total": 27,
+      "lines_blank": 4,
+      "lines_comment": 0,
+      "lines_code": 23,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "UNSUPPORTED",
+      "llm_status": "LLM_UNAVAILABLE",
+      "purpose": "WEB_PAGE file (23 lines of code, language: html).",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Language 'html' has no compatible Tree-sitter grammar loaded."
+      ]
+    },
+    {
+      "path": "templates/owners/createOrUpdateOwnerForm.html",
+      "type": "WEB_PAGE",
+      "language": "html",
+      "size": 1097,
+      "hash": "b2f79ddfb175ebd8f7f6533a0901ee938178c91862a4991bf553b1f1fe1b95f7",
+      "lines_total": 25,
+      "lines_blank": 4,
+      "lines_comment": 0,
+      "lines_code": 21,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "UNSUPPORTED",
+      "llm_status": "LLM_UNAVAILABLE",
+      "purpose": "WEB_PAGE file (21 lines of code, language: html).",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Language 'html' has no compatible Tree-sitter grammar loaded."
+      ]
+    },
+    {
+      "path": "templates/owners/findOwners.html",
+      "type": "WEB_PAGE",
+      "language": "html",
+      "size": 1184,
+      "hash": "7a468ec3c1965741387b284280bb55830e76e9ccb971642d30107c9cb932169f",
+      "lines_total": 35,
+      "lines_blank": 8,
+      "lines_comment": 0,
+      "lines_code": 27,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "UNSUPPORTED",
+      "llm_status": "LLM_UNAVAILABLE",
+      "purpose": "WEB_PAGE file (27 lines of code, language: html).",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Language 'html' has no compatible Tree-sitter grammar loaded."
+      ]
+    },
+    {
+      "path": "templates/owners/ownerDetails.html",
+      "type": "WEB_PAGE",
+      "language": "html",
+      "size": 2982,
+      "hash": "0785ad75e85adb1fbd5129257a2bda1ddccd1a7b391ae5af04ffb10f5db822bd",
+      "lines_total": 96,
+      "lines_blank": 15,
+      "lines_comment": 0,
+      "lines_code": 81,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "UNSUPPORTED",
+      "llm_status": "LLM_UNAVAILABLE",
+      "purpose": "WEB_PAGE file (81 lines of code, language: html).",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Language 'html' has no compatible Tree-sitter grammar loaded."
+      ]
+    },
+    {
+      "path": "templates/owners/ownersList.html",
+      "type": "WEB_PAGE",
+      "language": "html",
+      "size": 2483,
+      "hash": "000447a54a72d5391f82d6d683db12748aef20632f1983c897bc4e1445857160",
+      "lines_total": 61,
+      "lines_blank": 5,
+      "lines_comment": 0,
+      "lines_code": 56,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "UNSUPPORTED",
+      "llm_status": "LLM_UNAVAILABLE",
+      "purpose": "WEB_PAGE file (56 lines of code, language: html).",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Language 'html' has no compatible Tree-sitter grammar loaded."
+      ]
+    },
+    {
+      "path": "templates/vets/vetList.html",
+      "type": "WEB_PAGE",
+      "language": "html",
+      "size": 2248,
+      "hash": "85ef9827fc0a4bf108652c8e7ebd4860ff7da1b7275820c5a564f8ac60ad30b8",
+      "lines_total": 57,
+      "lines_blank": 5,
+      "lines_comment": 0,
+      "lines_code": 52,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "UNSUPPORTED",
+      "llm_status": "LLM_UNAVAILABLE",
+      "purpose": "WEB_PAGE file (52 lines of code, language: html).",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Language 'html' has no compatible Tree-sitter grammar loaded."
+      ]
+    }
+  ]
+}

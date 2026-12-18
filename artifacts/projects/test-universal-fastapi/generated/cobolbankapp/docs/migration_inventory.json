@@ -1,0 +1,86 @@
+[
+  {
+    "item_id": "endpoint:GET:/bank/balance",
+    "component_type": "ENDPOINT",
+    "source_path": "/bank/balance",
+    "name": "GET /bank/balance",
+    "responsibility": "Inquire account balance with monthly fee check",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "method": "GET",
+      "path": "/bank/balance",
+      "response_kind": "json"
+    }
+  },
+  {
+    "item_id": "endpoint:POST:/bank/deposit",
+    "component_type": "ENDPOINT",
+    "source_path": "/bank/deposit",
+    "name": "POST /bank/deposit",
+    "responsibility": "Deposit funds into account and update audit balance",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "method": "POST",
+      "path": "/bank/deposit",
+      "response_kind": "json"
+    }
+  },
+  {
+    "item_id": "endpoint:POST:/bank/withdraw",
+    "component_type": "ENDPOINT",
+    "source_path": "/bank/withdraw",
+    "name": "POST /bank/withdraw",
+    "responsibility": "Withdraw funds verifying non-negative balance and minimum limit",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "method": "POST",
+      "path": "/bank/withdraw",
+      "response_kind": "json"
+    }
+  },
+  {
+    "item_id": "endpoint:POST:/bank/transfer",
+    "component_type": "ENDPOINT",
+    "source_path": "/bank/transfer",
+    "name": "POST /bank/transfer",
+    "responsibility": "Atomic transfer between accounts with balance verification",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "method": "POST",
+      "path": "/bank/transfer",
+      "response_kind": "json"
+    }
+  },
+  {
+    "item_id": "rule:BR_01",
+    "component_type": "BUSINESS_RULE",
+    "source_path": "",
+    "name": "BR_01",
+    "responsibility": "rules",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "rule_id": "BR_01",
+      "description": "rules"
+    }
+  }
+]

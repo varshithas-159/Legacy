@@ -1,0 +1,35 @@
+[
+  {
+    "trace_id": "tr_0001",
+    "source_repo_id": "req-java-to-fastapi",
+    "source_path": "PaymentService.java",
+    "component_id": "file:PaymentService.java",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/database.py",
+      "app/models.py",
+      "app/schemas.py"
+    ],
+    "target_symbols": [
+      "PaymentService"
+    ],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_MANY",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/database.py",
+          "app/models.py",
+          "app/schemas.py"
+        ],
+        "matched_symbol": "PaymentService"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  }
+]

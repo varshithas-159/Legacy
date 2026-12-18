@@ -1,0 +1,157 @@
+[
+  {
+    "item_id": "file:RegisterAction.java",
+    "component_type": "FILE",
+    "source_path": "RegisterAction.java",
+    "name": "RegisterAction.java",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:RegistrationBean.java",
+    "component_type": "FILE",
+    "source_path": "RegistrationBean.java",
+    "name": "RegistrationBean.java",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:SecureAction.java",
+    "component_type": "FILE",
+    "source_path": "SecureAction.java",
+    "name": "SecureAction.java",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:WebRoot/WEB-INF/struts-config.xml",
+    "component_type": "FILE",
+    "source_path": "WebRoot/WEB-INF/struts-config.xml",
+    "name": "struts-config.xml",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:src/com/example/RegisterAction.java",
+    "component_type": "FILE",
+    "source_path": "src/com/example/RegisterAction.java",
+    "name": "RegisterAction.java",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:src/com/example/RegistrationBean.java",
+    "component_type": "FILE",
+    "source_path": "src/com/example/RegistrationBean.java",
+    "name": "RegistrationBean.java",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:src/com/example/SecureAction.java",
+    "component_type": "FILE",
+    "source_path": "src/com/example/SecureAction.java",
+    "name": "SecureAction.java",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:struts-config.xml",
+    "component_type": "FILE",
+    "source_path": "struts-config.xml",
+    "name": "struts-config.xml",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "endpoint:POST:/register",
+    "component_type": "ENDPOINT",
+    "source_path": "/register",
+    "name": "POST /register",
+    "responsibility": "Struts RegisterAction",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "method": "POST",
+      "path": "/register",
+      "response_kind": "json"
+    }
+  },
+  {
+    "item_id": "endpoint:POST:/login",
+    "component_type": "ENDPOINT",
+    "source_path": "/login",
+    "name": "POST /login",
+    "responsibility": "JAAS Login",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "method": "POST",
+      "path": "/login",
+      "response_kind": "json"
+    }
+  },
+  {
+    "item_id": "endpoint:GET:/secure",
+    "component_type": "ENDPOINT",
+    "source_path": "/secure",
+    "name": "GET /secure",
+    "responsibility": "Struts SecureAction",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "method": "GET",
+      "path": "/secure",
+      "response_kind": "json"
+    }
+  }
+]

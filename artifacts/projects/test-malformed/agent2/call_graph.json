@@ -1,0 +1,29 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:52:05.772850",
+  "request_id": "test-malformed",
+  "nodes": [
+    {
+      "id": "method",
+      "type": "function",
+      "file": "C:\\Users\\admin\\AppData\\Local\\Temp\\tmpx0pkm51s\\Test.java"
+    },
+    {
+      "id": "out.println",
+      "type": "function",
+      "file": null
+    }
+  ],
+  "edges": [
+    {
+      "caller": "method",
+      "caller_file": "C:\\Users\\admin\\AppData\\Local\\Temp\\tmpx0pkm51s\\Test.java",
+      "callee": "out.println",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 5,
+      "evidence": "Line 5: call to out.println()"
+    }
+  ],
+  "entry_points": []
+}

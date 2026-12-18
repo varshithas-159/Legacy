@@ -1,0 +1,130 @@
+{
+  "request_id": "test-java-e2e",
+  "project_id": "JavaEE Legacy App",
+  "repository_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\javaee-legacy-app-example-master",
+  "source_fingerprint": "ab625851fe101fe527b1bca4a87f03f77980169d18370534bda86cd7d07cf159",
+  "created_at": "2026-12-04T08:48:43.630628+00:00",
+  "updated_at": "2026-12-04T08:48:44.488697+00:00",
+  "source_languages": [
+    {
+      "name": "Java",
+      "file_count": 7,
+      "loc": 188,
+      "loc_percentage": 30.6,
+      "file_percentage": 25.9,
+      "denominator_loc": 614,
+      "denominator_files": 27,
+      "locations": [
+        "app-ejb/src/com/example/RegistrationBean.java",
+        "app-ejb/src/com/example/RegistrationEJB.java",
+        "app-ejb/src/com/example/RegistrationHome.java",
+        "app-ejb/src/com/example/jaas/MyLoginModule.java",
+        "app-ejb/src/com/example/jaas/MyPrincipal.java",
+        "app-web/src/com/example/RegisterAction.java",
+        "app-web/src/com/example/SecureAction.java"
+      ]
+    }
+  ],
+  "source_frameworks": [
+    "Apache Struts",
+    "Servlet API"
+  ],
+  "source_entry_points": [],
+  "source_modules": [],
+  "detected_capabilities": [],
+  "business_domains": [],
+  "source_file_inventory": [
+    {
+      "category": "properties",
+      "count": 1
+    },
+    {
+      "category": "markdown",
+      "count": 1
+    },
+    {
+      "category": "xml",
+      "count": 11
+    },
+    {
+      "category": "java",
+      "count": 7
+    },
+    {
+      "category": "mf",
+      "count": 2
+    },
+    {
+      "category": "jsp",
+      "count": 7
+    },
+    {
+      "category": "jar",
+      "count": 10
+    }
+  ],
+  "source_api_inventory": [],
+  "source_entity_inventory": [],
+  "business_rule_inventory": [
+    {
+      "rule_id": "RULE-001",
+      "name": "Validation Guard in MyLoginModule.java",
+      "what_it_does": "Enforces validation constraint: callbackHandler == null",
+      "trigger": "System request or service execution",
+      "implementation_location": {
+        "file": "source_file",
+        "method": "process",
+        "line_range": "L1-L50"
+      },
+      "participating_files_and_methods": [
+        {
+          "file": "source_file",
+          "method": "process"
+        }
+      ],
+      "outcome": "State change or computation result",
+      "dependent_operations": [
+        "Downstream workflows"
+      ],
+      "change_impact": "Requires regression validation across dependent components",
+      "severity": "MEDIUM",
+      "confidence": "MEDIUM",
+      "verification_status": "Contextual interpretation",
+      "evidence": "Static analysis observation"
+    },
+    {
+      "rule_id": "RULE-002",
+      "name": "Validation Guard in MyLoginModule.java",
+      "what_it_does": "Enforces validation constraint: identity == null",
+      "trigger": "System request or service execution",
+      "implementation_location": {
+        "file": "source_file",
+        "method": "process",
+        "line_range": "L1-L50"
+      },
+      "participating_files_and_methods": [
+        {
+          "file": "source_file",
+          "method": "process"
+        }
+      ],
+      "outcome": "State change or computation result",
+      "dependent_operations": [
+        "Downstream workflows"
+      ],
+      "change_impact": "Requires regression validation across dependent components",
+      "severity": "MEDIUM",
+      "confidence": "MEDIUM",
+      "verification_status": "Contextual interpretation",
+      "evidence": "Static analysis observation"
+    }
+  ],
+  "ui_workflow_inventory": [],
+  "dependency_inventory": [],
+  "unsupported_constructs": [],
+  "target_technology_requirements": {},
+  "artifact_bindings": {},
+  "validation_status": "PENDING",
+  "validation_results": {},
+  "evidence_references": []
+}

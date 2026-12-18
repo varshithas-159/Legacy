@@ -1,0 +1,1080 @@
+{
+  "artifact_id": "va_component_graph_001",
+  "type": "VisualArtifactType.COMPONENT_GRAPH",
+  "format": "MERMAID",
+  "title": "Legacy software project cobol-bank-demo- \u2014 Component Interaction Graph",
+  "description": "Interactions and dependencies between verified application components",
+  "scope": "VisualArtifactScope.APPLICATION",
+  "confidence": 60,
+  "nodes_count": 4,
+  "edges_count": 0,
+  "generated_at": "2026-12-04T08:47:27.787915+00:00",
+  "request_id": "req-cobol-e2e-fastapi",
+  "architecture_model": {
+    "project": "Legacy software project cobol-bank-demo-",
+    "components": [
+      {
+        "id": "comp_BANKMAIN",
+        "name": "BANKMAIN",
+        "type": "Component",
+        "layer": "Application Components",
+        "technology": "COBOL",
+        "path": "BANKMAIN.cbl",
+        "description": "Component handling BANKMAIN",
+        "package": null,
+        "evidence": [
+          "BANKMAIN.cbl"
+        ],
+        "confidence": 80
+      },
+      {
+        "id": "comp_SEEDDATA",
+        "name": "SEEDDATA",
+        "type": "Component",
+        "layer": "Application Components",
+        "technology": "COBOL",
+        "path": "SEEDDATA.cbl",
+        "description": "Component handling SEEDDATA",
+        "package": null,
+        "evidence": [
+          "SEEDDATA.cbl"
+        ],
+        "confidence": 80
+      },
+      {
+        "id": "comp_BankApplication",
+        "name": "BankApplication",
+        "type": "Component",
+        "layer": "Application Components",
+        "technology": "Java",
+        "path": "bank-modern/src/main/java/com/fnb/bank/BankApplication.java",
+        "description": "Component handling BankApplication",
+        "package": null,
+        "evidence": [
+          "bank-modern/src/main/java/com/fnb/bank/BankApplication.java"
+        ],
+        "confidence": 80
+      },
+      {
+        "id": "comp_DataSeeder",
+        "name": "DataSeeder",
+        "type": "Component",
+        "layer": "Application Components",
+        "technology": "Java",
+        "path": "bank-modern/src/main/java/com/fnb/bank/DataSeeder.java",
+        "description": "Component identified in symbol analysis",
+        "package": null,
+        "evidence": [
+          "bank-modern/src/main/java/com/fnb/bank/DataSeeder.java"
+        ],
+        "confidence": 80
+      }
+    ],
+    "relationships": [
+      {
+        "source": "0000-MAIN",
+        "target": "1000-INIT",
+        "relationship_id": "rel_0000-main_1000-init",
+        "type": "calls",
+        "description": "calls",
+        "relationship": "calls",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": "PERFORM 1000-INIT",
+        "confidence": 85
+      },
+      {
+        "source": "0000-MAIN",
+        "target": "2000-MENU",
+        "relationship_id": "rel_0000-main_2000-menu",
+        "type": "calls",
+        "description": "calls",
+        "relationship": "calls",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": "PERFORM 2000-MENU UNTIL WS-MENU-CHOICE = 0",
+        "confidence": 85
+      },
+      {
+        "source": "0000-MAIN",
+        "target": "9000-TERM",
+        "relationship_id": "rel_0000-main_9000-term",
+        "type": "calls",
+        "description": "calls",
+        "relationship": "calls",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": "PERFORM 9000-TERM",
+        "confidence": 85
+      },
+      {
+        "source": "1000-INIT",
+        "target": "1100-LOAD-NEXT-IDS",
+        "relationship_id": "rel_1000-init_1100-load-next-ids",
+        "type": "calls",
+        "description": "calls",
+        "relationship": "calls",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": "PERFORM 1100-LOAD-NEXT-IDS",
+        "confidence": 85
+      },
+      {
+        "source": "2000-MENU",
+        "target": "3000-ACCT-MGMT",
+        "relationship_id": "rel_2000-menu_3000-acct-mgmt",
+        "type": "calls",
+        "description": "calls",
+        "relationship": "calls",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": "WHEN 1 PERFORM 3000-ACCT-MGMT",
+        "confidence": 85
+      },
+      {
+        "source": "2000-MENU",
+        "target": "4000-TXN-PROC",
+        "relationship_id": "rel_2000-menu_4000-txn-proc",
+        "type": "calls",
+        "description": "calls",
+        "relationship": "calls",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": "WHEN 2 PERFORM 4000-TXN-PROC",
+        "confidence": 85
+      },
+      {
+        "source": "2000-MENU",
+        "target": "5000-REPORTS",
+        "relationship_id": "rel_2000-menu_5000-reports",
+        "type": "calls",
+        "description": "calls",
+        "relationship": "calls",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": "WHEN 3 PERFORM 5000-REPORTS",
+        "confidence": 85
+      },
+      {
+        "source": "2000-MENU",
+        "target": "6000-INQUIRY",
+        "relationship_id": "rel_2000-menu_6000-inquiry",
+        "type": "calls",
+        "description": "calls",
+        "relationship": "calls",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": "WHEN 4 PERFORM 6000-INQUIRY",
+        "confidence": 85
+      },
+      {
+        "source": "3000-ACCT-MGMT",
+        "target": "3100-OPEN-ACCT",
+        "relationship_id": "rel_3000-acct-mgmt_3100-open-acct",
+        "type": "calls",
+        "description": "calls",
+        "relationship": "calls",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": "WHEN 1 PERFORM 3100-OPEN-ACCT",
+        "confidence": 85
+      },
+      {
+        "source": "3000-ACCT-MGMT",
+        "target": "3200-CLOSE-ACCT",
+        "relationship_id": "rel_3000-acct-mgmt_3200-close-acct",
+        "type": "calls",
+        "description": "calls",
+        "relationship": "calls",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": "WHEN 2 PERFORM 3200-CLOSE-ACCT",
+        "confidence": 85
+      },
+      {
+        "source": "3000-ACCT-MGMT",
+        "target": "3300-UPDATE-ACCT",
+        "relationship_id": "rel_3000-acct-mgmt_3300-update-acct",
+        "type": "calls",
+        "description": "calls",
+        "relationship": "calls",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": "WHEN 3 PERFORM 3300-UPDATE-ACCT",
+        "confidence": 85
+      },
+      {
+        "source": "3000-ACCT-MGMT",
+        "target": "3400-LIST-ACCTS",
+        "relationship_id": "rel_3000-acct-mgmt_3400-list-accts",
+        "type": "calls",
+        "description": "calls",
+        "relationship": "calls",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": "WHEN 4 PERFORM 3400-LIST-ACCTS",
+        "confidence": 85
+      },
+      {
+        "source": "3100-OPEN-ACCT",
+        "target": "3110-CREATE-CIF",
+        "relationship_id": "rel_3100-open-acct_3110-create-cif",
+        "type": "calls",
+        "description": "calls",
+        "relationship": "calls",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": "PERFORM 3110-CREATE-CIF",
+        "confidence": 85
+      },
+      {
+        "source": "3100-OPEN-ACCT",
+        "target": "3120-CREATE-ACCT",
+        "relationship_id": "rel_3100-open-acct_3120-create-acct",
+        "type": "calls",
+        "description": "calls",
+        "relationship": "calls",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": "PERFORM 3120-CREATE-ACCT",
+        "confidence": 85
+      },
+      {
+        "source": "3100-OPEN-ACCT",
+        "target": "3130-LOG-OPEN-TXN",
+        "relationship_id": "rel_3100-open-acct_3130-log-open-txn",
+        "type": "calls",
+        "description": "calls",
+        "relationship": "calls",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": "PERFORM 3130-LOG-OPEN-TXN",
+        "confidence": 85
+      },
+      {
+        "source": "3200-CLOSE-ACCT",
+        "target": "8000-SWAP-ACCT-FILE",
+        "relationship_id": "rel_3200-close-acct_8000-swap-acct-file",
+        "type": "calls",
+        "description": "calls",
+        "relationship": "calls",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": "PERFORM 8000-SWAP-ACCT-FILE",
+        "confidence": 85
+      },
+      {
+        "source": "3300-UPDATE-ACCT",
+        "target": "8000-SWAP-ACCT-FILE",
+        "relationship_id": "rel_3300-update-acct_8000-swap-acct-file",
+        "type": "calls",
+        "description": "calls",
+        "relationship": "calls",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": "PERFORM 8000-SWAP-ACCT-FILE",
+        "confidence": 85
+      },
+      {
+        "source": "3300-UPDATE-ACCT",
+        "target": "3310-UPDATE-CIF-NAME",
+        "relationship_id": "rel_3300-update-acct_3310-update-cif-name",
+        "type": "calls",
+        "description": "calls",
+        "relationship": "calls",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": "PERFORM 3310-UPDATE-CIF-NAME",
+        "confidence": 85
+      },
+      {
+        "source": "3310-UPDATE-CIF-NAME",
+        "target": "8100-SWAP-CUST-FILE",
+        "relationship_id": "rel_3310-update-cif-name_8100-swap-cust-file",
+        "type": "calls",
+        "description": "calls",
+        "relationship": "calls",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": "PERFORM 8100-SWAP-CUST-FILE",
+        "confidence": 85
+      },
+      {
+        "source": "3400-LIST-ACCTS",
+        "target": "3410-SHOW-ACCT-LINE",
+        "relationship_id": "rel_3400-list-accts_3410-show-acct-line",
+        "type": "calls",
+        "description": "calls",
+        "relationship": "calls",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": "PERFORM 3410-SHOW-ACCT-LINE",
+        "confidence": 85
+      },
+      {
+        "source": "BANKMAIN",
+        "target": "H2 Database",
+        "relationship_id": "rel_bankmain_h2_database",
+        "type": "queries / persists to",
+        "description": "queries / persists to",
+        "relationship": "queries / persists to",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "Database access: H2 Database"
+        ],
+        "confidence": 85
+      },
+      {
+        "source": "SEEDDATA",
+        "target": "H2 Database",
+        "relationship_id": "rel_seeddata_h2_database",
+        "type": "queries / persists to",
+        "description": "queries / persists to",
+        "relationship": "queries / persists to",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "Database access: H2 Database"
+        ],
+        "confidence": 85
+      },
+      {
+        "source": "BankApplication",
+        "target": "H2 Database",
+        "relationship_id": "rel_bankapplication_h2_database",
+        "type": "queries / persists to",
+        "description": "queries / persists to",
+        "relationship": "queries / persists to",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "Database access: H2 Database"
+        ],
+        "confidence": 85
+      },
+      {
+        "source": "DataSeeder",
+        "target": "H2 Database",
+        "relationship_id": "rel_dataseeder_h2_database",
+        "type": "queries / persists to",
+        "description": "queries / persists to",
+        "relationship": "queries / persists to",
+        "direction": "FORWARD",
+        "technology": null,
+        "evidence": [
+          "Database access: H2 Database"
+        ],
+        "confidence": 85
+      }
+    ],
+    "external_systems": [],
+    "databases": [
+      {
+        "id": "db_H2",
+        "name": "H2 Database",
+        "version": null,
+        "type": "H2",
+        "tables": [],
+        "evidence": [
+          "Agent 1 database detection: H2 Database",
+          "Location: bank-modern/pom.xml",
+          "Location: bank-modern/src/main/resources/application.properties"
+        ],
+        "confidence": 95
+      }
+    ],
+    "apis": [
+      {
+        "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\cobol-bank-demo-main\\bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+        "line_number": 26,
+        "symbol_name": "<endpoint>",
+        "endpoint_type": "SPRING_ENDPOINT",
+        "method": "GET",
+        "path_or_uri": "/api/accounts/{acctNum}",
+        "evidence": "@GetMapping(\"/{acctNum}\")",
+        "confidence": 80,
+        "handler_behavior": {
+          "method_name": "get",
+          "params": [],
+          "path_variables": [
+            {
+              "name": "acctNum",
+              "param": "acctNum",
+              "type": "String",
+              "required": true
+            }
+          ],
+          "return": {
+            "kind": "body",
+            "value": null
+          },
+          "returns": [
+            {
+              "kind": "body",
+              "value": null,
+              "concatenated_id": false
+            }
+          ],
+          "throw": null,
+          "lookup_failure": null,
+          "model_attributes": [],
+          "repositories": [],
+          "repository_calls": [],
+          "controller_model_loaders": [],
+          "binding_params": [],
+          "binding_result": false,
+          "flash_attributes": [],
+          "field_errors": [],
+          "response_kind": "json",
+          "page_size": null,
+          "paginated": false,
+          "redirects": [],
+          "success_redirect": null
+        }
+      },
+      {
+        "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\cobol-bank-demo-main\\bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+        "line_number": 31,
+        "symbol_name": "<endpoint>",
+        "endpoint_type": "SPRING_ENDPOINT",
+        "method": "GET",
+        "path_or_uri": "/api/accounts/customer/{cifId}",
+        "evidence": "@GetMapping(\"/customer/{cifId}\")",
+        "confidence": 80,
+        "handler_behavior": {
+          "method_name": "byCustomer",
+          "params": [],
+          "path_variables": [
+            {
+              "name": "cifId",
+              "param": "cifId",
+              "type": "String",
+              "required": true
+            }
+          ],
+          "return": {
+            "kind": "body",
+            "value": null
+          },
+          "returns": [
+            {
+              "kind": "body",
+              "value": null,
+              "concatenated_id": false
+            }
+          ],
+          "throw": null,
+          "lookup_failure": null,
+          "model_attributes": [],
+          "repositories": [],
+          "repository_calls": [],
+          "controller_model_loaders": [],
+          "binding_params": [],
+          "binding_result": false,
+          "flash_attributes": [],
+          "field_errors": [],
+          "response_kind": "json",
+          "page_size": null,
+          "paginated": false,
+          "redirects": [],
+          "success_redirect": null
+        }
+      },
+      {
+        "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\cobol-bank-demo-main\\bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+        "line_number": 36,
+        "symbol_name": "<endpoint>",
+        "endpoint_type": "SPRING_ENDPOINT",
+        "method": "GET",
+        "path_or_uri": "/api/accounts/{acctNum}/transactions",
+        "evidence": "@GetMapping(\"/{acctNum}/transactions\")",
+        "confidence": 80,
+        "handler_behavior": {
+          "method_name": "transactions",
+          "params": [],
+          "path_variables": [
+            {
+              "name": "acctNum",
+              "param": "acctNum",
+              "type": "String",
+              "required": true
+            }
+          ],
+          "return": {
+            "kind": "body",
+            "value": null
+          },
+          "returns": [
+            {
+              "kind": "body",
+              "value": null,
+              "concatenated_id": false
+            }
+          ],
+          "throw": null,
+          "lookup_failure": null,
+          "model_attributes": [],
+          "repositories": [],
+          "repository_calls": [],
+          "controller_model_loaders": [],
+          "binding_params": [],
+          "binding_result": false,
+          "flash_attributes": [],
+          "field_errors": [],
+          "response_kind": "json",
+          "page_size": null,
+          "paginated": false,
+          "redirects": [],
+          "success_redirect": null
+        }
+      },
+      {
+        "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\cobol-bank-demo-main\\bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+        "line_number": 41,
+        "symbol_name": "<endpoint>",
+        "endpoint_type": "SPRING_ENDPOINT",
+        "method": "POST",
+        "path_or_uri": "/api/accounts/{acctNum}/deposit",
+        "evidence": "@PostMapping(\"/{acctNum}/deposit\")",
+        "confidence": 80,
+        "handler_behavior": {
+          "method_name": "deposit",
+          "params": [],
+          "path_variables": [
+            {
+              "name": "acctNum",
+              "param": "acctNum",
+              "type": "String",
+              "required": true
+            }
+          ],
+          "return": {
+            "kind": "body",
+            "value": null
+          },
+          "returns": [
+            {
+              "kind": "body",
+              "value": null,
+              "concatenated_id": false
+            },
+            {
+              "kind": "body",
+              "value": null,
+              "concatenated_id": false
+            }
+          ],
+          "throw": null,
+          "lookup_failure": null,
+          "model_attributes": [],
+          "repositories": [],
+          "repository_calls": [],
+          "controller_model_loaders": [],
+          "binding_params": [],
+          "binding_result": false,
+          "flash_attributes": [],
+          "field_errors": [],
+          "response_kind": "json",
+          "page_size": null,
+          "paginated": false,
+          "redirects": [],
+          "success_redirect": null
+        }
+      },
+      {
+        "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\cobol-bank-demo-main\\bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+        "line_number": 49,
+        "symbol_name": "<endpoint>",
+        "endpoint_type": "SPRING_ENDPOINT",
+        "method": "POST",
+        "path_or_uri": "/api/accounts/{acctNum}/withdraw",
+        "evidence": "@PostMapping(\"/{acctNum}/withdraw\")",
+        "confidence": 80,
+        "handler_behavior": {
+          "method_name": "withdraw",
+          "params": [],
+          "path_variables": [
+            {
+              "name": "acctNum",
+              "param": "acctNum",
+              "type": "String",
+              "required": true
+            }
+          ],
+          "return": {
+            "kind": "body",
+            "value": null
+          },
+          "returns": [
+            {
+              "kind": "body",
+              "value": null,
+              "concatenated_id": false
+            },
+            {
+              "kind": "body",
+              "value": null,
+              "concatenated_id": false
+            }
+          ],
+          "throw": null,
+          "lookup_failure": null,
+          "model_attributes": [],
+          "repositories": [],
+          "repository_calls": [],
+          "controller_model_loaders": [],
+          "binding_params": [],
+          "binding_result": false,
+          "flash_attributes": [],
+          "field_errors": [],
+          "response_kind": "json",
+          "page_size": null,
+          "paginated": false,
+          "redirects": [],
+          "success_redirect": null
+        }
+      },
+      {
+        "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\cobol-bank-demo-main\\bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+        "line_number": 57,
+        "symbol_name": "<endpoint>",
+        "endpoint_type": "SPRING_ENDPOINT",
+        "method": "POST",
+        "path_or_uri": "/api/accounts/transfer",
+        "evidence": "@PostMapping(\"/transfer\")",
+        "confidence": 80,
+        "handler_behavior": {
+          "method_name": "transfer",
+          "params": [],
+          "path_variables": [],
+          "return": {
+            "kind": "body",
+            "value": null
+          },
+          "returns": [
+            {
+              "kind": "body",
+              "value": null,
+              "concatenated_id": false
+            },
+            {
+              "kind": "body",
+              "value": null,
+              "concatenated_id": false
+            }
+          ],
+          "throw": null,
+          "lookup_failure": null,
+          "model_attributes": [],
+          "repositories": [],
+          "repository_calls": [],
+          "controller_model_loaders": [],
+          "binding_params": [],
+          "binding_result": false,
+          "flash_attributes": [],
+          "field_errors": [],
+          "response_kind": "json",
+          "page_size": null,
+          "paginated": false,
+          "redirects": [],
+          "success_redirect": null
+        }
+      },
+      {
+        "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\cobol-bank-demo-main\\bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+        "line_number": 65,
+        "symbol_name": "<endpoint>",
+        "endpoint_type": "SPRING_ENDPOINT",
+        "method": "POST",
+        "path_or_uri": "/api/accounts/batch/monthly-fees",
+        "evidence": "@PostMapping(\"/batch/monthly-fees\")",
+        "confidence": 80,
+        "handler_behavior": {
+          "method_name": "monthlyFees",
+          "params": [],
+          "path_variables": [],
+          "return": {
+            "kind": "body",
+            "value": null
+          },
+          "returns": [
+            {
+              "kind": "body",
+              "value": null,
+              "concatenated_id": false
+            },
+            {
+              "kind": "body",
+              "value": null,
+              "concatenated_id": false
+            }
+          ],
+          "throw": null,
+          "lookup_failure": null,
+          "model_attributes": [],
+          "repositories": [],
+          "repository_calls": [],
+          "controller_model_loaders": [],
+          "binding_params": [],
+          "binding_result": false,
+          "flash_attributes": [],
+          "field_errors": [],
+          "response_kind": "json",
+          "page_size": null,
+          "paginated": false,
+          "redirects": [],
+          "success_redirect": null
+        }
+      },
+      {
+        "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\cobol-bank-demo-main\\bank-modern/src/main/java/com/fnb/bank/controller/CustomerController.java",
+        "line_number": 23,
+        "symbol_name": "<endpoint>",
+        "endpoint_type": "SPRING_ENDPOINT",
+        "method": "GET",
+        "path_or_uri": "/api/customers/{cifId}",
+        "evidence": "@GetMapping(\"/{cifId}\")",
+        "confidence": 80,
+        "handler_behavior": {
+          "method_name": "get",
+          "params": [],
+          "path_variables": [
+            {
+              "name": "cifId",
+              "param": "cifId",
+              "type": "String",
+              "required": true
+            }
+          ],
+          "return": {
+            "kind": "body",
+            "value": null
+          },
+          "returns": [
+            {
+              "kind": "body",
+              "value": null,
+              "concatenated_id": false
+            }
+          ],
+          "throw": null,
+          "lookup_failure": null,
+          "model_attributes": [],
+          "repositories": [],
+          "repository_calls": [],
+          "controller_model_loaders": [],
+          "binding_params": [],
+          "binding_result": false,
+          "flash_attributes": [],
+          "field_errors": [],
+          "response_kind": "json",
+          "page_size": null,
+          "paginated": false,
+          "redirects": [],
+          "success_redirect": null
+        }
+      }
+    ],
+    "entrypoints": [
+      {
+        "id": "ep_BANKMAIN",
+        "name": "BANKMAIN",
+        "path": "BANKMAIN.cbl",
+        "type": "COBOL_PROGRAM",
+        "handler": "BANKMAIN",
+        "evidence": [
+          "BANKMAIN.cbl"
+        ],
+        "confidence": 85
+      },
+      {
+        "id": "ep_SEEDDATA",
+        "name": "SEEDDATA",
+        "path": "SEEDDATA.cbl",
+        "type": "COBOL_PROGRAM",
+        "handler": "SEEDDATA",
+        "evidence": [
+          "SEEDDATA.cbl"
+        ],
+        "confidence": 85
+      },
+      {
+        "id": "ep_BankApplication",
+        "name": "BankApplication",
+        "path": "bank-modern/src/main/java/com/fnb/bank/BankApplication.java",
+        "type": "SPRING_BOOT_APPLICATION",
+        "handler": "BankApplication",
+        "evidence": [
+          "bank-modern/src/main/java/com/fnb/bank/BankApplication.java"
+        ],
+        "confidence": 85
+      }
+    ],
+    "deployment_components": [],
+    "technology_boundaries": [
+      "COBOL",
+      "H2",
+      "Java",
+      "Make",
+      "Markdown",
+      "Properties / Config",
+      "Shell Script",
+      "Spring Boot",
+      "XML",
+      "make"
+    ],
+    "layers": {
+      "Application Components": [
+        "BANKMAIN",
+        "SEEDDATA",
+        "BankApplication",
+        "DataSeeder"
+      ],
+      "Databases & Storage": [
+        "H2 Database"
+      ]
+    },
+    "architectural_risks": [
+      {
+        "risk_id": "risk_001",
+        "category": "ARCHITECTURAL_SMELL",
+        "description": "Component 'BANKMAIN.cbl' directly depends on 35 distinct external components. High fan-out makes the class fragile to changes across the codebase.",
+        "severity": "HIGH",
+        "title": "Architectural Smell: Architectural Smell",
+        "affected_components": [],
+        "classification": "OBSERVED",
+        "evidence": [
+          {
+            "source": "agent2",
+            "reference": "dependency graph",
+            "reason": "Dependency/Architecture smell: Component 'BANKMAIN.cbl' directly depends on 35 distinct external components. High fan-out makes the class fragile to changes across the codebase."
+          }
+        ],
+        "source_agent": "agent2",
+        "confidence": 85
+      },
+      {
+        "risk_id": "risk_002",
+        "category": "ARCHITECTURAL_SMELL",
+        "description": "Component 'DataSeeder.java' directly depends on 81 distinct external components. High fan-out makes the class fragile to changes across the codebase.",
+        "severity": "HIGH",
+        "title": "Architectural Smell: Architectural Smell",
+        "affected_components": [],
+        "classification": "OBSERVED",
+        "evidence": [
+          {
+            "source": "agent2",
+            "reference": "dependency graph",
+            "reason": "Dependency/Architecture smell: Component 'DataSeeder.java' directly depends on 81 distinct external components. High fan-out makes the class fragile to changes across the codebase."
+          }
+        ],
+        "source_agent": "agent2",
+        "confidence": 85
+      },
+      {
+        "risk_id": "risk_003",
+        "category": "ARCHITECTURAL_SMELL",
+        "description": "Component 'AccountController.java' directly depends on 11 distinct external components. High fan-out makes the class fragile to changes across the codebase.",
+        "severity": "MEDIUM",
+        "title": "Architectural Smell: Architectural Smell",
+        "affected_components": [],
+        "classification": "OBSERVED",
+        "evidence": [
+          {
+            "source": "agent2",
+            "reference": "dependency graph",
+            "reason": "Dependency/Architecture smell: Component 'AccountController.java' directly depends on 11 distinct external components. High fan-out makes the class fragile to changes across the codebase."
+          }
+        ],
+        "source_agent": "agent2",
+        "confidence": 85
+      },
+      {
+        "risk_id": "risk_004",
+        "category": "ARCHITECTURAL_SMELL",
+        "description": "Component 'BankingService.java' directly depends on 59 distinct external components. High fan-out makes the class fragile to changes across the codebase.",
+        "severity": "HIGH",
+        "title": "Architectural Smell: Architectural Smell",
+        "affected_components": [],
+        "classification": "OBSERVED",
+        "evidence": [
+          {
+            "source": "agent2",
+            "reference": "dependency graph",
+            "reason": "Dependency/Architecture smell: Component 'BankingService.java' directly depends on 59 distinct external components. High fan-out makes the class fragile to changes across the codebase."
+          }
+        ],
+        "source_agent": "agent2",
+        "confidence": 85
+      },
+      {
+        "risk_id": "risk_005",
+        "category": "ARCHITECTURAL_SMELL",
+        "description": "Component 'BankingServiceTest.java' directly depends on 48 distinct external components. High fan-out makes the class fragile to changes across the codebase.",
+        "severity": "HIGH",
+        "title": "Architectural Smell: Architectural Smell",
+        "affected_components": [],
+        "classification": "OBSERVED",
+        "evidence": [
+          {
+            "source": "agent2",
+            "reference": "dependency graph",
+            "reason": "Dependency/Architecture smell: Component 'BankingServiceTest.java' directly depends on 48 distinct external components. High fan-out makes the class fragile to changes across the codebase."
+          }
+        ],
+        "source_agent": "agent2",
+        "confidence": 85
+      },
+      {
+        "risk_id": "risk_006",
+        "category": "ARCHITECTURAL_SMELL",
+        "description": "File 'BANKMAIN.cbl' contains 1775 lines of code, 1 classes, and 40 functions/methods. This violates the Single Responsibility Principle (SRP).",
+        "severity": "HIGH",
+        "title": "Architectural Smell: Architectural Smell",
+        "affected_components": [],
+        "classification": "OBSERVED",
+        "evidence": [
+          {
+            "source": "agent2",
+            "reference": "dependency graph",
+            "reason": "Dependency/Architecture smell: File 'BANKMAIN.cbl' contains 1775 lines of code, 1 classes, and 40 functions/methods. This violates the Single Responsibility Principle (SRP)."
+          }
+        ],
+        "source_agent": "agent2",
+        "confidence": 85
+      },
+      {
+        "risk_id": "risk_007",
+        "category": "ARCHITECTURAL_SMELL",
+        "description": "File 'SEEDDATA.cbl' contains 1275 lines of code, 1 classes, and 8 functions/methods. This violates the Single Responsibility Principle (SRP).",
+        "severity": "HIGH",
+        "title": "Architectural Smell: Architectural Smell",
+        "affected_components": [],
+        "classification": "OBSERVED",
+        "evidence": [
+          {
+            "source": "agent2",
+            "reference": "dependency graph",
+            "reason": "Dependency/Architecture smell: File 'SEEDDATA.cbl' contains 1275 lines of code, 1 classes, and 8 functions/methods. This violates the Single Responsibility Principle (SRP)."
+          }
+        ],
+        "source_agent": "agent2",
+        "confidence": 85
+      },
+      {
+        "risk_id": "risk_008",
+        "category": "ARCHITECTURAL_SMELL",
+        "description": "The system has 473 call graph edges indicating complex inter-component dependencies.",
+        "severity": "MEDIUM",
+        "title": "Architectural Smell: Architectural Smell",
+        "affected_components": [],
+        "classification": "OBSERVED",
+        "evidence": [
+          {
+            "source": "agent2",
+            "reference": "dependency graph",
+            "reason": "Dependency/Architecture smell: The system has 473 call graph edges indicating complex inter-component dependencies."
+          }
+        ],
+        "source_agent": "agent2",
+        "confidence": 85
+      },
+      {
+        "risk_id": "risk_009",
+        "category": "ARCHITECTURAL_SMELL",
+        "description": "Identified 3 entry points (main, endpoints, handlers) that serve as system interfaces.",
+        "severity": "LOW",
+        "title": "Architectural Smell: Architectural Smell",
+        "affected_components": [],
+        "classification": "OBSERVED",
+        "evidence": [
+          {
+            "source": "agent2",
+            "reference": "dependency graph",
+            "reason": "Dependency/Architecture smell: Identified 3 entry points (main, endpoints, handlers) that serve as system interfaces."
+          }
+        ],
+        "source_agent": "agent2",
+        "confidence": 85
+      },
+      {
+        "risk_id": "risk_010",
+        "category": "ARCHITECTURAL_SMELL",
+        "description": "System exposes 8 API endpoints that will need to be preserved in modern architecture.",
+        "severity": "LOW",
+        "title": "Architectural Smell: Architectural Smell",
+        "affected_components": [],
+        "classification": "OBSERVED",
+        "evidence": [
+          {
+            "source": "agent2",
+            "reference": "dependency graph",
+            "reason": "Dependency/Architecture smell: System exposes 8 API endpoints that will need to be preserved in modern architecture."
+          }
+        ],
+        "source_agent": "agent2",
+        "confidence": 85
+      }
+    ],
+    "total_files": 22,
+    "source_files": 15,
+    "estimated_loc": 4377,
+    "code_lines": 4377,
+    "comment_lines": 70,
+    "blank_lines": 433,
+    "languages": [
+      {
+        "name": "COBOL",
+        "file_count": 2,
+        "loc": 2821,
+        "loc_percentage": 64.5,
+        "file_percentage": 9.1
+      },
+      {
+        "name": "Java",
+        "file_count": 14,
+        "loc": 1152,
+        "loc_percentage": 26.3,
+        "file_percentage": 63.6
+      },
+      {
+        "name": "Markdown",
+        "file_count": 1,
+        "loc": 166,
+        "loc_percentage": 3.8,
+        "file_percentage": 4.5
+      },
+      {
+        "name": "Shell Script",
+        "file_count": 1,
+        "loc": 157,
+        "loc_percentage": 3.6,
+        "file_percentage": 4.5
+      },
+      {
+        "name": "XML",
+        "file_count": 1,
+        "loc": 47,
+        "loc_percentage": 1.1,
+        "file_percentage": 4.5
+      },
+      {
+        "name": "Properties / Config",
+        "file_count": 2,
+        "loc": 21,
+        "loc_percentage": 0.5,
+        "file_percentage": 9.1
+      },
+      {
+        "name": "Make",
+        "file_count": 1,
+        "loc": 13,
+        "loc_percentage": 0.3,
+        "file_percentage": 4.5
+      }
+    ],
+    "database_interactions": 6,
+    "confidence": 85
+  }
+}

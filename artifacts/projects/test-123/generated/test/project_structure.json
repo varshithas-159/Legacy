@@ -1,0 +1,36 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:48:02.750449+00:00",
+  "request_id": "test-123",
+  "project_name": "test",
+  "target_stack": {
+    "backend": "Python/Django",
+    "frontend": "React",
+    "database": "PostgreSQL"
+  },
+  "directory_structure": {
+    "root": [
+      "requirements.txt",
+      "README.md",
+      ".env.example",
+      ".gitignore"
+    ],
+    "app": [
+      "main.py",
+      "config.py",
+      "api/",
+      "services/",
+      "models/",
+      "repositories/"
+    ],
+    "tests": [
+      "test_api.py",
+      "test_services.py",
+      "conftest.py"
+    ],
+    "database": [
+      "schema.sql"
+    ]
+  },
+  "components": []
+}

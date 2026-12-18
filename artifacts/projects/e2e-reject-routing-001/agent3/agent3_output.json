@@ -1,0 +1,12 @@
+{
+  "request_id": "e2e-reject-routing-001",
+  "status": "PARTIAL",
+  "summary": "Analysis in progress",
+  "overall_confidence": 98,
+  "visual_artifacts_count": 4,
+  "documentation_artifacts_count": 3,
+  "applications_count": 1,
+  "components_count": 4,
+  "services_count": 4,
+  "generated_at": "2026-12-04T08:48:01.659499+00:00"
+}

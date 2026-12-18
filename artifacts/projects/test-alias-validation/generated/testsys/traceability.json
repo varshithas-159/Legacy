@@ -1,0 +1,34 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:51:11.163663+00:00",
+  "request_id": "test-alias-validation",
+  "project_name": "testsys",
+  "records": [
+    {
+      "trace_id": "tr_001",
+      "legacy_file": "TestSysRecord.src",
+      "legacy_element": "SYSTEM_REC",
+      "agent2_symbol": "symbol_testsysrecord",
+      "business_rule": "BR-GEN-01",
+      "target_file": "app/models/domain.py",
+      "target_element": "TestSysRecord",
+      "preserved": true,
+      "confidence": 90
+    }
+  ],
+  "mappings": [
+    {
+      "trace_id": "tr_001",
+      "legacy_file": "TestSysRecord.src",
+      "legacy_element": "SYSTEM_REC",
+      "agent2_symbol": "symbol_testsysrecord",
+      "business_rule": "BR-GEN-01",
+      "target_file": "app/models/domain.py",
+      "target_element": "TestSysRecord",
+      "preserved": true,
+      "confidence": 90
+    }
+  ],
+  "total_records": 1,
+  "total_mappings": 1
+}

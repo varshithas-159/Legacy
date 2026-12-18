@@ -1,0 +1,67 @@
+{
+  "title": "Behavioral Difference and Verification Matrix",
+  "domain": "USER_AUTH",
+  "summary": "10 contracts verified, 0 failures, runtime equivalence UNVERIFIED.",
+  "static_alignment": "PASSED",
+  "runtime_status": "UNVERIFIED",
+  "passed_rules": [
+    "check_no_scaffold_placeholders",
+    "check_api_coverage",
+    "check_database_mapping",
+    "check_operation_registeruser",
+    "check_operation_authenticateuser",
+    "check_operation_getuserprofile",
+    "check_operation_listusers",
+    "check_operation_accesssecureresource",
+    "check_entity_user",
+    "check_entity_usersession",
+    "static_contract_alignment_gate",
+    "runtime_behavioral_equivalence_gate"
+  ],
+  "failed_rules": [],
+  "verified_scenarios": [
+    {
+      "scenario": "register_user",
+      "expected": "RegistrationBean.register: Registers a new user into the system with credentials and default 'SIE' role",
+      "actual": "/api/users/register (POST)",
+      "status": "MATCH"
+    },
+    {
+      "scenario": "authenticate_user",
+      "expected": "MyLoginModule.login: Authenticates credentials (validates admin/123456 or registered users) and assigns 'SIE' role in 'Roles' group",
+      "actual": "/api/auth/login (POST)",
+      "status": "MATCH"
+    },
+    {
+      "scenario": "get_user_profile",
+      "expected": "RegistrationBean.findUser: Retrieves registered user details and assigned security roles",
+      "actual": "/api/users/{username} (GET)",
+      "status": "MATCH"
+    },
+    {
+      "scenario": "list_users",
+      "expected": "RegistrationBean.listUsers: List all active user accounts",
+      "actual": "/api/users (GET)",
+      "status": "MATCH"
+    },
+    {
+      "scenario": "access_secure_resource",
+      "expected": "SecureAction.execute: Accesses protected enterprise resource requiring authenticated session with 'SIE' role",
+      "actual": "/api/secure/resource (GET)",
+      "status": "MATCH"
+    },
+    {
+      "scenario": "Data Entity: users",
+      "expected": "Legacy table/entity: users",
+      "actual": "Modern ORM model for users",
+      "status": "MATCH"
+    },
+    {
+      "scenario": "Data Entity: user_sessions",
+      "expected": "Legacy table/entity: user_sessions",
+      "actual": "Modern ORM model for user_sessions",
+      "status": "MATCH"
+    }
+  ],
+  "equivalence_status": "STATICALLY_ALIGNED"
+}

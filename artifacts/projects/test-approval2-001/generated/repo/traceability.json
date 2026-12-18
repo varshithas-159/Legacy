@@ -1,0 +1,34 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:49:10.075357+00:00",
+  "request_id": "test-approval2-001",
+  "project_name": "repo",
+  "records": [
+    {
+      "trace_id": "tr_001",
+      "legacy_file": "ModernizedAppRecord.src",
+      "legacy_element": "SYSTEM_REC",
+      "agent2_symbol": "symbol_modernizedapprecord",
+      "business_rule": "BR-GEN-01",
+      "target_file": "app/models/domain.py",
+      "target_element": "ModernizedAppRecord",
+      "preserved": true,
+      "confidence": 90
+    }
+  ],
+  "mappings": [
+    {
+      "trace_id": "tr_001",
+      "legacy_file": "ModernizedAppRecord.src",
+      "legacy_element": "SYSTEM_REC",
+      "agent2_symbol": "symbol_modernizedapprecord",
+      "business_rule": "BR-GEN-01",
+      "target_file": "app/models/domain.py",
+      "target_element": "ModernizedAppRecord",
+      "preserved": true,
+      "confidence": 90
+    }
+  ],
+  "total_records": 1,
+  "total_mappings": 1
+}

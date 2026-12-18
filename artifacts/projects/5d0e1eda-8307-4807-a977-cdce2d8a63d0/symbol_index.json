@@ -1,0 +1,65 @@
+{
+  "request_id": "5d0e1eda-8307-4807-a977-cdce2d8a63d0",
+  "symbol_index": {
+    "symbols": {
+      "classes": [],
+      "methods": [],
+      "functions": [
+        {
+          "file": "main.py",
+          "name": "main",
+          "return_type": null,
+          "start_line": 1,
+          "end_line": 2,
+          "parameters": []
+        },
+        {
+          "file": "utils.py",
+          "name": "util",
+          "return_type": null,
+          "start_line": 1,
+          "end_line": 2,
+          "parameters": []
+        }
+      ],
+      "interfaces": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": []
+    },
+    "counts": {
+      "total_symbols": 2,
+      "classes": 0,
+      "methods": 0,
+      "functions": 2,
+      "interfaces": 0,
+      "api_endpoints": 0,
+      "database_definitions": 0,
+      "entry_points": 0,
+      "total_classes": 0,
+      "total_methods": 0,
+      "total_functions": 2,
+      "total_interfaces": 0,
+      "total_api_endpoints": 0,
+      "total_database_definitions": 0,
+      "total_entry_points": 0
+    },
+    "summary": {
+      "total_symbols": 2,
+      "classes": 0,
+      "methods": 0,
+      "functions": 2,
+      "interfaces": 0,
+      "api_endpoints": 0,
+      "database_definitions": 0,
+      "entry_points": 0,
+      "total_classes": 0,
+      "total_methods": 0,
+      "total_functions": 2,
+      "total_interfaces": 0,
+      "total_api_endpoints": 0,
+      "total_database_definitions": 0,
+      "total_entry_points": 0
+    }
+  }
+}

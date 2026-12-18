@@ -1,0 +1,23 @@
+graph TB
+  subgraph Entrypoints ["⚡ Entry Points & Request Routing"]
+    api_API_0["⚡ API_0"]
+    comp_OwnerController["🧭 OwnerController (CONTROLLER)"]
+    comp_PetController["🧭 PetController (CONTROLLER)"]
+    comp_VisitController["🧭 VisitController (CONTROLLER)"]
+  end
+
+  subgraph Application ["⚙️ Core Business Logic & Domain Services"]
+    comp_for["⚙️ for (Java)"]
+    comp_Person["⚙️ Person (Java)"]
+    comp_Owner["⚙️ Owner (Java)"]
+    comp_Pet["⚙️ Pet (Java)"]
+    comp_PetType["⚙️ PetType (Java)"]
+    comp_Visit["⚙️ Visit (Java)"]
+  end
+
+  subgraph Persistence ["💾 Data Access & Persistence"]
+    comp_BaseEntity["💾 BaseEntity (DATA_ACCESS)"]
+    comp_NamedEntity["💾 NamedEntity (DATA_ACCESS)"]
+  end
+
+  comp_Visit -->|calls| comp_Pet

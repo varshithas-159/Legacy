@@ -1,0 +1,42 @@
+{
+  "request_id": "660d2c7f-3184-4b24-ab41-a3016faefd3a",
+  "dependency_graph": {
+    "nodes": [
+      {
+        "id": "main.py",
+        "type": "file",
+        "language": "python",
+        "symbols_count": 1
+      },
+      {
+        "id": "requirements.txt",
+        "type": "file",
+        "language": "python",
+        "symbols_count": 0
+      },
+      {
+        "id": "setup.py",
+        "type": "file",
+        "language": "python",
+        "symbols_count": 0
+      },
+      {
+        "id": "utils.py",
+        "type": "file",
+        "language": "python",
+        "symbols_count": 1
+      }
+    ],
+    "edges": [],
+    "external_dependencies": [
+      {
+        "name": "requests",
+        "version": "2.28.0"
+      },
+      {
+        "name": "flask",
+        "version": "2.0.0"
+      }
+    ]
+  }
+}

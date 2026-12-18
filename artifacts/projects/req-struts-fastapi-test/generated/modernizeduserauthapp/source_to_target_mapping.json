@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:53:33.916177+00:00",
+  "request_id": "req-struts-fastapi-test",
+  "project_name": "modernizeduserauthapp",
+  "mappings": [
+    "map_register",
+    "map_login",
+    "map_MyPrincipal",
+    "map_execute",
+    "map_execute",
+    "map_RegisterAction",
+    "map_RegistrationBean"
+  ],
+  "total_mappings": 7
+}

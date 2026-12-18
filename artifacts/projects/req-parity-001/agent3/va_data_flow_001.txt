@@ -1,0 +1,10 @@
+graph LR
+  df_entry["⚡ Input: API_0"]
+  df_comp_BillingController["⚙️ Process: BillingController"]
+  df_comp_BillingService["⚙️ Process: BillingService"]
+  df_comp_BillingRepository["⚙️ Process: BillingRepository"]
+  df_store[("🗄️ Store: PostgreSQL Database 15.2")]
+  df_entry --> df_comp_BillingController
+  df_comp_BillingController --> df_comp_BillingService
+  df_comp_BillingService --> df_comp_BillingRepository
+  df_comp_BillingRepository --> df_store

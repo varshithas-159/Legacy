@@ -1,0 +1,85 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:52:05.015967",
+  "request_id": "REQ-ENHANCED-001",
+  "nodes": [
+    {
+      "id": "handleOrderSubmission",
+      "type": "function",
+      "file": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_full_pipeline_execution_o0\\legacy_app\\OrderController.java"
+    },
+    {
+      "id": "orderService.calculateOrderTotal",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "orderService.updateOrderStatus",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "updateOrderStatus",
+      "type": "function",
+      "file": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_full_pipeline_execution_o0\\legacy_app\\OrderProcessingService.java"
+    },
+    {
+      "id": "dbConnection.prepareStatement",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "stmt.executeUpdate",
+      "type": "function",
+      "file": null
+    }
+  ],
+  "edges": [
+    {
+      "caller": "handleOrderSubmission",
+      "caller_file": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_full_pipeline_execution_o0\\legacy_app\\OrderController.java",
+      "callee": "orderService.calculateOrderTotal",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 7,
+      "evidence": "Line 7: call to orderService.calculateOrderTotal()"
+    },
+    {
+      "caller": "handleOrderSubmission",
+      "caller_file": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_full_pipeline_execution_o0\\legacy_app\\OrderController.java",
+      "callee": "orderService.updateOrderStatus",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 9,
+      "evidence": "Line 9: call to orderService.updateOrderStatus()"
+    },
+    {
+      "caller": "handleOrderSubmission",
+      "caller_file": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_full_pipeline_execution_o0\\legacy_app\\OrderController.java",
+      "callee": "orderService.updateOrderStatus",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 11,
+      "evidence": "Line 11: call to orderService.updateOrderStatus()"
+    },
+    {
+      "caller": "updateOrderStatus",
+      "caller_file": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_full_pipeline_execution_o0\\legacy_app\\OrderProcessingService.java",
+      "callee": "dbConnection.prepareStatement",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 23,
+      "evidence": "Line 23: call to dbConnection.prepareStatement()"
+    },
+    {
+      "caller": "updateOrderStatus",
+      "caller_file": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_full_pipeline_execution_o0\\legacy_app\\OrderProcessingService.java",
+      "callee": "stmt.executeUpdate",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 24,
+      "evidence": "Line 24: call to stmt.executeUpdate()"
+    }
+  ],
+  "entry_points": []
+}

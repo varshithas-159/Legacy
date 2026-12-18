@@ -1,0 +1,122 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:12:38.593937",
+  "request_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+  "interactions": [
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+      "line_number": 48,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "ORM",
+      "table_name": null,
+      "evidence": "@Entity",
+      "confidence": 60
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+      "line_number": 49,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "ORM",
+      "table_name": null,
+      "evidence": "@Table(name = \"owners\")",
+      "confidence": 60
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+      "line_number": 44,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "ORM",
+      "table_name": null,
+      "evidence": "@Entity",
+      "confidence": 60
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+      "line_number": 45,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "ORM",
+      "table_name": null,
+      "evidence": "@Table(name = \"pets\")",
+      "confidence": 60
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetType.java",
+      "line_number": 26,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "ORM",
+      "table_name": null,
+      "evidence": "@Entity",
+      "confidence": 60
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetType.java",
+      "line_number": 27,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "ORM",
+      "table_name": null,
+      "evidence": "@Table(name = \"types\")",
+      "confidence": 60
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/Visit.java",
+      "line_number": 35,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "ORM",
+      "table_name": null,
+      "evidence": "@Entity",
+      "confidence": 60
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/Visit.java",
+      "line_number": 36,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "ORM",
+      "table_name": null,
+      "evidence": "@Table(name = \"visits\")",
+      "confidence": 60
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/vet/Specialty.java",
+      "line_number": 28,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "ORM",
+      "table_name": null,
+      "evidence": "@Entity",
+      "confidence": 60
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/vet/Specialty.java",
+      "line_number": 29,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "ORM",
+      "table_name": null,
+      "evidence": "@Table(name = \"specialties\")",
+      "confidence": 60
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+      "line_number": 43,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "ORM",
+      "table_name": null,
+      "evidence": "@Entity",
+      "confidence": 60
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+      "line_number": 44,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "ORM",
+      "table_name": null,
+      "evidence": "@Table(name = \"vets\")",
+      "confidence": 60
+    }
+  ],
+  "statistics": {
+    "total_interactions": 12,
+    "operation_types": {
+      "ORM": 12
+    },
+    "affected_tables": 0
+  }
+}

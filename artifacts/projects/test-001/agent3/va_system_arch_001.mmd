@@ -1,0 +1,26 @@
+graph TB
+  subgraph Entrypoints ["⚡ Entry Points & Request Routing"]
+    api_AuthAPI["⚡ AuthAPI [/auth/login]"]
+  end
+
+  subgraph Security ["🔒 Security & Authentication"]
+    comp_AuthService["🔒 AuthService (SECURITY)"]
+    comp_auth_py["🔒 auth.py (SECURITY)"]
+  end
+
+  subgraph Application ["⚙️ Core Business Logic & Domain Services"]
+    comp_OrderService["⚙️ OrderService (Java)"]
+    comp_order_java["⚙️ order.java (Java)"]
+  end
+
+  subgraph Storage ["🗄️ Databases & Storage"]
+    db_PostgreSQL[("🗄️ PostgreSQL Database")]
+  end
+
+  subgraph External ["🌐 External Integrations"]
+    ext_PaymentGateway["🌐 PaymentGateway (HTTP/REST)"]
+  end
+
+  comp_AuthService -->|DEPENDS_ON| db_PostgreSQL
+  comp_OrderService -->|CALLS| comp_AuthService
+  comp_OrderService -->|queries / persists to| db_PostgreSQL

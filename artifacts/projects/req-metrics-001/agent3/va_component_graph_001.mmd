@@ -1,0 +1,7 @@
+graph TB
+  comp_BillingController["BillingController [CONTROLLER]"]
+  comp_BillingService["BillingService [SERVICE]"]
+  comp_BillingRepository["BillingRepository [REPOSITORY]"]
+
+  comp_BillingController -->|depends on| comp_BillingService
+  comp_BillingService -->|depends on| comp_BillingRepository

@@ -1,0 +1,162 @@
+[
+  {
+    "trace_id": "tr_0001",
+    "source_repo_id": "test-universal-asp.net-core",
+    "source_path": "/bank/balance",
+    "component_id": "endpoint:GET:/bank/balance",
+    "component_type": "ENDPOINT",
+    "original_responsibility": "Inquire account balance with monthly fee check",
+    "target_technology": "ASP.NET Core",
+    "target_artifacts": [
+      "Controllers/ActionsController.cs",
+      "validation_report.json",
+      "behavior_diff.json"
+    ],
+    "target_symbols": [],
+    "target_routes": [
+      "GET /bank/balance"
+    ],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "Controllers/ActionsController.cs",
+          "validation_report.json",
+          "behavior_diff.json"
+        ],
+        "matched_pattern": "/bank/balance"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0002",
+    "source_repo_id": "test-universal-asp.net-core",
+    "source_path": "/bank/deposit",
+    "component_id": "endpoint:POST:/bank/deposit",
+    "component_type": "ENDPOINT",
+    "original_responsibility": "Deposit funds into account and update audit balance",
+    "target_technology": "ASP.NET Core",
+    "target_artifacts": [
+      "Controllers/ActionsController.cs",
+      "validation_report.json",
+      "behavior_diff.json"
+    ],
+    "target_symbols": [],
+    "target_routes": [
+      "POST /bank/deposit"
+    ],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "Controllers/ActionsController.cs",
+          "validation_report.json",
+          "behavior_diff.json"
+        ],
+        "matched_pattern": "/bank/deposit"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0003",
+    "source_repo_id": "test-universal-asp.net-core",
+    "source_path": "/bank/withdraw",
+    "component_id": "endpoint:POST:/bank/withdraw",
+    "component_type": "ENDPOINT",
+    "original_responsibility": "Withdraw funds verifying non-negative balance and minimum limit",
+    "target_technology": "ASP.NET Core",
+    "target_artifacts": [
+      "Controllers/ActionsController.cs",
+      "validation_report.json",
+      "behavior_diff.json"
+    ],
+    "target_symbols": [],
+    "target_routes": [
+      "POST /bank/withdraw"
+    ],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "Controllers/ActionsController.cs",
+          "validation_report.json",
+          "behavior_diff.json"
+        ],
+        "matched_pattern": "/bank/withdraw"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0004",
+    "source_repo_id": "test-universal-asp.net-core",
+    "source_path": "/bank/transfer",
+    "component_id": "endpoint:POST:/bank/transfer",
+    "component_type": "ENDPOINT",
+    "original_responsibility": "Atomic transfer between accounts with balance verification",
+    "target_technology": "ASP.NET Core",
+    "target_artifacts": [
+      "Controllers/ActionsController.cs",
+      "validation_report.json",
+      "behavior_diff.json"
+    ],
+    "target_symbols": [],
+    "target_routes": [
+      "POST /bank/transfer"
+    ],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "Controllers/ActionsController.cs",
+          "validation_report.json",
+          "behavior_diff.json"
+        ],
+        "matched_pattern": "/bank/transfer"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0005",
+    "source_repo_id": "test-universal-asp.net-core",
+    "source_path": "",
+    "component_id": "rule:BR_01",
+    "component_type": "BUSINESS_RULE",
+    "original_responsibility": "rules",
+    "target_technology": "ASP.NET Core",
+    "target_artifacts": [
+      "behavior_diff.json"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "MANY_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "behavior_diff.json"
+        ],
+        "rule_id": "BR_01",
+        "description": "rules"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  }
+]

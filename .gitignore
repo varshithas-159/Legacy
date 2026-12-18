@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+!.env.*.example
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+artifacts/workflow_state.db
+backend/artifacts/workflow_state.db
+*.sqlite3
+gcm-diagnose.log

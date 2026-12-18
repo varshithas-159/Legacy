@@ -1,0 +1,307 @@
+{
+  "programming_languages": [
+    {
+      "name": "Java",
+      "file_count": 7,
+      "loc": 188,
+      "loc_percentage": 30.6,
+      "file_percentage": 25.9,
+      "denominator_loc": 614,
+      "denominator_files": 27,
+      "locations": [
+        "app-ejb/src/com/example/RegistrationBean.java",
+        "app-ejb/src/com/example/RegistrationEJB.java",
+        "app-ejb/src/com/example/RegistrationHome.java",
+        "app-ejb/src/com/example/jaas/MyLoginModule.java",
+        "app-ejb/src/com/example/jaas/MyPrincipal.java",
+        "app-web/src/com/example/RegisterAction.java",
+        "app-web/src/com/example/SecureAction.java"
+      ]
+    }
+  ],
+  "markup_config_languages": [
+    {
+      "name": "XML",
+      "file_count": 11,
+      "loc": 253,
+      "loc_percentage": 41.2,
+      "file_percentage": 40.7,
+      "denominator_loc": 614,
+      "denominator_files": 27,
+      "locations": [
+        "app-ear/.project",
+        "app-ear/META-INF/application.xml",
+        "app-ejb/.classpath",
+        "app-ejb/.project",
+        "app-ejb/src/META-INF/ejb-jar.xml",
+        "app-ejb/src/META-INF/jboss.xml",
+        "app-web/.classpath",
+        "app-web/.project",
+        "app-web/WebRoot/WEB-INF/jboss-web.xml",
+        "app-web/WebRoot/WEB-INF/struts-config.xml"
+      ]
+    },
+    {
+      "name": "JSP",
+      "file_count": 7,
+      "loc": 120,
+      "loc_percentage": 19.5,
+      "file_percentage": 25.9,
+      "denominator_loc": 614,
+      "denominator_files": 27,
+      "locations": [
+        "app-web/WebRoot/index.jsp",
+        "app-web/WebRoot/register.jsp",
+        "app-web/WebRoot/register_confirmation.jsp",
+        "app-web/WebRoot/jaas/login.jsp",
+        "app-web/WebRoot/jaas/login_error.jsp",
+        "app-web/WebRoot/jaas/logoff.jsp",
+        "app-web/WebRoot/secure/index.jsp"
+      ]
+    },
+    {
+      "name": "Markdown",
+      "file_count": 1,
+      "loc": 48,
+      "loc_percentage": 7.8,
+      "file_percentage": 3.7,
+      "denominator_loc": 614,
+      "denominator_files": 27,
+      "locations": [
+        "README.md"
+      ]
+    },
+    {
+      "name": "Properties / Config",
+      "file_count": 1,
+      "loc": 5,
+      "loc_percentage": 0.8,
+      "file_percentage": 3.7,
+      "denominator_loc": 614,
+      "denominator_files": 27,
+      "locations": [
+        ".gitignore"
+      ]
+    }
+  ],
+  "styling_languages": [],
+  "data_formats": [],
+  "script_and_query_languages": [],
+  "unclassified_formats": [],
+  "file_inventory": {
+    "properties": 1,
+    "markdown": 1,
+    "xml": 11,
+    "java": 7,
+    "mf": 2,
+    "jsp": 7,
+    "jar": 10
+  },
+  "languages": [
+    {
+      "name": "XML",
+      "category": "markup",
+      "category_label": "Markup",
+      "version": null,
+      "locations": [
+        "app-ear/.project",
+        "app-ear/META-INF/application.xml",
+        "app-ejb/.classpath",
+        "app-ejb/.project",
+        "app-ejb/src/META-INF/ejb-jar.xml",
+        "app-ejb/src/META-INF/jboss.xml",
+        "app-web/.classpath",
+        "app-web/.project",
+        "app-web/WebRoot/WEB-INF/jboss-web.xml",
+        "app-web/WebRoot/WEB-INF/struts-config.xml"
+      ],
+      "evidence": [
+        {
+          "type": "SOURCE_CODE_STRUCTURE",
+          "location": "app-ear/.project",
+          "confidence_contribution": 0.85
+        }
+      ],
+      "file_count": 11,
+      "loc": 253,
+      "loc_percentage": 41.2,
+      "file_percentage": 40.7,
+      "denominator_loc": 614,
+      "denominator_files": 27,
+      "confidence": 85,
+      "confidence_score": 0.85
+    },
+    {
+      "name": "Java",
+      "category": "programming",
+      "category_label": "Programming Language",
+      "version": null,
+      "locations": [
+        "app-ejb/src/com/example/RegistrationBean.java",
+        "app-ejb/src/com/example/RegistrationEJB.java",
+        "app-ejb/src/com/example/RegistrationHome.java",
+        "app-ejb/src/com/example/jaas/MyLoginModule.java",
+        "app-ejb/src/com/example/jaas/MyPrincipal.java",
+        "app-web/src/com/example/RegisterAction.java",
+        "app-web/src/com/example/SecureAction.java"
+      ],
+      "evidence": [
+        {
+          "type": "SOURCE_CODE_STRUCTURE",
+          "location": "app-ejb/src/com/example/RegistrationBean.java",
+          "confidence_contribution": 0.85
+        }
+      ],
+      "file_count": 7,
+      "loc": 188,
+      "loc_percentage": 30.6,
+      "file_percentage": 25.9,
+      "denominator_loc": 614,
+      "denominator_files": 27,
+      "confidence": 85,
+      "confidence_score": 0.85
+    },
+    {
+      "name": "JSP",
+      "category": "markup",
+      "category_label": "Markup",
+      "version": null,
+      "locations": [
+        "app-web/WebRoot/index.jsp",
+        "app-web/WebRoot/register.jsp",
+        "app-web/WebRoot/register_confirmation.jsp",
+        "app-web/WebRoot/jaas/login.jsp",
+        "app-web/WebRoot/jaas/login_error.jsp",
+        "app-web/WebRoot/jaas/logoff.jsp",
+        "app-web/WebRoot/secure/index.jsp"
+      ],
+      "evidence": [
+        {
+          "type": "SOURCE_CODE_STRUCTURE",
+          "location": "app-web/WebRoot/index.jsp",
+          "confidence_contribution": 0.85
+        }
+      ],
+      "file_count": 7,
+      "loc": 120,
+      "loc_percentage": 19.5,
+      "file_percentage": 25.9,
+      "denominator_loc": 614,
+      "denominator_files": 27,
+      "confidence": 85,
+      "confidence_score": 0.85
+    },
+    {
+      "name": "Markdown",
+      "category": "documentation",
+      "category_label": "Documentation",
+      "version": null,
+      "locations": [
+        "README.md"
+      ],
+      "evidence": [
+        {
+          "type": "SOURCE_CODE_STRUCTURE",
+          "location": "README.md",
+          "confidence_contribution": 0.85
+        }
+      ],
+      "file_count": 1,
+      "loc": 48,
+      "loc_percentage": 7.8,
+      "file_percentage": 3.7,
+      "denominator_loc": 614,
+      "denominator_files": 27,
+      "confidence": 85,
+      "confidence_score": 0.85
+    },
+    {
+      "name": "Properties / Config",
+      "category": "configuration_data",
+      "category_label": "Configuration/Data",
+      "version": null,
+      "locations": [
+        ".gitignore"
+      ],
+      "evidence": [
+        {
+          "type": "SOURCE_CODE_STRUCTURE",
+          "location": ".gitignore",
+          "confidence_contribution": 0.85
+        }
+      ],
+      "file_count": 1,
+      "loc": 5,
+      "loc_percentage": 0.8,
+      "file_percentage": 3.7,
+      "denominator_loc": 614,
+      "denominator_files": 27,
+      "confidence": 85,
+      "confidence_score": 0.85
+    }
+  ],
+  "frameworks": [
+    {
+      "name": "Apache Struts",
+      "version": null,
+      "locations": [
+        "app-web/WebRoot/WEB-INF/struts-config.xml",
+        "app-web/WebRoot/WEB-INF/web.xml",
+        "app-web/WebRoot/WEB-INF/lib/struts-legacy.jar",
+        "app-web/WebRoot/WEB-INF/lib/struts.jar"
+      ],
+      "evidence": [
+        {
+          "type": "CONFIGURATION_FILE",
+          "location": "app-web/WebRoot/WEB-INF/struts-config.xml",
+          "detail": "struts-config.xml",
+          "confidence_contribution": 0.85
+        },
+        {
+          "type": "SERVLET_MAPPING",
+          "location": "app-web/WebRoot/WEB-INF/web.xml",
+          "detail": "org.apache.struts.action.actionservlet",
+          "confidence_contribution": 0.93
+        },
+        {
+          "type": "JAR_DEPENDENCY",
+          "location": "app-web/WebRoot/WEB-INF/lib/struts-legacy.jar",
+          "detail": "struts-legacy.jar",
+          "confidence_contribution": 0.9
+        },
+        {
+          "type": "JAR_DEPENDENCY",
+          "location": "app-web/WebRoot/WEB-INF/lib/struts.jar",
+          "detail": "struts.jar",
+          "confidence_contribution": 0.9
+        }
+      ],
+      "confidence": 100,
+      "confidence_score": 0.999895
+    },
+    {
+      "name": "Servlet API",
+      "version": null,
+      "locations": [
+        "app-web/WebRoot/WEB-INF/web.xml"
+      ],
+      "evidence": [
+        {
+          "type": "CONFIGURATION_FILE",
+          "location": "app-web/WebRoot/WEB-INF/web.xml",
+          "detail": "web.xml",
+          "confidence_contribution": 0.85
+        }
+      ],
+      "confidence": 85,
+      "confidence_score": 0.85
+    }
+  ],
+  "runtimes": [],
+  "build_systems": [],
+  "package_managers": [],
+  "databases": [],
+  "deployment_technologies": [],
+  "infrastructure_technologies": [],
+  "external_integrations": []
+}

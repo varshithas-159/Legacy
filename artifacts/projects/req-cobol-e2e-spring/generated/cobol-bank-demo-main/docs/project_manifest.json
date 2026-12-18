@@ -1,0 +1,970 @@
+{
+  "request_id": "req-cobol-e2e-spring",
+  "project_id": "cobol-bank-demo-main",
+  "repository_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\cobol-bank-demo-main",
+  "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+  "created_at": "2026-12-04T08:47:40.980113+00:00",
+  "updated_at": "2026-12-04T08:47:44.955932+00:00",
+  "source_languages": [
+    {
+      "name": "COBOL",
+      "file_count": 2,
+      "loc": 2821,
+      "loc_percentage": 64.5,
+      "file_percentage": 9.1,
+      "denominator_loc": 4377,
+      "denominator_files": 22,
+      "locations": [
+        "BANKMAIN.cbl",
+        "SEEDDATA.cbl"
+      ]
+    },
+    {
+      "name": "Java",
+      "file_count": 14,
+      "loc": 1152,
+      "loc_percentage": 26.3,
+      "file_percentage": 63.6,
+      "denominator_loc": 4377,
+      "denominator_files": 22,
+      "locations": [
+        "bank-modern/src/main/java/com/fnb/bank/BankApplication.java",
+        "bank-modern/src/main/java/com/fnb/bank/DataSeeder.java",
+        "bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+        "bank-modern/src/main/java/com/fnb/bank/controller/CustomerController.java",
+        "bank-modern/src/main/java/com/fnb/bank/controller/GlobalExceptionHandler.java",
+        "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+        "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+        "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+        "bank-modern/src/main/java/com/fnb/bank/repository/AccountRepository.java",
+        "bank-modern/src/main/java/com/fnb/bank/repository/CustomerRepository.java"
+      ]
+    }
+  ],
+  "source_frameworks": [
+    "Spring Boot"
+  ],
+  "source_entry_points": [],
+  "source_modules": [],
+  "detected_capabilities": [],
+  "business_domains": [],
+  "source_file_inventory": [
+    {
+      "category": "properties",
+      "count": 2
+    },
+    {
+      "category": "cobol",
+      "count": 2
+    },
+    {
+      "category": "make",
+      "count": 1
+    },
+    {
+      "category": "markdown",
+      "count": 1
+    },
+    {
+      "category": "shell",
+      "count": 1
+    },
+    {
+      "category": "xml",
+      "count": 1
+    },
+    {
+      "category": "java",
+      "count": 14
+    }
+  ],
+  "source_api_inventory": [],
+  "source_entity_inventory": [],
+  "business_rule_inventory": [
+    {
+      "rule_id": "RULE-001",
+      "name": "Workflow Rule in DataSeeder.java",
+      "what_it_does": "State transition to status status",
+      "trigger": "System request or service execution",
+      "implementation_location": {
+        "file": "source_file",
+        "method": "process",
+        "line_range": "L1-L50"
+      },
+      "participating_files_and_methods": [
+        {
+          "file": "source_file",
+          "method": "process"
+        }
+      ],
+      "outcome": "State change or computation result",
+      "dependent_operations": [
+        "Downstream workflows"
+      ],
+      "change_impact": "Requires regression validation across dependent components",
+      "severity": "MEDIUM",
+      "confidence": "MEDIUM",
+      "verification_status": "Contextual interpretation",
+      "evidence": "Static analysis observation"
+    },
+    {
+      "rule_id": "RULE-002",
+      "name": "Workflow Rule in DataSeeder.java",
+      "what_it_does": "State transition to status status",
+      "trigger": "System request or service execution",
+      "implementation_location": {
+        "file": "source_file",
+        "method": "process",
+        "line_range": "L1-L50"
+      },
+      "participating_files_and_methods": [
+        {
+          "file": "source_file",
+          "method": "process"
+        }
+      ],
+      "outcome": "State change or computation result",
+      "dependent_operations": [
+        "Downstream workflows"
+      ],
+      "change_impact": "Requires regression validation across dependent components",
+      "severity": "MEDIUM",
+      "confidence": "MEDIUM",
+      "verification_status": "Contextual interpretation",
+      "evidence": "Static analysis observation"
+    },
+    {
+      "rule_id": "RULE-003",
+      "name": "Workflow Rule in DataSeeder.java",
+      "what_it_does": "State transition to status status",
+      "trigger": "System request or service execution",
+      "implementation_location": {
+        "file": "source_file",
+        "method": "process",
+        "line_range": "L1-L50"
+      },
+      "participating_files_and_methods": [
+        {
+          "file": "source_file",
+          "method": "process"
+        }
+      ],
+      "outcome": "State change or computation result",
+      "dependent_operations": [
+        "Downstream workflows"
+      ],
+      "change_impact": "Requires regression validation across dependent components",
+      "severity": "MEDIUM",
+      "confidence": "MEDIUM",
+      "verification_status": "Contextual interpretation",
+      "evidence": "Static analysis observation"
+    },
+    {
+      "rule_id": "RULE-004",
+      "name": "Fee Calculation in AccountController.java",
+      "what_it_does": "Calculates fee using formula: body != null && body.containsKey(\"amount\")",
+      "trigger": "System request or service execution",
+      "implementation_location": {
+        "file": "source_file",
+        "method": "process",
+        "line_range": "L1-L50"
+      },
+      "participating_files_and_methods": [
+        {
+          "file": "source_file",
+          "method": "process"
+        }
+      ],
+      "outcome": "State change or computation result",
+      "dependent_operations": [
+        "Downstream workflows"
+      ],
+      "change_impact": "Requires regression validation across dependent components",
+      "severity": "MEDIUM",
+      "confidence": "MEDIUM",
+      "verification_status": "Contextual interpretation",
+      "evidence": "Static analysis observation"
+    },
+    {
+      "rule_id": "RULE-005",
+      "name": "Workflow Rule in BankingService.java",
+      "what_it_does": "Transaction boundary enforced",
+      "trigger": "System request or service execution",
+      "implementation_location": {
+        "file": "source_file",
+        "method": "process",
+        "line_range": "L1-L50"
+      },
+      "participating_files_and_methods": [
+        {
+          "file": "source_file",
+          "method": "process"
+        }
+      ],
+      "outcome": "State change or computation result",
+      "dependent_operations": [
+        "Downstream workflows"
+      ],
+      "change_impact": "Requires regression validation across dependent components",
+      "severity": "MEDIUM",
+      "confidence": "MEDIUM",
+      "verification_status": "Contextual interpretation",
+      "evidence": "Static analysis observation"
+    },
+    {
+      "rule_id": "RULE-006",
+      "name": "Workflow Rule in BankingService.java",
+      "what_it_does": "Transaction boundary enforced",
+      "trigger": "System request or service execution",
+      "implementation_location": {
+        "file": "source_file",
+        "method": "process",
+        "line_range": "L1-L50"
+      },
+      "participating_files_and_methods": [
+        {
+          "file": "source_file",
+          "method": "process"
+        }
+      ],
+      "outcome": "State change or computation result",
+      "dependent_operations": [
+        "Downstream workflows"
+      ],
+      "change_impact": "Requires regression validation across dependent components",
+      "severity": "MEDIUM",
+      "confidence": "MEDIUM",
+      "verification_status": "Contextual interpretation",
+      "evidence": "Static analysis observation"
+    },
+    {
+      "rule_id": "RULE-007",
+      "name": "Validation Guard in BankingService.java",
+      "what_it_does": "Enforces validation constraint: (acct.getAvailBal().compareTo(amount) < 0)",
+      "trigger": "System request or service execution",
+      "implementation_location": {
+        "file": "source_file",
+        "method": "process",
+        "line_range": "L1-L50"
+      },
+      "participating_files_and_methods": [
+        {
+          "file": "source_file",
+          "method": "process"
+        }
+      ],
+      "outcome": "State change or computation result",
+      "dependent_operations": [
+        "Downstream workflows"
+      ],
+      "change_impact": "Requires regression validation across dependent components",
+      "severity": "MEDIUM",
+      "confidence": "MEDIUM",
+      "verification_status": "Contextual interpretation",
+      "evidence": "Static analysis observation"
+    },
+    {
+      "rule_id": "RULE-008",
+      "name": "Workflow Rule in BankingService.java",
+      "what_it_does": "Transaction boundary enforced",
+      "trigger": "System request or service execution",
+      "implementation_location": {
+        "file": "source_file",
+        "method": "process",
+        "line_range": "L1-L50"
+      },
+      "participating_files_and_methods": [
+        {
+          "file": "source_file",
+          "method": "process"
+        }
+      ],
+      "outcome": "State change or computation result",
+      "dependent_operations": [
+        "Downstream workflows"
+      ],
+      "change_impact": "Requires regression validation across dependent components",
+      "severity": "MEDIUM",
+      "confidence": "MEDIUM",
+      "verification_status": "Contextual interpretation",
+      "evidence": "Static analysis observation"
+    },
+    {
+      "rule_id": "RULE-009",
+      "name": "Validation Guard in BankingService.java",
+      "what_it_does": "Enforces validation constraint: (from.getAvailBal().compareTo(amount) < 0)",
+      "trigger": "System request or service execution",
+      "implementation_location": {
+        "file": "source_file",
+        "method": "process",
+        "line_range": "L1-L50"
+      },
+      "participating_files_and_methods": [
+        {
+          "file": "source_file",
+          "method": "process"
+        }
+      ],
+      "outcome": "State change or computation result",
+      "dependent_operations": [
+        "Downstream workflows"
+      ],
+      "change_impact": "Requires regression validation across dependent components",
+      "severity": "MEDIUM",
+      "confidence": "MEDIUM",
+      "verification_status": "Contextual interpretation",
+      "evidence": "Static analysis observation"
+    },
+    {
+      "rule_id": "RULE-010",
+      "name": "Workflow Rule in BankingService.java",
+      "what_it_does": "Transaction boundary enforced",
+      "trigger": "System request or service execution",
+      "implementation_location": {
+        "file": "source_file",
+        "method": "process",
+        "line_range": "L1-L50"
+      },
+      "participating_files_and_methods": [
+        {
+          "file": "source_file",
+          "method": "process"
+        }
+      ],
+      "outcome": "State change or computation result",
+      "dependent_operations": [
+        "Downstream workflows"
+      ],
+      "change_impact": "Requires regression validation across dependent components",
+      "severity": "MEDIUM",
+      "confidence": "MEDIUM",
+      "verification_status": "Contextual interpretation",
+      "evidence": "Static analysis observation"
+    },
+    {
+      "rule_id": "RULE-011",
+      "name": "Workflow Rule in BankingService.java",
+      "what_it_does": "State transition to status P",
+      "trigger": "System request or service execution",
+      "implementation_location": {
+        "file": "source_file",
+        "method": "process",
+        "line_range": "L1-L50"
+      },
+      "participating_files_and_methods": [
+        {
+          "file": "source_file",
+          "method": "process"
+        }
+      ],
+      "outcome": "State change or computation result",
+      "dependent_operations": [
+        "Downstream workflows"
+      ],
+      "change_impact": "Requires regression validation across dependent components",
+      "severity": "MEDIUM",
+      "confidence": "MEDIUM",
+      "verification_status": "Contextual interpretation",
+      "evidence": "Static analysis observation"
+    }
+  ],
+  "ui_workflow_inventory": [],
+  "dependency_inventory": [],
+  "unsupported_constructs": [],
+  "target_technology_requirements": {},
+  "artifact_bindings": {
+    "project_structure.json": {
+      "artifact_id": "req-cobol-e2e-spring:AGENT_5:project_structure.json",
+      "artifact_name": "project_structure.json",
+      "relative_path": "project_structure.json",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\project_structure.json",
+      "agent_id": "AGENT_5",
+      "request_id": "req-cobol-e2e-spring",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:44.955932+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "pom.xml": {
+      "artifact_id": "req-cobol-e2e-spring:AGENT_5:pom.xml",
+      "artifact_name": "pom.xml",
+      "relative_path": "pom.xml",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\pom.xml",
+      "agent_id": "AGENT_5",
+      "request_id": "req-cobol-e2e-spring",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:44.955932+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "application.properties": {
+      "artifact_id": "req-cobol-e2e-spring:AGENT_5:application.properties",
+      "artifact_name": "application.properties",
+      "relative_path": "application.properties",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\src\\main\\resources\\application.properties",
+      "agent_id": "AGENT_5",
+      "request_id": "req-cobol-e2e-spring",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:44.955932+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "Account.java": {
+      "artifact_id": "req-cobol-e2e-spring:AGENT_5:Account.java",
+      "artifact_name": "Account.java",
+      "relative_path": "Account.java",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\src\\main\\java\\com\\example\\entity\\Account.java",
+      "agent_id": "AGENT_5",
+      "request_id": "req-cobol-e2e-spring",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:44.955932+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "Customer.java": {
+      "artifact_id": "req-cobol-e2e-spring:AGENT_5:Customer.java",
+      "artifact_name": "Customer.java",
+      "relative_path": "Customer.java",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\src\\main\\java\\com\\example\\entity\\Customer.java",
+      "agent_id": "AGENT_5",
+      "request_id": "req-cobol-e2e-spring",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:44.955932+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "Transaction.java": {
+      "artifact_id": "req-cobol-e2e-spring:AGENT_5:Transaction.java",
+      "artifact_name": "Transaction.java",
+      "relative_path": "Transaction.java",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\src\\main\\java\\com\\example\\entity\\Transaction.java",
+      "agent_id": "AGENT_5",
+      "request_id": "req-cobol-e2e-spring",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:44.955932+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "AccountDTO.java": {
+      "artifact_id": "req-cobol-e2e-spring:AGENT_5:AccountDTO.java",
+      "artifact_name": "AccountDTO.java",
+      "relative_path": "AccountDTO.java",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\src\\main\\java\\com\\example\\dto\\AccountDTO.java",
+      "agent_id": "AGENT_5",
+      "request_id": "req-cobol-e2e-spring",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:44.955932+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "CustomerDTO.java": {
+      "artifact_id": "req-cobol-e2e-spring:AGENT_5:CustomerDTO.java",
+      "artifact_name": "CustomerDTO.java",
+      "relative_path": "CustomerDTO.java",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\src\\main\\java\\com\\example\\dto\\CustomerDTO.java",
+      "agent_id": "AGENT_5",
+      "request_id": "req-cobol-e2e-spring",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:44.955932+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "TransactionDTO.java": {
+      "artifact_id": "req-cobol-e2e-spring:AGENT_5:TransactionDTO.java",
+      "artifact_name": "TransactionDTO.java",
+      "relative_path": "TransactionDTO.java",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\src\\main\\java\\com\\example\\dto\\TransactionDTO.java",
+      "agent_id": "AGENT_5",
+      "request_id": "req-cobol-e2e-spring",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:44.955932+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "AccountRepository.java": {
+      "artifact_id": "req-cobol-e2e-spring:AGENT_5:AccountRepository.java",
+      "artifact_name": "AccountRepository.java",
+      "relative_path": "AccountRepository.java",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\src\\main\\java\\com\\example\\repository\\AccountRepository.java",
+      "agent_id": "AGENT_5",
+      "request_id": "req-cobol-e2e-spring",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:44.955932+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "CustomerRepository.java": {
+      "artifact_id": "req-cobol-e2e-spring:AGENT_5:CustomerRepository.java",
+      "artifact_name": "CustomerRepository.java",
+      "relative_path": "CustomerRepository.java",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\src\\main\\java\\com\\example\\repository\\CustomerRepository.java",
+      "agent_id": "AGENT_5",
+      "request_id": "req-cobol-e2e-spring",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:44.955932+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "TransactionRepository.java": {
+      "artifact_id": "req-cobol-e2e-spring:AGENT_5:TransactionRepository.java",
+      "artifact_name": "TransactionRepository.java",
+      "relative_path": "TransactionRepository.java",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\src\\main\\java\\com\\example\\repository\\TransactionRepository.java",
+      "agent_id": "AGENT_5",
+      "request_id": "req-cobol-e2e-spring",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:44.955932+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "AccountService.java": {
+      "artifact_id": "req-cobol-e2e-spring:AGENT_5:AccountService.java",
+      "artifact_name": "AccountService.java",
+      "relative_path": "AccountService.java",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\src\\main\\java\\com\\example\\service\\AccountService.java",
+      "agent_id": "AGENT_5",
+      "request_id": "req-cobol-e2e-spring",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:44.955932+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "CustomerService.java": {
+      "artifact_id": "req-cobol-e2e-spring:AGENT_5:CustomerService.java",
+      "artifact_name": "CustomerService.java",
+      "relative_path": "CustomerService.java",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\src\\main\\java\\com\\example\\service\\CustomerService.java",
+      "agent_id": "AGENT_5",
+      "request_id": "req-cobol-e2e-spring",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:44.955932+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "TransactionService.java": {
+      "artifact_id": "req-cobol-e2e-spring:AGENT_5:TransactionService.java",
+      "artifact_name": "TransactionService.java",
+      "relative_path": "TransactionService.java",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\src\\main\\java\\com\\example\\service\\TransactionService.java",
+      "agent_id": "AGENT_5",
+      "request_id": "req-cobol-e2e-spring",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:44.955932+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "ApiController.java": {
+      "artifact_id": "req-cobol-e2e-spring:AGENT_5:ApiController.java",
+      "artifact_name": "ApiController.java",
+      "relative_path": "ApiController.java",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\src\\main\\java\\com\\example\\controller\\ApiController.java",
+      "agent_id": "AGENT_5",
+      "request_id": "req-cobol-e2e-spring",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:44.955932+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "Application.java": {
+      "artifact_id": "req-cobol-e2e-spring:AGENT_5:Application.java",
+      "artifact_name": "Application.java",
+      "relative_path": "Application.java",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\src\\main\\java\\com\\example\\Application.java",
+      "agent_id": "AGENT_5",
+      "request_id": "req-cobol-e2e-spring",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:44.955932+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "ApplicationTests.java": {
+      "artifact_id": "req-cobol-e2e-spring:AGENT_5:ApplicationTests.java",
+      "artifact_name": "ApplicationTests.java",
+      "relative_path": "ApplicationTests.java",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\src\\test\\java\\com\\example\\ApplicationTests.java",
+      "agent_id": "AGENT_5",
+      "request_id": "req-cobol-e2e-spring",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:44.955932+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "Dockerfile": {
+      "artifact_id": "req-cobol-e2e-spring:AGENT_5:Dockerfile",
+      "artifact_name": "Dockerfile",
+      "relative_path": "Dockerfile",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\Dockerfile",
+      "agent_id": "AGENT_5",
+      "request_id": "req-cobol-e2e-spring",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:44.955932+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "docker-compose.yml": {
+      "artifact_id": "req-cobol-e2e-spring:AGENT_5:docker-compose.yml",
+      "artifact_name": "docker-compose.yml",
+      "relative_path": "docker-compose.yml",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\docker-compose.yml",
+      "agent_id": "AGENT_5",
+      "request_id": "req-cobol-e2e-spring",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:44.955932+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "README.md": {
+      "artifact_id": "req-cobol-e2e-spring:AGENT_5:README.md",
+      "artifact_name": "README.md",
+      "relative_path": "README.md",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\README.md",
+      "agent_id": "AGENT_5",
+      "request_id": "req-cobol-e2e-spring",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:44.955932+00:00",
+      "content_hash": "ad676dc450eb9a6db476ee10ae044b40e2b9416b9b9a7296b5a15d9e82a2538c",
+      "status": "GENERATED"
+    },
+    ".gitignore": {
+      "artifact_id": "req-cobol-e2e-spring:AGENT_5:.gitignore",
+      "artifact_name": ".gitignore",
+      "relative_path": ".gitignore",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\.gitignore",
+      "agent_id": "AGENT_5",
+      "request_id": "req-cobol-e2e-spring",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:44.955932+00:00",
+      "content_hash": "ec8eba922690ad1211ea31e239fe315f9038c8595e0496b5a33282115bccf4ea",
+      "status": "GENERATED"
+    },
+    "ci.yml": {
+      "artifact_id": "req-cobol-e2e-spring:AGENT_5:ci.yml",
+      "artifact_name": "ci.yml",
+      "relative_path": "ci.yml",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\.github\\workflows\\ci.yml",
+      "agent_id": "AGENT_5",
+      "request_id": "req-cobol-e2e-spring",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:44.955932+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "schema.sql": {
+      "artifact_id": "req-cobol-e2e-spring:AGENT_5:schema.sql",
+      "artifact_name": "schema.sql",
+      "relative_path": "schema.sql",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\database\\schema.sql",
+      "agent_id": "AGENT_5",
+      "request_id": "req-cobol-e2e-spring",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:44.955932+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "api_definitions.md": {
+      "artifact_id": "req-cobol-e2e-spring:AGENT_5:api_definitions.md",
+      "artifact_name": "api_definitions.md",
+      "relative_path": "api_definitions.md",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\docs\\api_definitions.md",
+      "agent_id": "AGENT_5",
+      "request_id": "req-cobol-e2e-spring",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:44.955932+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "validation_report.json": {
+      "artifact_id": "req-cobol-e2e-spring:AGENT_5:validation_report.json",
+      "artifact_name": "validation_report.json",
+      "relative_path": "validation_report.json",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\validation_report.json",
+      "agent_id": "AGENT_5",
+      "request_id": "req-cobol-e2e-spring",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:44.955932+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "behavior_diff.json": {
+      "artifact_id": "req-cobol-e2e-spring:AGENT_5:behavior_diff.json",
+      "artifact_name": "behavior_diff.json",
+      "relative_path": "behavior_diff.json",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\behavior_diff.json",
+      "agent_id": "AGENT_5",
+      "request_id": "req-cobol-e2e-spring",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:44.955932+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "component_manifest.json": {
+      "artifact_id": "req-cobol-e2e-spring:AGENT_5:component_manifest.json",
+      "artifact_name": "component_manifest.json",
+      "relative_path": "component_manifest.json",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\docs\\component_manifest.json",
+      "agent_id": "AGENT_5",
+      "request_id": "req-cobol-e2e-spring",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:44.955932+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "source_to_target_mapping.json": {
+      "artifact_id": "req-cobol-e2e-spring:AGENT_5:source_to_target_mapping.json",
+      "artifact_name": "source_to_target_mapping.json",
+      "relative_path": "source_to_target_mapping.json",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\source_to_target_mapping.json",
+      "agent_id": "AGENT_5",
+      "request_id": "req-cobol-e2e-spring",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:44.955932+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "traceability.json": {
+      "artifact_id": "req-cobol-e2e-spring:AGENT_5:traceability.json",
+      "artifact_name": "traceability.json",
+      "relative_path": "traceability.json",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\traceability.json",
+      "agent_id": "AGENT_5",
+      "request_id": "req-cobol-e2e-spring",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:44.955932+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "universal_traceability.json": {
+      "artifact_id": "req-cobol-e2e-spring:AGENT_5:universal_traceability.json",
+      "artifact_name": "universal_traceability.json",
+      "relative_path": "universal_traceability.json",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\docs\\universal_traceability.json",
+      "agent_id": "AGENT_5",
+      "request_id": "req-cobol-e2e-spring",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:44.955932+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "migration_inventory.json": {
+      "artifact_id": "req-cobol-e2e-spring:AGENT_5:migration_inventory.json",
+      "artifact_name": "migration_inventory.json",
+      "relative_path": "migration_inventory.json",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\docs\\migration_inventory.json",
+      "agent_id": "AGENT_5",
+      "request_id": "req-cobol-e2e-spring",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:44.955932+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "completeness_report.json": {
+      "artifact_id": "req-cobol-e2e-spring:AGENT_5:completeness_report.json",
+      "artifact_name": "completeness_report.json",
+      "relative_path": "completeness_report.json",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\docs\\completeness_report.json",
+      "agent_id": "AGENT_5",
+      "request_id": "req-cobol-e2e-spring",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:44.955932+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "unresolved_diagnostics.json": {
+      "artifact_id": "req-cobol-e2e-spring:AGENT_5:unresolved_diagnostics.json",
+      "artifact_name": "unresolved_diagnostics.json",
+      "relative_path": "unresolved_diagnostics.json",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\docs\\unresolved_diagnostics.json",
+      "agent_id": "AGENT_5",
+      "request_id": "req-cobol-e2e-spring",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:44.955932+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    },
+    "requirements_traceability_matrix.json": {
+      "artifact_id": "req-cobol-e2e-spring:AGENT_5:requirements_traceability_matrix.json",
+      "artifact_name": "requirements_traceability_matrix.json",
+      "relative_path": "requirements_traceability_matrix.json",
+      "absolute_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\docs\\requirements_traceability_matrix.json",
+      "agent_id": "AGENT_5",
+      "request_id": "req-cobol-e2e-spring",
+      "source_fingerprint": "3e5f3d644c6de752a39bd840801a84643464aad9f5da2d17ae28d579347f3a00",
+      "generation_version": "1.0",
+      "created_at": "2026-12-04T08:47:44.955932+00:00",
+      "content_hash": "",
+      "status": "GENERATED"
+    }
+  },
+  "validation_status": "PASS",
+  "validation_results": {
+    "disaggregated_metrics": {
+      "source_analysis_coverage": {
+        "metric_id": "M01_SOURCE_ANALYSIS",
+        "name": "Source Analysis Coverage",
+        "description": "Ratio of legacy repository files successfully inspected, classified, and analyzed.",
+        "numerator": 22,
+        "denominator": 22,
+        "percentage": 100.0,
+        "status": "STATICALLY_VERIFIED",
+        "evidence": "22/22 source files parsed and analyzed"
+      },
+      "requirement_extraction_coverage": {
+        "metric_id": "M02_REQUIREMENT_EXTRACTION",
+        "name": "Requirement Extraction Coverage",
+        "description": "Proportion of source business, architectural, and data contracts extracted into discrete requirements.",
+        "numerator": 14,
+        "denominator": 14,
+        "percentage": 100.0,
+        "status": "STATICALLY_VERIFIED",
+        "evidence": "14/14 requirements isolated with source locations"
+      },
+      "source_to_target_mapping_coverage": {
+        "metric_id": "M03_MAPPING_COVERAGE",
+        "name": "Source-to-Target Mapping Coverage",
+        "description": "Proportion of source requirements with explicit architectural target component mappings.",
+        "numerator": 14,
+        "denominator": 14,
+        "percentage": 100.0,
+        "status": "GENERATED",
+        "evidence": "14/14 requirements mapped to target architecture"
+      },
+      "implementation_coverage": {
+        "metric_id": "M04_IMPLEMENTATION_COVERAGE",
+        "name": "Target Implementation Coverage",
+        "description": "Proportion of mapped requirements physically implemented in generated target codebase.",
+        "numerator": 14,
+        "denominator": 14,
+        "percentage": 100.0,
+        "status": "BUILD_VERIFIED",
+        "evidence": "14/14 requirements physically generated in target codebase"
+      },
+      "build_success": {
+        "metric_id": "M05_BUILD_SUCCESS",
+        "name": "Build & Compilation Success",
+        "description": "Static type checking, compilation, and dependency build validation.",
+        "numerator": 35,
+        "denominator": 35,
+        "percentage": 100.0,
+        "status": "BUILD_VERIFIED",
+        "evidence": "Compiler & syntax check: 35/35 target files verified"
+      },
+      "test_execution_coverage": {
+        "metric_id": "M06_TEST_EXECUTION_COVERAGE",
+        "name": "Test Execution Coverage",
+        "description": "Proportion of generated target regression and behavioral tests actually executed.",
+        "numerator": 0,
+        "denominator": 2,
+        "percentage": 0.0,
+        "status": "UNVERIFIED",
+        "evidence": "0/2 automated test scenarios executed"
+      },
+      "test_pass_rate": {
+        "metric_id": "M07_TEST_PASS_RATE",
+        "name": "Test Pass Rate",
+        "description": "Ratio of successfully passed test scenarios among those actually executed.",
+        "numerator": 0,
+        "denominator": 1,
+        "percentage": null,
+        "status": "UNVERIFIED",
+        "evidence": "Tests not executed (UNVERIFIED)"
+      },
+      "data_model_equivalence": {
+        "metric_id": "M08_DATA_MODEL_EQUIVALENCE",
+        "name": "Data Model & Relational Parity",
+        "description": "Equivalence of entities, columns, primary/foreign keys, and relational constraints.",
+        "numerator": 6,
+        "denominator": 6,
+        "percentage": 100.0,
+        "status": "STATICALLY_VERIFIED",
+        "evidence": "6/6 entities mapped to target ORM models"
+      },
+      "api_and_route_equivalence": {
+        "metric_id": "M09_API_ROUTE_EQUIVALENCE",
+        "name": "API & Route Equivalence",
+        "description": "Parity of HTTP routes, parameters, payloads, and response contracts.",
+        "numerator": 8,
+        "denominator": 8,
+        "percentage": 100.0,
+        "status": "STATICALLY_VERIFIED",
+        "evidence": "8/8 API operations matched by target routes"
+      },
+      "business_rule_equivalence": {
+        "metric_id": "M10_BUSINESS_RULE_EQUIVALENCE",
+        "name": "Business Rule Preservation",
+        "description": "Validation that source domain constraints and calculation logic are preserved.",
+        "numerator": 0,
+        "denominator": 1,
+        "percentage": null,
+        "status": "NOT_APPLICABLE",
+        "evidence": "No discrete business rules identified (N/A)"
+      },
+      "frontend_workflow_coverage": {
+        "metric_id": "M11_FRONTEND_WORKFLOW_COVERAGE",
+        "name": "Frontend Workflow Coverage",
+        "description": "Preservation of UI screens, navigation, forms, and client API state bindings.",
+        "numerator": 0,
+        "denominator": 1,
+        "percentage": 100.0,
+        "status": "NOT_APPLICABLE",
+        "evidence": "Backend-only repository: Frontend workflow generation not required (N/A)"
+      },
+      "runtime_equivalence": {
+        "metric_id": "M12_RUNTIME_EQUIVALENCE",
+        "name": "Runtime Equivalence",
+        "description": "Live execution parity against runnable target container or server environment.",
+        "numerator": 0,
+        "denominator": 1,
+        "percentage": 0.0,
+        "status": "UNVERIFIED",
+        "evidence": "Live containerized runtime environment not executed in current environment (UNVERIFIED)"
+      },
+      "unverified_and_unsupported": {
+        "metric_id": "M13_UNVERIFIED_UNSUPPORTED",
+        "name": "Unverified & Unsupported Requirements",
+        "description": "Count of requirements lacking empirical proof or containing unparseable source constructs.",
+        "numerator": 0,
+        "denominator": 14,
+        "percentage": 0.0,
+        "status": "PASS",
+        "evidence": "0 unverified requirements, 0 unsupported constructs explicitly documented"
+      }
+    },
+    "findings_count": 0,
+    "recommendation": "APPROVE"
+  },
+  "evidence_references": []
+}

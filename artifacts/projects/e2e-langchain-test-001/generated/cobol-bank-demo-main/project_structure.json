@@ -1,0 +1,43 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:47:47.514124+00:00",
+  "request_id": "e2e-langchain-test-001",
+  "project_name": "cobol-bank-demo-main",
+  "target_stack": {
+    "version": "1.0",
+    "scope": "full_stack",
+    "frontend": "React/TypeScript",
+    "backend": "Python/FastAPI",
+    "database": "PostgreSQL",
+    "database_strategy": "migrate",
+    "deployment": "docker",
+    "cloud": "docker",
+    "architecture": null,
+    "other": {}
+  },
+  "directory_structure": {
+    "root": [
+      "requirements.txt",
+      "README.md",
+      ".env.example",
+      ".gitignore"
+    ],
+    "app": [
+      "main.py",
+      "config.py",
+      "api/",
+      "services/",
+      "models/",
+      "repositories/"
+    ],
+    "tests": [
+      "test_api.py",
+      "test_services.py",
+      "conftest.py"
+    ],
+    "database": [
+      "schema.sql"
+    ]
+  },
+  "components": []
+}

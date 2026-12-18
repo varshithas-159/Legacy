@@ -1,0 +1,39 @@
+{
+  "title": "Behavioral Difference and Verification Matrix",
+  "domain": "CUSTOM_DOMAIN",
+  "summary": "1 contracts verified, 4 failures, runtime equivalence UNVERIFIED.",
+  "static_alignment": "FAILED",
+  "runtime_status": "UNVERIFIED",
+  "passed_rules": [
+    "check_no_scaffold_placeholders"
+  ],
+  "failed_rules": [
+    "check_business_rules",
+    "check_operation_gettestsysrecord",
+    "check_operation_listtestsysrecords",
+    "check_operation_createtestsysrecord",
+    "static_contract_alignment_gate"
+  ],
+  "verified_scenarios": [
+    {
+      "scenario": "get_testsysrecord",
+      "expected": "FIND_TESTSYSRECORD: Retrieve TestSysRecord details by code",
+      "actual": "/api/testsys_records/{code} (GET)",
+      "status": "MATCH"
+    },
+    {
+      "scenario": "list_testsys_records",
+      "expected": "LIST_TESTSYS_RECORDS: List all TestSysRecord records",
+      "actual": "/api/testsys_records (GET)",
+      "status": "MATCH"
+    },
+    {
+      "scenario": "create_testsysrecord",
+      "expected": "CREATE_TESTSYSRECORD: Create a new TestSysRecord record",
+      "actual": "/api/testsys_records (POST)",
+      "status": "MATCH"
+    }
+  ],
+  "equivalence_status": "DIVERGENT",
+  "migration_completeness": "FAILED"
+}

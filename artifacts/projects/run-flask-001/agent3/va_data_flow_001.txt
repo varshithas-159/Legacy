@@ -1,0 +1,10 @@
+graph LR
+  HTTP_Client["HTTP Client"]
+  InventoryRoutes["InventoryRoutes"]
+  HTTP_Client -->|JSON Payload| InventoryRoutes
+  InventoryService["InventoryService"]
+  InventoryRoutes -->|ProductDTO| InventoryService
+  ProductRepository["ProductRepository"]
+  InventoryService -->|ORM Entity| ProductRepository
+  inventory_db["inventory.db"]
+  ProductRepository -->|SQLite Row| inventory_db

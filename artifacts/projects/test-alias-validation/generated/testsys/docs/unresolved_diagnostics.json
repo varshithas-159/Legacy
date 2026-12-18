@@ -1,0 +1,19 @@
+[
+  {
+    "source_path": "",
+    "component_id": "rule:BR_1",
+    "component_name": "",
+    "component_type": "BUSINESS_RULE",
+    "purpose": "Validate account",
+    "migration_status": "UNRESOLVED",
+    "diagnostic_category": "MISSING_IMPLEMENTATION",
+    "reason": "Business rule 'BR_1' is not traceable to any generated business service or assertion.",
+    "generated_equivalent": null,
+    "evidence_inspected": [
+      "TraceabilityMatrix"
+    ],
+    "responsible_pipeline_stage": "CODE_GENERATION",
+    "recommended_action": "Implement rule 'BR_1' in service layer and add automated test.",
+    "fixed_and_retested": false
+  }
+]

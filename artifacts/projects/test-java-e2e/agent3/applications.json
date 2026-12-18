@@ -1,0 +1,13 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:48:44.949764+00:00",
+  "request_id": "test-java-e2e",
+  "applications": [
+    {
+      "app_id": "Application(app_id='app_001', name='Legacy software project javaee-legacy-ap', type='MONOLITH', purpose='Legacy application system', technology_stack=['markdown', 'xml', 'Java', 'java', 'jsp', 'properties'], entry_points=['action', 'RegisterAction'], services=['action', 'ActionServlet', 'RegisterAction', 'RegistrationBean', 'RegistrationEJB'], databases=[], external_integrations=[], evidence=['Agent 1 technology profile', 'Agent 2 entry point analysis', 'Architecture model'], confidence=85)",
+      "name": "Application(app_id='app_001', name='Legacy software project javaee-legacy-ap', type='MONOLITH', purpose='Legacy application system', technology_stack=['markdown', 'xml', 'Java', 'java', 'jsp', 'properties'], entry_points=['action', 'RegisterAction'], services=['action', 'ActionServlet', 'RegisterAction', 'RegistrationBean', 'RegistrationEJB'], databases=[], external_integrations=[], evidence=['Agent 1 technology profile', 'Agent 2 entry point analysis', 'Architecture model'], confidence=85)",
+      "type": "unknown"
+    }
+  ],
+  "total_applications": 1
+}

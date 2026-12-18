@@ -1,0 +1,134 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:52:24.660170",
+  "request_id": "test-req-llm-fail",
+  "nodes": [
+    {
+      "id": "src_java\\LoginAction.java",
+      "type": "file"
+    },
+    {
+      "id": "org.apache.struts.action.Action",
+      "type": "module"
+    },
+    {
+      "id": "org.apache.struts.action.ActionForm",
+      "type": "module"
+    },
+    {
+      "id": "java.sql.Statement",
+      "type": "module"
+    },
+    {
+      "id": "java.sql.Connection",
+      "type": "module"
+    },
+    {
+      "id": "src_py\\auth_service.py",
+      "type": "file"
+    },
+    {
+      "id": "os",
+      "type": "module"
+    },
+    {
+      "id": "sqlite3",
+      "type": "module"
+    },
+    {
+      "id": "src_py\\module_a.py",
+      "type": "file"
+    },
+    {
+      "id": "src_py.module_b",
+      "type": "module"
+    },
+    {
+      "id": "src_py\\module_b.py",
+      "type": "file"
+    },
+    {
+      "id": "src_py.module_a",
+      "type": "module"
+    }
+  ],
+  "edges": [
+    {
+      "source_file": "src_java\\LoginAction.java",
+      "source_type": "file",
+      "target": "org.apache.struts.action.Action",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 2: import org.apache.struts.action.Action",
+      "confidence": 90
+    },
+    {
+      "source_file": "src_java\\LoginAction.java",
+      "source_type": "file",
+      "target": "org.apache.struts.action.ActionForm",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 3: import org.apache.struts.action.ActionForm",
+      "confidence": 90
+    },
+    {
+      "source_file": "src_java\\LoginAction.java",
+      "source_type": "file",
+      "target": "java.sql.Statement",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 4: import java.sql.Statement",
+      "confidence": 90
+    },
+    {
+      "source_file": "src_java\\LoginAction.java",
+      "source_type": "file",
+      "target": "java.sql.Connection",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 5: import java.sql.Connection",
+      "confidence": 90
+    },
+    {
+      "source_file": "src_py\\auth_service.py",
+      "source_type": "file",
+      "target": "os",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 1: import os",
+      "confidence": 90
+    },
+    {
+      "source_file": "src_py\\auth_service.py",
+      "source_type": "file",
+      "target": "sqlite3",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 2: import sqlite3",
+      "confidence": 90
+    },
+    {
+      "source_file": "src_py\\module_a.py",
+      "source_type": "file",
+      "target": "src_py.module_b",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 1: import src_py.module_b",
+      "confidence": 90
+    },
+    {
+      "source_file": "src_py\\module_b.py",
+      "source_type": "file",
+      "target": "src_py.module_a",
+      "target_type": "module",
+      "relationship": "import",
+      "evidence": "Line 1: import src_py.module_a",
+      "confidence": 90
+    }
+  ],
+  "statistics": {
+    "total_nodes": 4,
+    "total_edges": 8,
+    "external_dependencies": 8
+  }
+}

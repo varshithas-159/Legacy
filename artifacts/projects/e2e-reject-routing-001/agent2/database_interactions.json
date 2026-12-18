@@ -1,0 +1,68 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:48:00.672545",
+  "request_id": "e2e-reject-routing-001",
+  "interactions": [
+    {
+      "file_path": "tests/cobol-bank-demo-main\\bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+      "line_number": 7,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "ORM",
+      "table_name": null,
+      "evidence": "@Entity",
+      "confidence": 60
+    },
+    {
+      "file_path": "tests/cobol-bank-demo-main\\bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+      "line_number": 8,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "ORM",
+      "table_name": null,
+      "evidence": "@Table(name = \"acctmstr\")",
+      "confidence": 60
+    },
+    {
+      "file_path": "tests/cobol-bank-demo-main\\bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+      "line_number": 7,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "ORM",
+      "table_name": null,
+      "evidence": "@Entity",
+      "confidence": 60
+    },
+    {
+      "file_path": "tests/cobol-bank-demo-main\\bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+      "line_number": 8,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "ORM",
+      "table_name": null,
+      "evidence": "@Table(name = \"custmstr\")",
+      "confidence": 60
+    },
+    {
+      "file_path": "tests/cobol-bank-demo-main\\bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+      "line_number": 7,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "ORM",
+      "table_name": null,
+      "evidence": "@Entity",
+      "confidence": 60
+    },
+    {
+      "file_path": "tests/cobol-bank-demo-main\\bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+      "line_number": 8,
+      "symbol_name": "<database_interaction>",
+      "operation_type": "ORM",
+      "table_name": null,
+      "evidence": "@Table(name = \"txnjrnl\")",
+      "confidence": 60
+    }
+  ],
+  "statistics": {
+    "total_interactions": 6,
+    "operation_types": {
+      "ORM": 6
+    },
+    "affected_tables": 0
+  }
+}

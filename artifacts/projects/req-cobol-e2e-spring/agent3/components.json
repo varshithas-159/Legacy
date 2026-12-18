@@ -1,0 +1,12 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:47:42.761071+00:00",
+  "request_id": "req-cobol-e2e-spring",
+  "components": [
+    "Component(component_id='comp_BANKMAIN', name='BANKMAIN', type='Component', purpose='Component handling BANKMAIN', technology='COBOL', responsibility='Operates within Application Components', location='BANKMAIN.cbl', layer=None, dependencies=['H2 Database'], implements_rules=[], evidence=['BANKMAIN.cbl'], confidence=80)",
+    "Component(component_id='comp_SEEDDATA', name='SEEDDATA', type='Component', purpose='Component handling SEEDDATA', technology='COBOL', responsibility='Operates within Application Components', location='SEEDDATA.cbl', layer=None, dependencies=['H2 Database'], implements_rules=[], evidence=['SEEDDATA.cbl'], confidence=80)",
+    "Component(component_id='comp_BankApplication', name='BankApplication', type='Component', purpose='Component handling BankApplication', technology='Java', responsibility='Operates within Application Components', location='bank-modern/src/main/java/com/fnb/bank/BankApplication.java', layer=None, dependencies=['H2 Database'], implements_rules=[], evidence=['bank-modern/src/main/java/com/fnb/bank/BankApplication.java'], confidence=80)",
+    "Component(component_id='comp_DataSeeder', name='DataSeeder', type='Component', purpose='Component identified in symbol analysis', technology='Java', responsibility='Operates within Application Components', location='bank-modern/src/main/java/com/fnb/bank/DataSeeder.java', layer=None, dependencies=['H2 Database'], implements_rules=[], evidence=['bank-modern/src/main/java/com/fnb/bank/DataSeeder.java'], confidence=80)"
+  ],
+  "total_components": 4
+}

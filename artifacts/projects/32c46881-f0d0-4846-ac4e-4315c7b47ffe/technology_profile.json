@@ -1,0 +1,242 @@
+{
+  "programming_languages": [
+    {
+      "name": "Java",
+      "file_count": 15,
+      "loc": 734,
+      "loc_percentage": 55.6,
+      "file_percentage": 55.6,
+      "denominator_loc": 1319,
+      "denominator_files": 27,
+      "locations": [
+        "src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java",
+        "src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java",
+        "src/main/java/org/springframework/samples/petclinic/model/Person.java",
+        "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+        "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+        "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+        "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+        "src/main/java/org/springframework/samples/petclinic/owner/PetType.java",
+        "src/main/java/org/springframework/samples/petclinic/owner/Visit.java",
+        "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java"
+      ]
+    }
+  ],
+  "markup_config_languages": [
+    {
+      "name": "HTML",
+      "file_count": 9,
+      "loc": 363,
+      "loc_percentage": 27.5,
+      "file_percentage": 33.3,
+      "denominator_loc": 1319,
+      "denominator_files": 27,
+      "locations": [
+        "templates/welcome.html",
+        "templates/fragments/inputField.html",
+        "templates/fragments/layout.html",
+        "templates/fragments/selectField.html",
+        "templates/owners/createOrUpdateOwnerForm.html",
+        "templates/owners/findOwners.html",
+        "templates/owners/ownerDetails.html",
+        "templates/owners/ownersList.html",
+        "templates/vets/vetList.html"
+      ]
+    },
+    {
+      "name": "Properties / Config",
+      "file_count": 1,
+      "loc": 52,
+      "loc_percentage": 3.9,
+      "file_percentage": 3.7,
+      "denominator_loc": 1319,
+      "denominator_files": 27,
+      "locations": [
+        "messages/messages.properties"
+      ]
+    },
+    {
+      "name": "Markdown",
+      "file_count": 1,
+      "loc": 1,
+      "loc_percentage": 0.1,
+      "file_percentage": 3.7,
+      "denominator_loc": 1319,
+      "denominator_files": 27,
+      "locations": [
+        "README.md"
+      ]
+    }
+  ],
+  "styling_languages": [],
+  "data_formats": [],
+  "script_and_query_languages": [],
+  "unclassified_formats": [
+    {
+      "name": "Text",
+      "file_count": 1,
+      "loc": 169,
+      "loc_percentage": 12.8,
+      "file_percentage": 3.7,
+      "denominator_loc": 1319,
+      "denominator_files": 27,
+      "locations": [
+        "LICENSE.txt"
+      ]
+    }
+  ],
+  "file_inventory": {
+    "text": 1,
+    "markdown": 1,
+    "properties": 1,
+    "java": 15,
+    "html": 9
+  },
+  "languages": [
+    {
+      "name": "Java",
+      "category": "programming",
+      "category_label": "Programming Language",
+      "version": null,
+      "locations": [
+        "src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java",
+        "src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java",
+        "src/main/java/org/springframework/samples/petclinic/model/Person.java",
+        "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+        "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+        "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+        "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+        "src/main/java/org/springframework/samples/petclinic/owner/PetType.java",
+        "src/main/java/org/springframework/samples/petclinic/owner/Visit.java",
+        "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java"
+      ],
+      "evidence": [
+        {
+          "type": "SOURCE_CODE_STRUCTURE",
+          "location": "src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java",
+          "confidence_contribution": 0.85
+        }
+      ],
+      "file_count": 15,
+      "loc": 734,
+      "loc_percentage": 55.6,
+      "file_percentage": 55.6,
+      "denominator_loc": 1319,
+      "denominator_files": 27,
+      "confidence": 85,
+      "confidence_score": 0.85
+    },
+    {
+      "name": "HTML",
+      "category": "markup",
+      "category_label": "Markup",
+      "version": null,
+      "locations": [
+        "templates/welcome.html",
+        "templates/fragments/inputField.html",
+        "templates/fragments/layout.html",
+        "templates/fragments/selectField.html",
+        "templates/owners/createOrUpdateOwnerForm.html",
+        "templates/owners/findOwners.html",
+        "templates/owners/ownerDetails.html",
+        "templates/owners/ownersList.html",
+        "templates/vets/vetList.html"
+      ],
+      "evidence": [
+        {
+          "type": "SOURCE_CODE_STRUCTURE",
+          "location": "templates/welcome.html",
+          "confidence_contribution": 0.85
+        }
+      ],
+      "file_count": 9,
+      "loc": 363,
+      "loc_percentage": 27.5,
+      "file_percentage": 33.3,
+      "denominator_loc": 1319,
+      "denominator_files": 27,
+      "confidence": 85,
+      "confidence_score": 0.85
+    },
+    {
+      "name": "Text",
+      "category": "unclassified",
+      "category_label": "Unclassified",
+      "version": null,
+      "locations": [
+        "LICENSE.txt"
+      ],
+      "evidence": [
+        {
+          "type": "SOURCE_CODE_STRUCTURE",
+          "location": "LICENSE.txt",
+          "confidence_contribution": 0.85
+        }
+      ],
+      "file_count": 1,
+      "loc": 169,
+      "loc_percentage": 12.8,
+      "file_percentage": 3.7,
+      "denominator_loc": 1319,
+      "denominator_files": 27,
+      "confidence": 85,
+      "confidence_score": 0.85
+    },
+    {
+      "name": "Properties / Config",
+      "category": "configuration_data",
+      "category_label": "Configuration/Data",
+      "version": null,
+      "locations": [
+        "messages/messages.properties"
+      ],
+      "evidence": [
+        {
+          "type": "SOURCE_CODE_STRUCTURE",
+          "location": "messages/messages.properties",
+          "confidence_contribution": 0.85
+        }
+      ],
+      "file_count": 1,
+      "loc": 52,
+      "loc_percentage": 3.9,
+      "file_percentage": 3.7,
+      "denominator_loc": 1319,
+      "denominator_files": 27,
+      "confidence": 85,
+      "confidence_score": 0.85
+    },
+    {
+      "name": "Markdown",
+      "category": "documentation",
+      "category_label": "Documentation",
+      "version": null,
+      "locations": [
+        "README.md"
+      ],
+      "evidence": [
+        {
+          "type": "SOURCE_CODE_STRUCTURE",
+          "location": "README.md",
+          "confidence_contribution": 0.85
+        }
+      ],
+      "file_count": 1,
+      "loc": 1,
+      "loc_percentage": 0.1,
+      "file_percentage": 3.7,
+      "denominator_loc": 1319,
+      "denominator_files": 27,
+      "confidence": 85,
+      "confidence_score": 0.85
+    }
+  ],
+  "frameworks": [],
+  "runtimes": [],
+  "build_systems": [],
+  "package_managers": [],
+  "databases": [],
+  "deployment_technologies": [],
+  "infrastructure_technologies": [],
+  "external_integrations": []
+}

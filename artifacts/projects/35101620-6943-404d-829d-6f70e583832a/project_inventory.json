@@ -1,0 +1,322 @@
+{
+  "request_id": "35101620-6943-404d-829d-6f70e583832a",
+  "repository_path": "C:\\Users\\admin\\AppData\\Local\\Temp\\tmpv71w01gl",
+  "timestamp": "2026-12-16T07:56:51.564754+00:00",
+  "summary": {
+    "total_folders": 1,
+    "total_files": 4,
+    "source_files": 2,
+    "code_lines": 8,
+    "parsing_metrics": {
+      "files_eligible": 4,
+      "files_attempted": 4,
+      "files_parsed": 3,
+      "files_partially_parsed": 1,
+      "files_failed": 0,
+      "files_unsupported": 0,
+      "files_skipped": 0,
+      "files_with_syntax_errors": 1,
+      "total_symbols": 2,
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 2,
+      "api_endpoints_count": 0,
+      "database_definitions_count": 0,
+      "active_grammars_count": 13,
+      "supported_languages": [
+        "python",
+        "java",
+        "csharp",
+        "javascript",
+        "typescript",
+        "tsx",
+        "c",
+        "cpp",
+        "go",
+        "php",
+        "kotlin",
+        "sql",
+        "cobol"
+      ]
+    },
+    "semantic_metrics": {
+      "files_analyzed": 0,
+      "llm_available": false,
+      "provider_status": {
+        "available": false,
+        "provider": "none",
+        "model": "none",
+        "cached_entries": 4,
+        "error": null
+      }
+    }
+  },
+  "folder_tree": {
+    "name": "tmpv71w01gl",
+    "path": "",
+    "type": "directory",
+    "children": [
+      {
+        "name": "main.py",
+        "path": "main.py",
+        "type": "file",
+        "file_type": "UNKNOWN",
+        "language": null,
+        "size": 33,
+        "lines": 2
+      },
+      {
+        "name": "requirements.txt",
+        "path": "requirements.txt",
+        "type": "file",
+        "file_type": "UNKNOWN",
+        "language": null,
+        "size": 32,
+        "lines": 2
+      },
+      {
+        "name": "setup.py",
+        "path": "setup.py",
+        "type": "file",
+        "file_type": "UNKNOWN",
+        "language": null,
+        "size": 65,
+        "lines": 2
+      },
+      {
+        "name": "utils.py",
+        "path": "utils.py",
+        "type": "file",
+        "file_type": "UNKNOWN",
+        "language": null,
+        "size": 23,
+        "lines": 2
+      }
+    ]
+  },
+  "folders": [
+    {
+      "path": "",
+      "name": "tmpv71w01gl",
+      "subfolders": [],
+      "files": [
+        "main.py",
+        "requirements.txt",
+        "setup.py",
+        "utils.py"
+      ],
+      "file_count": 4,
+      "is_empty": false
+    }
+  ],
+  "files": [
+    {
+      "path": "main.py",
+      "type": "SOURCE_CODE",
+      "language": "python",
+      "size": 33,
+      "hash": "202f17e2a78ccba943a0826c649e8aaf7ad82c42e265b86f6a6cdb3837a8b47e",
+      "lines_total": 2,
+      "lines_blank": 0,
+      "lines_comment": 0,
+      "lines_code": 2,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "PARSED",
+      "llm_status": "LLM_UNAVAILABLE",
+      "purpose": "python file. implements 1 function/method declaration(s).",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 1,
+      "symbols_count": 1,
+      "classes": [],
+      "functions": [
+        {
+          "name": "main",
+          "kind": "function",
+          "start_line": 1,
+          "end_line": 2,
+          "start_col": 0,
+          "end_col": 18,
+          "parent_class": null,
+          "parameters": [],
+          "return_type": null,
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "print"
+          ],
+          "docstring": null,
+          "complexity_lines": 2
+        }
+      ],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": []
+    },
+    {
+      "path": "requirements.txt",
+      "type": "DEPENDENCY",
+      "language": "python",
+      "size": 32,
+      "hash": "d59514b438b1974cf1bfe1d549f525c7668f209b03d85252d3d97171465b230b",
+      "lines_total": 2,
+      "lines_blank": 0,
+      "lines_comment": 0,
+      "lines_code": 2,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 98,
+      "tree_sitter_status": "SYNTAX_ERROR",
+      "llm_status": "SKIPPED_NON_SOURCE",
+      "purpose": "DEPENDENCY file: requirements.txt.",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [
+        {
+          "line": 1,
+          "column": 15,
+          "message": "Syntax error near: '0'",
+          "snippet": "0"
+        },
+        {
+          "line": 2,
+          "column": 7,
+          "message": "Syntax error near: '2.0.'",
+          "snippet": "2.0."
+        }
+      ],
+      "limitations": [
+        "Source file contains 2 syntax error(s); partial AST symbols recovered."
+      ]
+    },
+    {
+      "path": "setup.py",
+      "type": "BUILD",
+      "language": "python",
+      "size": 65,
+      "hash": "2d4ed3cf7cc17c39a8ee98b139be72d5faaba584f3393ebdb7a8676026171a61",
+      "lines_total": 2,
+      "lines_blank": 0,
+      "lines_comment": 0,
+      "lines_code": 2,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "PARSED",
+      "llm_status": "SKIPPED_NON_SOURCE",
+      "purpose": "BUILD file: setup.py.",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [
+        {
+          "module": "setuptools",
+          "imported_symbols": [
+            "setup"
+          ],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 1,
+          "end_line": 1
+        }
+      ],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Clean source file parsed successfully; no extractable declarations found."
+      ]
+    },
+    {
+      "path": "utils.py",
+      "type": "SOURCE_CODE",
+      "language": "python",
+      "size": 23,
+      "hash": "0a00579f58936a271c5a5e903d2d4f26bfa11347f83222f217263bf2ecfd546c",
+      "lines_total": 2,
+      "lines_blank": 0,
+      "lines_comment": 0,
+      "lines_code": 2,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "PARSED",
+      "llm_status": "LLM_UNAVAILABLE",
+      "purpose": "python file. implements 1 function/method declaration(s).",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 1,
+      "symbols_count": 1,
+      "classes": [],
+      "functions": [
+        {
+          "name": "util",
+          "kind": "function",
+          "start_line": 1,
+          "end_line": 2,
+          "start_col": 0,
+          "end_col": 8,
+          "parent_class": null,
+          "parameters": [],
+          "return_type": null,
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [],
+          "docstring": null,
+          "complexity_lines": 2
+        }
+      ],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": []
+    }
+  ]
+}

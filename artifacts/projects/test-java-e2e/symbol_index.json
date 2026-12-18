@@ -1,0 +1,379 @@
+{
+  "request_id": "test-java-e2e",
+  "symbol_index": {
+    "symbols": {
+      "classes": [
+        {
+          "file": "app-ejb/src/com/example/RegistrationBean.java",
+          "name": "RegistrationBean",
+          "kind": "class",
+          "start_line": 9,
+          "end_line": 29,
+          "superclasses": []
+        },
+        {
+          "file": "app-ejb/src/com/example/jaas/MyLoginModule.java",
+          "name": "MyLoginModule",
+          "kind": "class",
+          "start_line": 22,
+          "end_line": 135,
+          "superclasses": []
+        },
+        {
+          "file": "app-ejb/src/com/example/jaas/MyPrincipal.java",
+          "name": "MyPrincipal",
+          "kind": "class",
+          "start_line": 5,
+          "end_line": 18,
+          "superclasses": []
+        },
+        {
+          "file": "app-web/src/com/example/RegisterAction.java",
+          "name": "RegisterAction",
+          "kind": "class",
+          "start_line": 14,
+          "end_line": 31,
+          "superclasses": [
+            "Action"
+          ]
+        },
+        {
+          "file": "app-web/src/com/example/SecureAction.java",
+          "name": "SecureAction",
+          "kind": "class",
+          "start_line": 11,
+          "end_line": 18,
+          "superclasses": [
+            "Action"
+          ]
+        }
+      ],
+      "methods": [
+        {
+          "file": "app-ejb/src/com/example/RegistrationBean.java",
+          "name": "register",
+          "parent_class": "RegistrationBean",
+          "return_type": "String",
+          "start_line": 11,
+          "end_line": 13,
+          "parameters": [
+            {
+              "name": "username",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "password",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "app-ejb/src/com/example/RegistrationBean.java",
+          "name": "ejbCreate",
+          "parent_class": "RegistrationBean",
+          "return_type": "void",
+          "start_line": 15,
+          "end_line": 15,
+          "parameters": []
+        },
+        {
+          "file": "app-ejb/src/com/example/RegistrationBean.java",
+          "name": "ejbActivate",
+          "parent_class": "RegistrationBean",
+          "return_type": "void",
+          "start_line": 17,
+          "end_line": 18,
+          "parameters": []
+        },
+        {
+          "file": "app-ejb/src/com/example/RegistrationBean.java",
+          "name": "ejbPassivate",
+          "parent_class": "RegistrationBean",
+          "return_type": "void",
+          "start_line": 20,
+          "end_line": 21,
+          "parameters": []
+        },
+        {
+          "file": "app-ejb/src/com/example/RegistrationBean.java",
+          "name": "ejbRemove",
+          "parent_class": "RegistrationBean",
+          "return_type": "void",
+          "start_line": 23,
+          "end_line": 24,
+          "parameters": []
+        },
+        {
+          "file": "app-ejb/src/com/example/RegistrationBean.java",
+          "name": "setSessionContext",
+          "parent_class": "RegistrationBean",
+          "return_type": "void",
+          "start_line": 26,
+          "end_line": 27,
+          "parameters": [
+            {
+              "name": "arg0",
+              "type": "SessionContext",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "app-ejb/src/com/example/RegistrationEJB.java",
+          "name": "register",
+          "parent_class": "RegistrationEJB",
+          "return_type": "String",
+          "start_line": 9,
+          "end_line": 9,
+          "parameters": [
+            {
+              "name": "username",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "password",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "app-ejb/src/com/example/RegistrationHome.java",
+          "name": "create",
+          "parent_class": "RegistrationHome",
+          "return_type": "RegistrationEJB",
+          "start_line": 10,
+          "end_line": 10,
+          "parameters": []
+        },
+        {
+          "file": "app-ejb/src/com/example/jaas/MyLoginModule.java",
+          "name": "initialize",
+          "parent_class": "MyLoginModule",
+          "return_type": "void",
+          "start_line": 30,
+          "end_line": 37,
+          "parameters": [
+            {
+              "name": "subject",
+              "type": "Subject",
+              "default_value": null
+            },
+            {
+              "name": "callbackHandler",
+              "type": "CallbackHandler",
+              "default_value": null
+            },
+            {
+              "name": "sharedState",
+              "type": "Map<String, ?>",
+              "default_value": null
+            },
+            {
+              "name": "options",
+              "type": "Map<String, ?>",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "app-ejb/src/com/example/jaas/MyLoginModule.java",
+          "name": "login",
+          "parent_class": "MyLoginModule",
+          "return_type": "boolean",
+          "start_line": 39,
+          "end_line": 80,
+          "parameters": []
+        },
+        {
+          "file": "app-ejb/src/com/example/jaas/MyLoginModule.java",
+          "name": "isValidUser",
+          "parent_class": "MyLoginModule",
+          "return_type": "boolean",
+          "start_line": 82,
+          "end_line": 88,
+          "parameters": [
+            {
+              "name": "username",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "password",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "app-ejb/src/com/example/jaas/MyLoginModule.java",
+          "name": "commit",
+          "parent_class": "MyLoginModule",
+          "return_type": "boolean",
+          "start_line": 90,
+          "end_line": 107,
+          "parameters": []
+        },
+        {
+          "file": "app-ejb/src/com/example/jaas/MyLoginModule.java",
+          "name": "abort",
+          "parent_class": "MyLoginModule",
+          "return_type": "boolean",
+          "start_line": 109,
+          "end_line": 113,
+          "parameters": []
+        },
+        {
+          "file": "app-ejb/src/com/example/jaas/MyLoginModule.java",
+          "name": "logout",
+          "parent_class": "MyLoginModule",
+          "return_type": "boolean",
+          "start_line": 115,
+          "end_line": 133,
+          "parameters": []
+        },
+        {
+          "file": "app-ejb/src/com/example/jaas/MyPrincipal.java",
+          "name": "getName",
+          "parent_class": "MyPrincipal",
+          "return_type": "String",
+          "start_line": 13,
+          "end_line": 16,
+          "parameters": []
+        },
+        {
+          "file": "app-web/src/com/example/RegisterAction.java",
+          "name": "execute",
+          "parent_class": "RegisterAction",
+          "return_type": "ActionForward",
+          "start_line": 16,
+          "end_line": 29,
+          "parameters": [
+            {
+              "name": "mapping",
+              "type": "ActionMapping",
+              "default_value": null
+            },
+            {
+              "name": "form",
+              "type": "ActionForm",
+              "default_value": null
+            },
+            {
+              "name": "request",
+              "type": "HttpServletRequest",
+              "default_value": null
+            },
+            {
+              "name": "response",
+              "type": "HttpServletResponse",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "app-web/src/com/example/SecureAction.java",
+          "name": "execute",
+          "parent_class": "SecureAction",
+          "return_type": "ActionForward",
+          "start_line": 13,
+          "end_line": 16,
+          "parameters": [
+            {
+              "name": "mapping",
+              "type": "ActionMapping",
+              "default_value": null
+            },
+            {
+              "name": "form",
+              "type": "ActionForm",
+              "default_value": null
+            },
+            {
+              "name": "request",
+              "type": "HttpServletRequest",
+              "default_value": null
+            },
+            {
+              "name": "response",
+              "type": "HttpServletResponse",
+              "default_value": null
+            }
+          ]
+        }
+      ],
+      "functions": [],
+      "interfaces": [
+        {
+          "file": "app-ejb/src/com/example/RegistrationEJB.java",
+          "name": "RegistrationEJB",
+          "start_line": 7,
+          "end_line": 11
+        },
+        {
+          "file": "app-ejb/src/com/example/RegistrationHome.java",
+          "name": "RegistrationHome",
+          "start_line": 8,
+          "end_line": 12
+        }
+      ],
+      "api_endpoints": [
+        {
+          "file": "app-web/src/com/example/RegisterAction.java",
+          "http_method": "ALL",
+          "path": "/RegisterAction.do",
+          "handler_name": "RegisterAction.execute",
+          "framework": "Struts",
+          "start_line": 16
+        },
+        {
+          "file": "app-web/src/com/example/SecureAction.java",
+          "http_method": "ALL",
+          "path": "/SecureAction.do",
+          "handler_name": "SecureAction.execute",
+          "framework": "Struts",
+          "start_line": 13
+        }
+      ],
+      "database_definitions": [],
+      "entry_points": []
+    },
+    "counts": {
+      "total_symbols": 26,
+      "classes": 5,
+      "methods": 17,
+      "functions": 0,
+      "interfaces": 2,
+      "api_endpoints": 2,
+      "database_definitions": 0,
+      "entry_points": 0,
+      "total_classes": 5,
+      "total_methods": 17,
+      "total_functions": 0,
+      "total_interfaces": 2,
+      "total_api_endpoints": 2,
+      "total_database_definitions": 0,
+      "total_entry_points": 0
+    },
+    "summary": {
+      "total_symbols": 26,
+      "classes": 5,
+      "methods": 17,
+      "functions": 0,
+      "interfaces": 2,
+      "api_endpoints": 2,
+      "database_definitions": 0,
+      "entry_points": 0,
+      "total_classes": 5,
+      "total_methods": 17,
+      "total_functions": 0,
+      "total_interfaces": 2,
+      "total_api_endpoints": 2,
+      "total_database_definitions": 0,
+      "total_entry_points": 0
+    }
+  }
+}

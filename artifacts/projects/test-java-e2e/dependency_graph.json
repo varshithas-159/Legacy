@@ -1,0 +1,243 @@
+{
+  "request_id": "test-java-e2e",
+  "dependency_graph": {
+    "nodes": [
+      {
+        "id": ".gitignore",
+        "type": "file",
+        "language": "properties",
+        "symbols_count": 0
+      },
+      {
+        "id": "README.md",
+        "type": "file",
+        "language": "markdown",
+        "symbols_count": 0
+      },
+      {
+        "id": "app-ear/.project",
+        "type": "file",
+        "language": "xml",
+        "symbols_count": 0
+      },
+      {
+        "id": "app-ear/META-INF/application.xml",
+        "type": "file",
+        "language": "xml",
+        "symbols_count": 0
+      },
+      {
+        "id": "app-ejb/.classpath",
+        "type": "file",
+        "language": "xml",
+        "symbols_count": 0
+      },
+      {
+        "id": "app-ejb/.project",
+        "type": "file",
+        "language": "xml",
+        "symbols_count": 0
+      },
+      {
+        "id": "app-ejb/src/com/example/RegistrationBean.java",
+        "type": "file",
+        "language": "java",
+        "symbols_count": 7
+      },
+      {
+        "id": "app-ejb/src/com/example/RegistrationEJB.java",
+        "type": "file",
+        "language": "java",
+        "symbols_count": 2
+      },
+      {
+        "id": "app-ejb/src/com/example/RegistrationHome.java",
+        "type": "file",
+        "language": "java",
+        "symbols_count": 2
+      },
+      {
+        "id": "app-ejb/src/com/example/jaas/MyLoginModule.java",
+        "type": "file",
+        "language": "java",
+        "symbols_count": 12
+      },
+      {
+        "id": "app-ejb/src/com/example/jaas/MyPrincipal.java",
+        "type": "file",
+        "language": "java",
+        "symbols_count": 4
+      },
+      {
+        "id": "app-ejb/src/META-INF/ejb-jar.xml",
+        "type": "file",
+        "language": "xml",
+        "symbols_count": 0
+      },
+      {
+        "id": "app-ejb/src/META-INF/jboss.xml",
+        "type": "file",
+        "language": "xml",
+        "symbols_count": 0
+      },
+      {
+        "id": "app-ejb/src/META-INF/MANIFEST.MF",
+        "type": "file",
+        "language": null,
+        "symbols_count": 0
+      },
+      {
+        "id": "app-web/.classpath",
+        "type": "file",
+        "language": "xml",
+        "symbols_count": 0
+      },
+      {
+        "id": "app-web/.project",
+        "type": "file",
+        "language": "xml",
+        "symbols_count": 0
+      },
+      {
+        "id": "app-web/src/com/example/RegisterAction.java",
+        "type": "file",
+        "language": "java",
+        "symbols_count": 3
+      },
+      {
+        "id": "app-web/src/com/example/SecureAction.java",
+        "type": "file",
+        "language": "java",
+        "symbols_count": 3
+      },
+      {
+        "id": "app-web/WebRoot/index.jsp",
+        "type": "file",
+        "language": "jsp",
+        "symbols_count": 0
+      },
+      {
+        "id": "app-web/WebRoot/register.jsp",
+        "type": "file",
+        "language": "jsp",
+        "symbols_count": 0
+      },
+      {
+        "id": "app-web/WebRoot/register_confirmation.jsp",
+        "type": "file",
+        "language": "jsp",
+        "symbols_count": 0
+      },
+      {
+        "id": "app-web/WebRoot/jaas/login.jsp",
+        "type": "file",
+        "language": "jsp",
+        "symbols_count": 0
+      },
+      {
+        "id": "app-web/WebRoot/jaas/login_error.jsp",
+        "type": "file",
+        "language": "jsp",
+        "symbols_count": 0
+      },
+      {
+        "id": "app-web/WebRoot/jaas/logoff.jsp",
+        "type": "file",
+        "language": "jsp",
+        "symbols_count": 0
+      },
+      {
+        "id": "app-web/WebRoot/META-INF/MANIFEST.MF",
+        "type": "file",
+        "language": null,
+        "symbols_count": 0
+      },
+      {
+        "id": "app-web/WebRoot/secure/index.jsp",
+        "type": "file",
+        "language": "jsp",
+        "symbols_count": 0
+      },
+      {
+        "id": "app-web/WebRoot/WEB-INF/jboss-web.xml",
+        "type": "file",
+        "language": "xml",
+        "symbols_count": 0
+      },
+      {
+        "id": "app-web/WebRoot/WEB-INF/struts-config.xml",
+        "type": "file",
+        "language": "xml",
+        "symbols_count": 0
+      },
+      {
+        "id": "app-web/WebRoot/WEB-INF/web.xml",
+        "type": "file",
+        "language": "xml",
+        "symbols_count": 0
+      },
+      {
+        "id": "app-web/WebRoot/WEB-INF/lib/commons-beanutils.jar",
+        "type": "file",
+        "language": null,
+        "symbols_count": 0
+      },
+      {
+        "id": "app-web/WebRoot/WEB-INF/lib/commons-collections.jar",
+        "type": "file",
+        "language": null,
+        "symbols_count": 0
+      },
+      {
+        "id": "app-web/WebRoot/WEB-INF/lib/commons-digester.jar",
+        "type": "file",
+        "language": null,
+        "symbols_count": 0
+      },
+      {
+        "id": "app-web/WebRoot/WEB-INF/lib/commons-fileupload.jar",
+        "type": "file",
+        "language": null,
+        "symbols_count": 0
+      },
+      {
+        "id": "app-web/WebRoot/WEB-INF/lib/commons-lang.jar",
+        "type": "file",
+        "language": null,
+        "symbols_count": 0
+      },
+      {
+        "id": "app-web/WebRoot/WEB-INF/lib/commons-logging.jar",
+        "type": "file",
+        "language": null,
+        "symbols_count": 0
+      },
+      {
+        "id": "app-web/WebRoot/WEB-INF/lib/commons-validator.jar",
+        "type": "file",
+        "language": null,
+        "symbols_count": 0
+      },
+      {
+        "id": "app-web/WebRoot/WEB-INF/lib/jakarta-oro.jar",
+        "type": "file",
+        "language": null,
+        "symbols_count": 0
+      },
+      {
+        "id": "app-web/WebRoot/WEB-INF/lib/struts-legacy.jar",
+        "type": "file",
+        "language": null,
+        "symbols_count": 0
+      },
+      {
+        "id": "app-web/WebRoot/WEB-INF/lib/struts.jar",
+        "type": "file",
+        "language": null,
+        "symbols_count": 0
+      }
+    ],
+    "edges": [],
+    "external_dependencies": []
+  }
+}

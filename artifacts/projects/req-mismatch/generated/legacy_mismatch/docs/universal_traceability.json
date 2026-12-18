@@ -1,0 +1,29 @@
+[
+  {
+    "trace_id": "tr_0001",
+    "source_repo_id": "req-mismatch",
+    "source_path": "app.py",
+    "component_id": "file:app.py",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/main.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "REPLACED_BY_FRAMEWORK",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/main.py"
+        ],
+        "reason": "Legacy application entrypoint superseded by modern target framework entrypoint and bootstrap configuration"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  }
+]

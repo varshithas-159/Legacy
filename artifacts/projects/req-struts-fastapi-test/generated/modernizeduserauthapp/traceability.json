@@ -1,0 +1,122 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:53:33.916177+00:00",
+  "request_id": "req-struts-fastapi-test",
+  "project_name": "modernizeduserauthapp",
+  "records": [
+    {
+      "trace_id": "tr_001",
+      "legacy_file": "app-ejb/src/com/example/RegistrationBean.java",
+      "legacy_element": "register",
+      "agent2_symbol": "symbol_register",
+      "business_rule": "BR-REG-01",
+      "target_file": "app/services/registration_service.py",
+      "target_element": "RegistrationService.register_user",
+      "preserved": true,
+      "confidence": 95
+    },
+    {
+      "trace_id": "tr_002",
+      "legacy_file": "app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "legacy_element": "login",
+      "agent2_symbol": "symbol_login",
+      "business_rule": "BR-AUTH-01",
+      "target_file": "app/services/auth_service.py",
+      "target_element": "AuthService.authenticate_user",
+      "preserved": true,
+      "confidence": 95
+    },
+    {
+      "trace_id": "tr_003",
+      "legacy_file": "app-ejb/src/com/example/jaas/MyPrincipal.java",
+      "legacy_element": "MyPrincipal",
+      "agent2_symbol": "symbol_principal",
+      "business_rule": "BR-ROLE-01",
+      "target_file": "app/models/domain.py",
+      "target_element": "UserSession",
+      "preserved": true,
+      "confidence": 95
+    },
+    {
+      "trace_id": "tr_004",
+      "legacy_file": "app-web/src/com/example/RegisterAction.java",
+      "legacy_element": "execute",
+      "agent2_symbol": "symbol_register_action",
+      "business_rule": "BR-WEB-01",
+      "target_file": "app/api/routes.py",
+      "target_element": "register_endpoint",
+      "preserved": true,
+      "confidence": 90
+    },
+    {
+      "trace_id": "tr_005",
+      "legacy_file": "app-web/src/com/example/SecureAction.java",
+      "legacy_element": "execute",
+      "agent2_symbol": "symbol_secure_action",
+      "business_rule": "BR-SEC-01",
+      "target_file": "app/api/routes.py",
+      "target_element": "secure_endpoint",
+      "preserved": true,
+      "confidence": 95
+    }
+  ],
+  "mappings": [
+    {
+      "trace_id": "tr_001",
+      "legacy_file": "app-ejb/src/com/example/RegistrationBean.java",
+      "legacy_element": "register",
+      "agent2_symbol": "symbol_register",
+      "business_rule": "BR-REG-01",
+      "target_file": "app/services/registration_service.py",
+      "target_element": "RegistrationService.register_user",
+      "preserved": true,
+      "confidence": 95
+    },
+    {
+      "trace_id": "tr_002",
+      "legacy_file": "app-ejb/src/com/example/jaas/MyLoginModule.java",
+      "legacy_element": "login",
+      "agent2_symbol": "symbol_login",
+      "business_rule": "BR-AUTH-01",
+      "target_file": "app/services/auth_service.py",
+      "target_element": "AuthService.authenticate_user",
+      "preserved": true,
+      "confidence": 95
+    },
+    {
+      "trace_id": "tr_003",
+      "legacy_file": "app-ejb/src/com/example/jaas/MyPrincipal.java",
+      "legacy_element": "MyPrincipal",
+      "agent2_symbol": "symbol_principal",
+      "business_rule": "BR-ROLE-01",
+      "target_file": "app/models/domain.py",
+      "target_element": "UserSession",
+      "preserved": true,
+      "confidence": 95
+    },
+    {
+      "trace_id": "tr_004",
+      "legacy_file": "app-web/src/com/example/RegisterAction.java",
+      "legacy_element": "execute",
+      "agent2_symbol": "symbol_register_action",
+      "business_rule": "BR-WEB-01",
+      "target_file": "app/api/routes.py",
+      "target_element": "register_endpoint",
+      "preserved": true,
+      "confidence": 90
+    },
+    {
+      "trace_id": "tr_005",
+      "legacy_file": "app-web/src/com/example/SecureAction.java",
+      "legacy_element": "execute",
+      "agent2_symbol": "symbol_secure_action",
+      "business_rule": "BR-SEC-01",
+      "target_file": "app/api/routes.py",
+      "target_element": "secure_endpoint",
+      "preserved": true,
+      "confidence": 95
+    }
+  ],
+  "total_records": 5,
+  "total_mappings": 5
+}

@@ -1,0 +1,12 @@
+{
+  "request_id": "c82dbc02-30a8-4e4a-bd42-7c79f25b4969",
+  "status": "PARTIAL",
+  "summary": "Analysis in progress",
+  "overall_confidence": 80,
+  "visual_artifacts_count": 2,
+  "documentation_artifacts_count": 3,
+  "applications_count": 1,
+  "components_count": 0,
+  "services_count": 0,
+  "generated_at": "2026-12-04T08:46:40.340784+00:00"
+}

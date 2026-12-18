@@ -1,0 +1,7 @@
+graph LR
+    N0["src_py.module_a"]
+    N1["src_py.module_b"]
+    N2["module_a"]
+    N3["module_b"]
+    N2 -->|import| N1
+    N3 -->|import| N0

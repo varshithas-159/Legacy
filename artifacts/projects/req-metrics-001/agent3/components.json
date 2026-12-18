@@ -1,0 +1,11 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:52:34.783825+00:00",
+  "request_id": "req-metrics-001",
+  "components": [
+    "Component(component_id='comp_BillingController', name='BillingController', type='CONTROLLER', purpose='CONTROLLER component', technology='Java', responsibility='Operates within Request Routing & Controllers', location='src/controllers/BillingController.java', layer=None, dependencies=['BillingService', 'BillingService'], implements_rules=[], evidence=['src/controllers/BillingController.java'], confidence=80)",
+    "Component(component_id='comp_BillingService', name='BillingService', type='SERVICE', purpose='SERVICE component', technology='Java', responsibility='Operates within Business Logic & Services', location='src/services/BillingService.java', layer=None, dependencies=['BillingRepository', 'BillingRepository'], implements_rules=[], evidence=['src/services/BillingService.java'], confidence=80)",
+    "Component(component_id='comp_BillingRepository', name='BillingRepository', type='REPOSITORY', purpose='REPOSITORY component', technology='Java', responsibility='Operates within Data Access & Persistence', location='src/repositories/BillingRepository.java', layer=None, dependencies=['PostgreSQL Database 15.2'], implements_rules=[], evidence=['src/repositories/BillingRepository.java'], confidence=80)"
+  ],
+  "total_components": 3
+}

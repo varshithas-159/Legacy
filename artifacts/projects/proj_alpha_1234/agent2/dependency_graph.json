@@ -1,0 +1,22 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:48:46.834642",
+  "request_id": "proj_alpha_1234",
+  "nodes": [
+    {
+      "id": "LedgerService",
+      "type": "unknown"
+    }
+  ],
+  "edges": [
+    {
+      "source": "AccountModule",
+      "target": "LedgerService"
+    }
+  ],
+  "statistics": {
+    "total_nodes": 1,
+    "total_edges": 1,
+    "external_dependencies": 0
+  }
+}

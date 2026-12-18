@@ -1,0 +1,6 @@
+graph TD
+  BillingController["BillingController"]
+  BillingService["BillingService"]
+  BillingController -->|depends on| BillingService
+  BillingRepository["BillingRepository"]
+  BillingService -->|depends on| BillingRepository

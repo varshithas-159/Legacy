@@ -1,0 +1,3893 @@
+{
+  "request_id": "req-cobol-java-dual-test",
+  "symbol_index": {
+    "symbols": {
+      "classes": [
+        {
+          "file": "BANKMAIN.cbl",
+          "name": "BANKMAIN",
+          "kind": "program",
+          "start_line": 2,
+          "end_line": 2,
+          "superclasses": []
+        },
+        {
+          "file": "SEEDDATA.cbl",
+          "name": "SEEDDATA",
+          "kind": "program",
+          "start_line": 2,
+          "end_line": 2,
+          "superclasses": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/BankApplication.java",
+          "name": "BankApplication",
+          "kind": "class",
+          "start_line": 6,
+          "end_line": 11,
+          "superclasses": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/DataSeeder.java",
+          "name": "DataSeeder",
+          "kind": "class",
+          "start_line": 10,
+          "end_line": 291,
+          "superclasses": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+          "name": "AccountController",
+          "kind": "class",
+          "start_line": 11,
+          "end_line": 72,
+          "superclasses": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/controller/CustomerController.java",
+          "name": "CustomerController",
+          "kind": "class",
+          "start_line": 8,
+          "end_line": 27,
+          "superclasses": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/controller/GlobalExceptionHandler.java",
+          "name": "GlobalExceptionHandler",
+          "kind": "class",
+          "start_line": 9,
+          "end_line": 23,
+          "superclasses": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "Account",
+          "kind": "class",
+          "start_line": 7,
+          "end_line": 177,
+          "superclasses": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "Customer",
+          "kind": "class",
+          "start_line": 7,
+          "end_line": 152,
+          "superclasses": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "Transaction",
+          "kind": "class",
+          "start_line": 7,
+          "end_line": 117,
+          "superclasses": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/service/BankingService.java",
+          "name": "BankingService",
+          "kind": "class",
+          "start_line": 14,
+          "end_line": 169,
+          "superclasses": []
+        },
+        {
+          "file": "bank-modern/src/test/java/com/fnb/bank/ApiTest.java",
+          "name": "ApiTest",
+          "kind": "class",
+          "start_line": 13,
+          "end_line": 98,
+          "superclasses": []
+        },
+        {
+          "file": "bank-modern/src/test/java/com/fnb/bank/BankingServiceTest.java",
+          "name": "BankingServiceTest",
+          "kind": "class",
+          "start_line": 14,
+          "end_line": 173,
+          "superclasses": []
+        }
+      ],
+      "methods": [
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/BankApplication.java",
+          "name": "main",
+          "parent_class": "BankApplication",
+          "return_type": "void",
+          "start_line": 8,
+          "end_line": 10,
+          "parameters": [
+            {
+              "name": "args",
+              "type": "String[]",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/DataSeeder.java",
+          "name": "run",
+          "parent_class": "DataSeeder",
+          "return_type": "void",
+          "start_line": 23,
+          "end_line": 29,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/DataSeeder.java",
+          "name": "cust",
+          "parent_class": "DataSeeder",
+          "return_type": "Customer",
+          "start_line": 31,
+          "end_line": 46,
+          "parameters": [
+            {
+              "name": "cifId",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "taxIdType",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "taxId",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "last",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "first",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "mi",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "addr1",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "addr2",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "city",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "state",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "zip",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "zip4",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "phone1",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "phone2",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "email",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "kyc",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "kycDt",
+              "type": "LocalDate",
+              "default_value": null
+            },
+            {
+              "name": "aml",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "cra",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "officer",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "seg",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "status",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "openDt",
+              "type": "LocalDate",
+              "default_value": null
+            },
+            {
+              "name": "maintDt",
+              "type": "LocalDate",
+              "default_value": null
+            },
+            {
+              "name": "maintUser",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/DataSeeder.java",
+          "name": "seedCustomers",
+          "parent_class": "DataSeeder",
+          "return_type": "void",
+          "start_line": 48,
+          "end_line": 89,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/DataSeeder.java",
+          "name": "acct",
+          "parent_class": "DataSeeder",
+          "return_type": "Account",
+          "start_line": 91,
+          "end_line": 115,
+          "parameters": [
+            {
+              "name": "num",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "cif",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "prod",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "prodDesc",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "status",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "openDt",
+              "type": "LocalDate",
+              "default_value": null
+            },
+            {
+              "name": "closeDt",
+              "type": "LocalDate",
+              "default_value": null
+            },
+            {
+              "name": "ledger",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "avail",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "hold",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "uncoll",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "odLimit",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "creditLimit",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "intRate",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "intAccrued",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "intYtd",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "intPriorYr",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "intLastCalc",
+              "type": "LocalDate",
+              "default_value": null
+            },
+            {
+              "name": "maturityDt",
+              "type": "LocalDate",
+              "default_value": null
+            },
+            {
+              "name": "cc",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "gl",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "officer",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "stmtCycle",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "stmtLastDt",
+              "type": "LocalDate",
+              "default_value": null
+            },
+            {
+              "name": "restrictCd",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "regdCtr",
+              "type": "int",
+              "default_value": null
+            },
+            {
+              "name": "branch",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "lastActivity",
+              "type": "LocalDate",
+              "default_value": null
+            },
+            {
+              "name": "maintDt",
+              "type": "LocalDate",
+              "default_value": null
+            },
+            {
+              "name": "maintUser",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/DataSeeder.java",
+          "name": "seedAccounts",
+          "parent_class": "DataSeeder",
+          "return_type": "void",
+          "start_line": 117,
+          "end_line": 198,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/DataSeeder.java",
+          "name": "txn",
+          "parent_class": "DataSeeder",
+          "return_type": "Transaction",
+          "start_line": 200,
+          "end_line": 212,
+          "parameters": [
+            {
+              "name": "id",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "acct",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "type",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "dc",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "amt",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "runBal",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "eff",
+              "type": "LocalDate",
+              "default_value": null
+            },
+            {
+              "name": "post",
+              "type": "LocalDate",
+              "default_value": null
+            },
+            {
+              "name": "channel",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "teller",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "terminal",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "ref",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "desc",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "glDr",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "glCr",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "revFlag",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "origSeq",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "status",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/DataSeeder.java",
+          "name": "seedTransactions",
+          "parent_class": "DataSeeder",
+          "return_type": "void",
+          "start_line": 214,
+          "end_line": 290,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+          "name": "list",
+          "parent_class": "AccountController",
+          "return_type": "List<Account>",
+          "start_line": 21,
+          "end_line": 24,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+          "name": "get",
+          "parent_class": "AccountController",
+          "return_type": "Account",
+          "start_line": 26,
+          "end_line": 29,
+          "parameters": [
+            {
+              "name": "acctNum",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+          "name": "byCustomer",
+          "parent_class": "AccountController",
+          "return_type": "List<Account>",
+          "start_line": 31,
+          "end_line": 34,
+          "parameters": [
+            {
+              "name": "cifId",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+          "name": "transactions",
+          "parent_class": "AccountController",
+          "return_type": "List<Transaction>",
+          "start_line": 36,
+          "end_line": 39,
+          "parameters": [
+            {
+              "name": "acctNum",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+          "name": "deposit",
+          "parent_class": "AccountController",
+          "return_type": "Transaction",
+          "start_line": 41,
+          "end_line": 47,
+          "parameters": [
+            {
+              "name": "acctNum",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "body",
+              "type": "Map<String, Object>",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+          "name": "withdraw",
+          "parent_class": "AccountController",
+          "return_type": "Transaction",
+          "start_line": 49,
+          "end_line": 55,
+          "parameters": [
+            {
+              "name": "acctNum",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "body",
+              "type": "Map<String, Object>",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+          "name": "transfer",
+          "parent_class": "AccountController",
+          "return_type": "List<Transaction>",
+          "start_line": 57,
+          "end_line": 63,
+          "parameters": [
+            {
+              "name": "body",
+              "type": "Map<String, Object>",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+          "name": "monthlyFees",
+          "parent_class": "AccountController",
+          "return_type": "List<Transaction>",
+          "start_line": 65,
+          "end_line": 71,
+          "parameters": [
+            {
+              "name": "body",
+              "type": "Map<String, Object>",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/controller/CustomerController.java",
+          "name": "list",
+          "parent_class": "CustomerController",
+          "return_type": "List<Customer>",
+          "start_line": 18,
+          "end_line": 21,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/controller/CustomerController.java",
+          "name": "get",
+          "parent_class": "CustomerController",
+          "return_type": "Customer",
+          "start_line": 23,
+          "end_line": 26,
+          "parameters": [
+            {
+              "name": "cifId",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/controller/GlobalExceptionHandler.java",
+          "name": "handleNotFound",
+          "parent_class": "GlobalExceptionHandler",
+          "return_type": "ResponseEntity<Map<String, String>>",
+          "start_line": 12,
+          "end_line": 16,
+          "parameters": [
+            {
+              "name": "e",
+              "type": "IllegalArgumentException",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/controller/GlobalExceptionHandler.java",
+          "name": "handleBadState",
+          "parent_class": "GlobalExceptionHandler",
+          "return_type": "ResponseEntity<Map<String, String>>",
+          "start_line": 18,
+          "end_line": 22,
+          "parameters": [
+            {
+              "name": "e",
+              "type": "IllegalStateException",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "getId",
+          "parent_class": "Account",
+          "return_type": "Long",
+          "start_line": 111,
+          "end_line": 111,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "setId",
+          "parent_class": "Account",
+          "return_type": "void",
+          "start_line": 112,
+          "end_line": 112,
+          "parameters": [
+            {
+              "name": "id",
+              "type": "Long",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "getAcctNum",
+          "parent_class": "Account",
+          "return_type": "String",
+          "start_line": 113,
+          "end_line": 113,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "setAcctNum",
+          "parent_class": "Account",
+          "return_type": "void",
+          "start_line": 114,
+          "end_line": 114,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "getCifId",
+          "parent_class": "Account",
+          "return_type": "String",
+          "start_line": 115,
+          "end_line": 115,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "setCifId",
+          "parent_class": "Account",
+          "return_type": "void",
+          "start_line": 116,
+          "end_line": 116,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "getProdCode",
+          "parent_class": "Account",
+          "return_type": "String",
+          "start_line": 117,
+          "end_line": 117,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "setProdCode",
+          "parent_class": "Account",
+          "return_type": "void",
+          "start_line": 118,
+          "end_line": 118,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "getProdDesc",
+          "parent_class": "Account",
+          "return_type": "String",
+          "start_line": 119,
+          "end_line": 119,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "setProdDesc",
+          "parent_class": "Account",
+          "return_type": "void",
+          "start_line": 120,
+          "end_line": 120,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "getStatus",
+          "parent_class": "Account",
+          "return_type": "String",
+          "start_line": 121,
+          "end_line": 121,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "setStatus",
+          "parent_class": "Account",
+          "return_type": "void",
+          "start_line": 122,
+          "end_line": 122,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "getOpenDt",
+          "parent_class": "Account",
+          "return_type": "LocalDate",
+          "start_line": 123,
+          "end_line": 123,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "setOpenDt",
+          "parent_class": "Account",
+          "return_type": "void",
+          "start_line": 124,
+          "end_line": 124,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "LocalDate",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "getCloseDt",
+          "parent_class": "Account",
+          "return_type": "LocalDate",
+          "start_line": 125,
+          "end_line": 125,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "setCloseDt",
+          "parent_class": "Account",
+          "return_type": "void",
+          "start_line": 126,
+          "end_line": 126,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "LocalDate",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "getLedgerBal",
+          "parent_class": "Account",
+          "return_type": "BigDecimal",
+          "start_line": 127,
+          "end_line": 127,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "setLedgerBal",
+          "parent_class": "Account",
+          "return_type": "void",
+          "start_line": 128,
+          "end_line": 128,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "BigDecimal",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "getAvailBal",
+          "parent_class": "Account",
+          "return_type": "BigDecimal",
+          "start_line": 129,
+          "end_line": 129,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "setAvailBal",
+          "parent_class": "Account",
+          "return_type": "void",
+          "start_line": 130,
+          "end_line": 130,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "BigDecimal",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "getHoldBal",
+          "parent_class": "Account",
+          "return_type": "BigDecimal",
+          "start_line": 131,
+          "end_line": 131,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "setHoldBal",
+          "parent_class": "Account",
+          "return_type": "void",
+          "start_line": 132,
+          "end_line": 132,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "BigDecimal",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "getUncollBal",
+          "parent_class": "Account",
+          "return_type": "BigDecimal",
+          "start_line": 133,
+          "end_line": 133,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "setUncollBal",
+          "parent_class": "Account",
+          "return_type": "void",
+          "start_line": 134,
+          "end_line": 134,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "BigDecimal",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "getOdLimit",
+          "parent_class": "Account",
+          "return_type": "BigDecimal",
+          "start_line": 135,
+          "end_line": 135,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "setOdLimit",
+          "parent_class": "Account",
+          "return_type": "void",
+          "start_line": 136,
+          "end_line": 136,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "BigDecimal",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "getCreditLimit",
+          "parent_class": "Account",
+          "return_type": "BigDecimal",
+          "start_line": 137,
+          "end_line": 137,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "setCreditLimit",
+          "parent_class": "Account",
+          "return_type": "void",
+          "start_line": 138,
+          "end_line": 138,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "BigDecimal",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "getIntRate",
+          "parent_class": "Account",
+          "return_type": "BigDecimal",
+          "start_line": 139,
+          "end_line": 139,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "setIntRate",
+          "parent_class": "Account",
+          "return_type": "void",
+          "start_line": 140,
+          "end_line": 140,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "BigDecimal",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "getIntAccrued",
+          "parent_class": "Account",
+          "return_type": "BigDecimal",
+          "start_line": 141,
+          "end_line": 141,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "setIntAccrued",
+          "parent_class": "Account",
+          "return_type": "void",
+          "start_line": 142,
+          "end_line": 142,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "BigDecimal",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "getIntYtd",
+          "parent_class": "Account",
+          "return_type": "BigDecimal",
+          "start_line": 143,
+          "end_line": 143,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "setIntYtd",
+          "parent_class": "Account",
+          "return_type": "void",
+          "start_line": 144,
+          "end_line": 144,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "BigDecimal",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "getIntPriorYr",
+          "parent_class": "Account",
+          "return_type": "BigDecimal",
+          "start_line": 145,
+          "end_line": 145,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "setIntPriorYr",
+          "parent_class": "Account",
+          "return_type": "void",
+          "start_line": 146,
+          "end_line": 146,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "BigDecimal",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "getIntLastCalc",
+          "parent_class": "Account",
+          "return_type": "LocalDate",
+          "start_line": 147,
+          "end_line": 147,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "setIntLastCalc",
+          "parent_class": "Account",
+          "return_type": "void",
+          "start_line": 148,
+          "end_line": 148,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "LocalDate",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "getMaturityDt",
+          "parent_class": "Account",
+          "return_type": "LocalDate",
+          "start_line": 149,
+          "end_line": 149,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "setMaturityDt",
+          "parent_class": "Account",
+          "return_type": "void",
+          "start_line": 150,
+          "end_line": 150,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "LocalDate",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "getCostCenter",
+          "parent_class": "Account",
+          "return_type": "String",
+          "start_line": 151,
+          "end_line": 151,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "setCostCenter",
+          "parent_class": "Account",
+          "return_type": "void",
+          "start_line": 152,
+          "end_line": 152,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "getGlAcct",
+          "parent_class": "Account",
+          "return_type": "String",
+          "start_line": 153,
+          "end_line": 153,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "setGlAcct",
+          "parent_class": "Account",
+          "return_type": "void",
+          "start_line": 154,
+          "end_line": 154,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "getOfficer",
+          "parent_class": "Account",
+          "return_type": "String",
+          "start_line": 155,
+          "end_line": 155,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "setOfficer",
+          "parent_class": "Account",
+          "return_type": "void",
+          "start_line": 156,
+          "end_line": 156,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "getCurrency",
+          "parent_class": "Account",
+          "return_type": "String",
+          "start_line": 157,
+          "end_line": 157,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "setCurrency",
+          "parent_class": "Account",
+          "return_type": "void",
+          "start_line": 158,
+          "end_line": 158,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "getStmtCycle",
+          "parent_class": "Account",
+          "return_type": "String",
+          "start_line": 159,
+          "end_line": 159,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "setStmtCycle",
+          "parent_class": "Account",
+          "return_type": "void",
+          "start_line": 160,
+          "end_line": 160,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "getStmtLastDt",
+          "parent_class": "Account",
+          "return_type": "LocalDate",
+          "start_line": 161,
+          "end_line": 161,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "setStmtLastDt",
+          "parent_class": "Account",
+          "return_type": "void",
+          "start_line": 162,
+          "end_line": 162,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "LocalDate",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "getRestrictCd",
+          "parent_class": "Account",
+          "return_type": "String",
+          "start_line": 163,
+          "end_line": 163,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "setRestrictCd",
+          "parent_class": "Account",
+          "return_type": "void",
+          "start_line": 164,
+          "end_line": 164,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "getRegdCtr",
+          "parent_class": "Account",
+          "return_type": "Integer",
+          "start_line": 165,
+          "end_line": 165,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "setRegdCtr",
+          "parent_class": "Account",
+          "return_type": "void",
+          "start_line": 166,
+          "end_line": 166,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "Integer",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "getTaxRptg",
+          "parent_class": "Account",
+          "return_type": "String",
+          "start_line": 167,
+          "end_line": 167,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "setTaxRptg",
+          "parent_class": "Account",
+          "return_type": "void",
+          "start_line": 168,
+          "end_line": 168,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "getBranch",
+          "parent_class": "Account",
+          "return_type": "String",
+          "start_line": 169,
+          "end_line": 169,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "setBranch",
+          "parent_class": "Account",
+          "return_type": "void",
+          "start_line": 170,
+          "end_line": 170,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "getLastActivityDt",
+          "parent_class": "Account",
+          "return_type": "LocalDate",
+          "start_line": 171,
+          "end_line": 171,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "setLastActivityDt",
+          "parent_class": "Account",
+          "return_type": "void",
+          "start_line": 172,
+          "end_line": 172,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "LocalDate",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "getMaintDt",
+          "parent_class": "Account",
+          "return_type": "LocalDate",
+          "start_line": 173,
+          "end_line": 173,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "setMaintDt",
+          "parent_class": "Account",
+          "return_type": "void",
+          "start_line": 174,
+          "end_line": 174,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "LocalDate",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "getMaintUser",
+          "parent_class": "Account",
+          "return_type": "String",
+          "start_line": 175,
+          "end_line": 175,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "setMaintUser",
+          "parent_class": "Account",
+          "return_type": "void",
+          "start_line": 176,
+          "end_line": 176,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "getId",
+          "parent_class": "Customer",
+          "return_type": "Long",
+          "start_line": 96,
+          "end_line": 96,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "setId",
+          "parent_class": "Customer",
+          "return_type": "void",
+          "start_line": 97,
+          "end_line": 97,
+          "parameters": [
+            {
+              "name": "id",
+              "type": "Long",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "getCifId",
+          "parent_class": "Customer",
+          "return_type": "String",
+          "start_line": 98,
+          "end_line": 98,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "setCifId",
+          "parent_class": "Customer",
+          "return_type": "void",
+          "start_line": 99,
+          "end_line": 99,
+          "parameters": [
+            {
+              "name": "cifId",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "getTaxIdType",
+          "parent_class": "Customer",
+          "return_type": "String",
+          "start_line": 100,
+          "end_line": 100,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "setTaxIdType",
+          "parent_class": "Customer",
+          "return_type": "void",
+          "start_line": 101,
+          "end_line": 101,
+          "parameters": [
+            {
+              "name": "taxIdType",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "getTaxId",
+          "parent_class": "Customer",
+          "return_type": "String",
+          "start_line": 102,
+          "end_line": 102,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "setTaxId",
+          "parent_class": "Customer",
+          "return_type": "void",
+          "start_line": 103,
+          "end_line": 103,
+          "parameters": [
+            {
+              "name": "taxId",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "getLastName",
+          "parent_class": "Customer",
+          "return_type": "String",
+          "start_line": 104,
+          "end_line": 104,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "setLastName",
+          "parent_class": "Customer",
+          "return_type": "void",
+          "start_line": 105,
+          "end_line": 105,
+          "parameters": [
+            {
+              "name": "lastName",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "getFirstName",
+          "parent_class": "Customer",
+          "return_type": "String",
+          "start_line": 106,
+          "end_line": 106,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "setFirstName",
+          "parent_class": "Customer",
+          "return_type": "void",
+          "start_line": 107,
+          "end_line": 107,
+          "parameters": [
+            {
+              "name": "firstName",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "getMiddleInitial",
+          "parent_class": "Customer",
+          "return_type": "String",
+          "start_line": 108,
+          "end_line": 108,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "setMiddleInitial",
+          "parent_class": "Customer",
+          "return_type": "void",
+          "start_line": 109,
+          "end_line": 109,
+          "parameters": [
+            {
+              "name": "mi",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "getSuffix",
+          "parent_class": "Customer",
+          "return_type": "String",
+          "start_line": 110,
+          "end_line": 110,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "setSuffix",
+          "parent_class": "Customer",
+          "return_type": "void",
+          "start_line": 111,
+          "end_line": 111,
+          "parameters": [
+            {
+              "name": "suffix",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "getAddrLine1",
+          "parent_class": "Customer",
+          "return_type": "String",
+          "start_line": 112,
+          "end_line": 112,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "setAddrLine1",
+          "parent_class": "Customer",
+          "return_type": "void",
+          "start_line": 113,
+          "end_line": 113,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "getAddrLine2",
+          "parent_class": "Customer",
+          "return_type": "String",
+          "start_line": 114,
+          "end_line": 114,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "setAddrLine2",
+          "parent_class": "Customer",
+          "return_type": "void",
+          "start_line": 115,
+          "end_line": 115,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "getCity",
+          "parent_class": "Customer",
+          "return_type": "String",
+          "start_line": 116,
+          "end_line": 116,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "setCity",
+          "parent_class": "Customer",
+          "return_type": "void",
+          "start_line": 117,
+          "end_line": 117,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "getState",
+          "parent_class": "Customer",
+          "return_type": "String",
+          "start_line": 118,
+          "end_line": 118,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "setState",
+          "parent_class": "Customer",
+          "return_type": "void",
+          "start_line": 119,
+          "end_line": 119,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "getZip",
+          "parent_class": "Customer",
+          "return_type": "String",
+          "start_line": 120,
+          "end_line": 120,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "setZip",
+          "parent_class": "Customer",
+          "return_type": "void",
+          "start_line": 121,
+          "end_line": 121,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "getZip4",
+          "parent_class": "Customer",
+          "return_type": "String",
+          "start_line": 122,
+          "end_line": 122,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "setZip4",
+          "parent_class": "Customer",
+          "return_type": "void",
+          "start_line": 123,
+          "end_line": 123,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "getCountry",
+          "parent_class": "Customer",
+          "return_type": "String",
+          "start_line": 124,
+          "end_line": 124,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "setCountry",
+          "parent_class": "Customer",
+          "return_type": "void",
+          "start_line": 125,
+          "end_line": 125,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "getPhonePrimary",
+          "parent_class": "Customer",
+          "return_type": "String",
+          "start_line": 126,
+          "end_line": 126,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "setPhonePrimary",
+          "parent_class": "Customer",
+          "return_type": "void",
+          "start_line": 127,
+          "end_line": 127,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "getPhoneAlt",
+          "parent_class": "Customer",
+          "return_type": "String",
+          "start_line": 128,
+          "end_line": 128,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "setPhoneAlt",
+          "parent_class": "Customer",
+          "return_type": "void",
+          "start_line": 129,
+          "end_line": 129,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "getEmail",
+          "parent_class": "Customer",
+          "return_type": "String",
+          "start_line": 130,
+          "end_line": 130,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "setEmail",
+          "parent_class": "Customer",
+          "return_type": "void",
+          "start_line": 131,
+          "end_line": 131,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "getKycStatus",
+          "parent_class": "Customer",
+          "return_type": "String",
+          "start_line": 132,
+          "end_line": 132,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "setKycStatus",
+          "parent_class": "Customer",
+          "return_type": "void",
+          "start_line": 133,
+          "end_line": 133,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "getKycDate",
+          "parent_class": "Customer",
+          "return_type": "LocalDate",
+          "start_line": 134,
+          "end_line": 134,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "setKycDate",
+          "parent_class": "Customer",
+          "return_type": "void",
+          "start_line": 135,
+          "end_line": 135,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "LocalDate",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "getAmlRisk",
+          "parent_class": "Customer",
+          "return_type": "String",
+          "start_line": 136,
+          "end_line": 136,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "setAmlRisk",
+          "parent_class": "Customer",
+          "return_type": "void",
+          "start_line": 137,
+          "end_line": 137,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "getCraCode",
+          "parent_class": "Customer",
+          "return_type": "String",
+          "start_line": 138,
+          "end_line": 138,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "setCraCode",
+          "parent_class": "Customer",
+          "return_type": "void",
+          "start_line": 139,
+          "end_line": 139,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "getRelOfficer",
+          "parent_class": "Customer",
+          "return_type": "String",
+          "start_line": 140,
+          "end_line": 140,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "setRelOfficer",
+          "parent_class": "Customer",
+          "return_type": "void",
+          "start_line": 141,
+          "end_line": 141,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "getSegment",
+          "parent_class": "Customer",
+          "return_type": "String",
+          "start_line": 142,
+          "end_line": 142,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "setSegment",
+          "parent_class": "Customer",
+          "return_type": "void",
+          "start_line": 143,
+          "end_line": 143,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "getStatus",
+          "parent_class": "Customer",
+          "return_type": "String",
+          "start_line": 144,
+          "end_line": 144,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "setStatus",
+          "parent_class": "Customer",
+          "return_type": "void",
+          "start_line": 145,
+          "end_line": 145,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "getOpenDate",
+          "parent_class": "Customer",
+          "return_type": "LocalDate",
+          "start_line": 146,
+          "end_line": 146,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "setOpenDate",
+          "parent_class": "Customer",
+          "return_type": "void",
+          "start_line": 147,
+          "end_line": 147,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "LocalDate",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "getMaintDate",
+          "parent_class": "Customer",
+          "return_type": "LocalDate",
+          "start_line": 148,
+          "end_line": 148,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "setMaintDate",
+          "parent_class": "Customer",
+          "return_type": "void",
+          "start_line": 149,
+          "end_line": 149,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "LocalDate",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "getMaintUser",
+          "parent_class": "Customer",
+          "return_type": "String",
+          "start_line": 150,
+          "end_line": 150,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "setMaintUser",
+          "parent_class": "Customer",
+          "return_type": "void",
+          "start_line": 151,
+          "end_line": 151,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "getId",
+          "parent_class": "Transaction",
+          "return_type": "Long",
+          "start_line": 75,
+          "end_line": 75,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "setId",
+          "parent_class": "Transaction",
+          "return_type": "void",
+          "start_line": 76,
+          "end_line": 76,
+          "parameters": [
+            {
+              "name": "id",
+              "type": "Long",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "getTxnId",
+          "parent_class": "Transaction",
+          "return_type": "String",
+          "start_line": 77,
+          "end_line": 77,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "setTxnId",
+          "parent_class": "Transaction",
+          "return_type": "void",
+          "start_line": 78,
+          "end_line": 78,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "getAcctNum",
+          "parent_class": "Transaction",
+          "return_type": "String",
+          "start_line": 79,
+          "end_line": 79,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "setAcctNum",
+          "parent_class": "Transaction",
+          "return_type": "void",
+          "start_line": 80,
+          "end_line": 80,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "getTxnType",
+          "parent_class": "Transaction",
+          "return_type": "String",
+          "start_line": 81,
+          "end_line": 81,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "setTxnType",
+          "parent_class": "Transaction",
+          "return_type": "void",
+          "start_line": 82,
+          "end_line": 82,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "getTxnDesc",
+          "parent_class": "Transaction",
+          "return_type": "String",
+          "start_line": 83,
+          "end_line": 83,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "setTxnDesc",
+          "parent_class": "Transaction",
+          "return_type": "void",
+          "start_line": 84,
+          "end_line": 84,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "getDcInd",
+          "parent_class": "Transaction",
+          "return_type": "String",
+          "start_line": 85,
+          "end_line": 85,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "setDcInd",
+          "parent_class": "Transaction",
+          "return_type": "void",
+          "start_line": 86,
+          "end_line": 86,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "getAmount",
+          "parent_class": "Transaction",
+          "return_type": "BigDecimal",
+          "start_line": 87,
+          "end_line": 87,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "setAmount",
+          "parent_class": "Transaction",
+          "return_type": "void",
+          "start_line": 88,
+          "end_line": 88,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "BigDecimal",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "getRunBal",
+          "parent_class": "Transaction",
+          "return_type": "BigDecimal",
+          "start_line": 89,
+          "end_line": 89,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "setRunBal",
+          "parent_class": "Transaction",
+          "return_type": "void",
+          "start_line": 90,
+          "end_line": 90,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "BigDecimal",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "getEffDt",
+          "parent_class": "Transaction",
+          "return_type": "LocalDate",
+          "start_line": 91,
+          "end_line": 91,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "setEffDt",
+          "parent_class": "Transaction",
+          "return_type": "void",
+          "start_line": 92,
+          "end_line": 92,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "LocalDate",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "getPostDt",
+          "parent_class": "Transaction",
+          "return_type": "LocalDate",
+          "start_line": 93,
+          "end_line": 93,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "setPostDt",
+          "parent_class": "Transaction",
+          "return_type": "void",
+          "start_line": 94,
+          "end_line": 94,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "LocalDate",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "getChannel",
+          "parent_class": "Transaction",
+          "return_type": "String",
+          "start_line": 95,
+          "end_line": 95,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "setChannel",
+          "parent_class": "Transaction",
+          "return_type": "void",
+          "start_line": 96,
+          "end_line": 96,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "getTellerId",
+          "parent_class": "Transaction",
+          "return_type": "String",
+          "start_line": 97,
+          "end_line": 97,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "setTellerId",
+          "parent_class": "Transaction",
+          "return_type": "void",
+          "start_line": 98,
+          "end_line": 98,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "getTerminalId",
+          "parent_class": "Transaction",
+          "return_type": "String",
+          "start_line": 99,
+          "end_line": 99,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "setTerminalId",
+          "parent_class": "Transaction",
+          "return_type": "void",
+          "start_line": 100,
+          "end_line": 100,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "getRefNum",
+          "parent_class": "Transaction",
+          "return_type": "String",
+          "start_line": 101,
+          "end_line": 101,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "setRefNum",
+          "parent_class": "Transaction",
+          "return_type": "void",
+          "start_line": 102,
+          "end_line": 102,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "getStatus",
+          "parent_class": "Transaction",
+          "return_type": "String",
+          "start_line": 103,
+          "end_line": 103,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "setStatus",
+          "parent_class": "Transaction",
+          "return_type": "void",
+          "start_line": 104,
+          "end_line": 104,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "getReasonCd",
+          "parent_class": "Transaction",
+          "return_type": "String",
+          "start_line": 105,
+          "end_line": 105,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "setReasonCd",
+          "parent_class": "Transaction",
+          "return_type": "void",
+          "start_line": 106,
+          "end_line": 106,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "getGlDr",
+          "parent_class": "Transaction",
+          "return_type": "String",
+          "start_line": 107,
+          "end_line": 107,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "setGlDr",
+          "parent_class": "Transaction",
+          "return_type": "void",
+          "start_line": 108,
+          "end_line": 108,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "getGlCr",
+          "parent_class": "Transaction",
+          "return_type": "String",
+          "start_line": 109,
+          "end_line": 109,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "setGlCr",
+          "parent_class": "Transaction",
+          "return_type": "void",
+          "start_line": 110,
+          "end_line": 110,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "getReversalFlag",
+          "parent_class": "Transaction",
+          "return_type": "String",
+          "start_line": 111,
+          "end_line": 111,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "setReversalFlag",
+          "parent_class": "Transaction",
+          "return_type": "void",
+          "start_line": 112,
+          "end_line": 112,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "getOrigTxnId",
+          "parent_class": "Transaction",
+          "return_type": "String",
+          "start_line": 113,
+          "end_line": 113,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "setOrigTxnId",
+          "parent_class": "Transaction",
+          "return_type": "void",
+          "start_line": 114,
+          "end_line": 114,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "getBatchId",
+          "parent_class": "Transaction",
+          "return_type": "String",
+          "start_line": 115,
+          "end_line": 115,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "setBatchId",
+          "parent_class": "Transaction",
+          "return_type": "void",
+          "start_line": 116,
+          "end_line": 116,
+          "parameters": [
+            {
+              "name": "v",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/repository/AccountRepository.java",
+          "name": "findByAcctNum",
+          "parent_class": "AccountRepository",
+          "return_type": "Optional<Account>",
+          "start_line": 9,
+          "end_line": 9,
+          "parameters": [
+            {
+              "name": "acctNum",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/repository/AccountRepository.java",
+          "name": "findByCifId",
+          "parent_class": "AccountRepository",
+          "return_type": "List<Account>",
+          "start_line": 10,
+          "end_line": 10,
+          "parameters": [
+            {
+              "name": "cifId",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/repository/AccountRepository.java",
+          "name": "findByProdCode",
+          "parent_class": "AccountRepository",
+          "return_type": "List<Account>",
+          "start_line": 11,
+          "end_line": 11,
+          "parameters": [
+            {
+              "name": "prodCode",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/repository/AccountRepository.java",
+          "name": "findByStatus",
+          "parent_class": "AccountRepository",
+          "return_type": "List<Account>",
+          "start_line": 12,
+          "end_line": 12,
+          "parameters": [
+            {
+              "name": "status",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/repository/CustomerRepository.java",
+          "name": "findByCifId",
+          "parent_class": "CustomerRepository",
+          "return_type": "Optional<Customer>",
+          "start_line": 9,
+          "end_line": 9,
+          "parameters": [
+            {
+              "name": "cifId",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/repository/CustomerRepository.java",
+          "name": "findByLastNameIgnoreCase",
+          "parent_class": "CustomerRepository",
+          "return_type": "List<Customer>",
+          "start_line": 10,
+          "end_line": 10,
+          "parameters": [
+            {
+              "name": "lastName",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/repository/CustomerRepository.java",
+          "name": "findBySegment",
+          "parent_class": "CustomerRepository",
+          "return_type": "List<Customer>",
+          "start_line": 11,
+          "end_line": 11,
+          "parameters": [
+            {
+              "name": "segment",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/repository/CustomerRepository.java",
+          "name": "findByStatus",
+          "parent_class": "CustomerRepository",
+          "return_type": "List<Customer>",
+          "start_line": 12,
+          "end_line": 12,
+          "parameters": [
+            {
+              "name": "status",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/repository/TransactionRepository.java",
+          "name": "findByTxnId",
+          "parent_class": "TransactionRepository",
+          "return_type": "Optional<Transaction>",
+          "start_line": 9,
+          "end_line": 9,
+          "parameters": [
+            {
+              "name": "txnId",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/repository/TransactionRepository.java",
+          "name": "findByAcctNumOrderByPostDtDescTxnIdDesc",
+          "parent_class": "TransactionRepository",
+          "return_type": "List<Transaction>",
+          "start_line": 10,
+          "end_line": 10,
+          "parameters": [
+            {
+              "name": "acctNum",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/repository/TransactionRepository.java",
+          "name": "findByChannel",
+          "parent_class": "TransactionRepository",
+          "return_type": "List<Transaction>",
+          "start_line": 11,
+          "end_line": 11,
+          "parameters": [
+            {
+              "name": "channel",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/repository/TransactionRepository.java",
+          "name": "findByReversalFlag",
+          "parent_class": "TransactionRepository",
+          "return_type": "List<Transaction>",
+          "start_line": 12,
+          "end_line": 12,
+          "parameters": [
+            {
+              "name": "reversalFlag",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/service/BankingService.java",
+          "name": "getCustomer",
+          "parent_class": "BankingService",
+          "return_type": "Customer",
+          "start_line": 28,
+          "end_line": 31,
+          "parameters": [
+            {
+              "name": "cifId",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/service/BankingService.java",
+          "name": "getAllCustomers",
+          "parent_class": "BankingService",
+          "return_type": "List<Customer>",
+          "start_line": 33,
+          "end_line": 35,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/service/BankingService.java",
+          "name": "getAccount",
+          "parent_class": "BankingService",
+          "return_type": "Account",
+          "start_line": 37,
+          "end_line": 40,
+          "parameters": [
+            {
+              "name": "acctNum",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/service/BankingService.java",
+          "name": "getAccountsForCustomer",
+          "parent_class": "BankingService",
+          "return_type": "List<Account>",
+          "start_line": 42,
+          "end_line": 44,
+          "parameters": [
+            {
+              "name": "cifId",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/service/BankingService.java",
+          "name": "getAllAccounts",
+          "parent_class": "BankingService",
+          "return_type": "List<Account>",
+          "start_line": 46,
+          "end_line": 48,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/service/BankingService.java",
+          "name": "getTransactions",
+          "parent_class": "BankingService",
+          "return_type": "List<Transaction>",
+          "start_line": 50,
+          "end_line": 52,
+          "parameters": [
+            {
+              "name": "acctNum",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/service/BankingService.java",
+          "name": "deposit",
+          "parent_class": "BankingService",
+          "return_type": "Transaction",
+          "start_line": 54,
+          "end_line": 70,
+          "parameters": [
+            {
+              "name": "acctNum",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "amount",
+              "type": "BigDecimal",
+              "default_value": null
+            },
+            {
+              "name": "channel",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "desc",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/service/BankingService.java",
+          "name": "withdraw",
+          "parent_class": "BankingService",
+          "return_type": "Transaction",
+          "start_line": 72,
+          "end_line": 92,
+          "parameters": [
+            {
+              "name": "acctNum",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "amount",
+              "type": "BigDecimal",
+              "default_value": null
+            },
+            {
+              "name": "channel",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "desc",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/service/BankingService.java",
+          "name": "transfer",
+          "parent_class": "BankingService",
+          "return_type": "List<Transaction>",
+          "start_line": 94,
+          "end_line": 123,
+          "parameters": [
+            {
+              "name": "fromAcct",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "toAcct",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "amount",
+              "type": "BigDecimal",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/service/BankingService.java",
+          "name": "runMonthlyFees",
+          "parent_class": "BankingService",
+          "return_type": "List<Transaction>",
+          "start_line": 125,
+          "end_line": 142,
+          "parameters": [
+            {
+              "name": "feeAmount",
+              "type": "BigDecimal",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/service/BankingService.java",
+          "name": "validateAccountActive",
+          "parent_class": "BankingService",
+          "return_type": "void",
+          "start_line": 144,
+          "end_line": 147,
+          "parameters": [
+            {
+              "name": "acct",
+              "type": "Account",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/service/BankingService.java",
+          "name": "postTransaction",
+          "parent_class": "BankingService",
+          "return_type": "Transaction",
+          "start_line": 149,
+          "end_line": 168,
+          "parameters": [
+            {
+              "name": "acctNum",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "cifId",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "type",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "dcInd",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "amount",
+              "type": "BigDecimal",
+              "default_value": null
+            },
+            {
+              "name": "runBal",
+              "type": "BigDecimal",
+              "default_value": null
+            },
+            {
+              "name": "channel",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "desc",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "glDr",
+              "type": "String",
+              "default_value": null
+            },
+            {
+              "name": "glCr",
+              "type": "String",
+              "default_value": null
+            }
+          ]
+        },
+        {
+          "file": "bank-modern/src/test/java/com/fnb/bank/ApiTest.java",
+          "name": "listCustomers",
+          "parent_class": "ApiTest",
+          "return_type": "void",
+          "start_line": 20,
+          "end_line": 25,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/test/java/com/fnb/bank/ApiTest.java",
+          "name": "getCustomer",
+          "parent_class": "ApiTest",
+          "return_type": "void",
+          "start_line": 27,
+          "end_line": 33,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/test/java/com/fnb/bank/ApiTest.java",
+          "name": "customerNotFound",
+          "parent_class": "ApiTest",
+          "return_type": "void",
+          "start_line": 35,
+          "end_line": 39,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/test/java/com/fnb/bank/ApiTest.java",
+          "name": "listAccounts",
+          "parent_class": "ApiTest",
+          "return_type": "void",
+          "start_line": 41,
+          "end_line": 46,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/test/java/com/fnb/bank/ApiTest.java",
+          "name": "getAccount",
+          "parent_class": "ApiTest",
+          "return_type": "void",
+          "start_line": 48,
+          "end_line": 54,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/test/java/com/fnb/bank/ApiTest.java",
+          "name": "accountsByCustomer",
+          "parent_class": "ApiTest",
+          "return_type": "void",
+          "start_line": 56,
+          "end_line": 61,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/test/java/com/fnb/bank/ApiTest.java",
+          "name": "accountTransactions",
+          "parent_class": "ApiTest",
+          "return_type": "void",
+          "start_line": 63,
+          "end_line": 68,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/test/java/com/fnb/bank/ApiTest.java",
+          "name": "depositViaApi",
+          "parent_class": "ApiTest",
+          "return_type": "void",
+          "start_line": 70,
+          "end_line": 78,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/test/java/com/fnb/bank/ApiTest.java",
+          "name": "transferViaApi",
+          "parent_class": "ApiTest",
+          "return_type": "void",
+          "start_line": 80,
+          "end_line": 89,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/test/java/com/fnb/bank/ApiTest.java",
+          "name": "closedAccountRejectsViaApi",
+          "parent_class": "ApiTest",
+          "return_type": "void",
+          "start_line": 91,
+          "end_line": 97,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/test/java/com/fnb/bank/BankingServiceTest.java",
+          "name": "seedDataLoaded",
+          "parent_class": "BankingServiceTest",
+          "return_type": "void",
+          "start_line": 20,
+          "end_line": 24,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/test/java/com/fnb/bank/BankingServiceTest.java",
+          "name": "customerLookup",
+          "parent_class": "BankingServiceTest",
+          "return_type": "void",
+          "start_line": 26,
+          "end_line": 34,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/test/java/com/fnb/bank/BankingServiceTest.java",
+          "name": "accountLookup",
+          "parent_class": "BankingServiceTest",
+          "return_type": "void",
+          "start_line": 36,
+          "end_line": 44,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/test/java/com/fnb/bank/BankingServiceTest.java",
+          "name": "accountsByCustomer",
+          "parent_class": "BankingServiceTest",
+          "return_type": "void",
+          "start_line": 46,
+          "end_line": 50,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/test/java/com/fnb/bank/BankingServiceTest.java",
+          "name": "transactionHistory",
+          "parent_class": "BankingServiceTest",
+          "return_type": "void",
+          "start_line": 52,
+          "end_line": 56,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/test/java/com/fnb/bank/BankingServiceTest.java",
+          "name": "deposit",
+          "parent_class": "BankingServiceTest",
+          "return_type": "void",
+          "start_line": 58,
+          "end_line": 68,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/test/java/com/fnb/bank/BankingServiceTest.java",
+          "name": "withdraw",
+          "parent_class": "BankingServiceTest",
+          "return_type": "void",
+          "start_line": 70,
+          "end_line": 79,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/test/java/com/fnb/bank/BankingServiceTest.java",
+          "name": "transfer",
+          "parent_class": "BankingServiceTest",
+          "return_type": "void",
+          "start_line": 81,
+          "end_line": 97,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/test/java/com/fnb/bank/BankingServiceTest.java",
+          "name": "closedAccountRejectsDeposit",
+          "parent_class": "BankingServiceTest",
+          "return_type": "void",
+          "start_line": 99,
+          "end_line": 103,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/test/java/com/fnb/bank/BankingServiceTest.java",
+          "name": "frozenAccountRejectsWithdraw",
+          "parent_class": "BankingServiceTest",
+          "return_type": "void",
+          "start_line": 105,
+          "end_line": 109,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/test/java/com/fnb/bank/BankingServiceTest.java",
+          "name": "insufficientFundsRejectsWithdraw",
+          "parent_class": "BankingServiceTest",
+          "return_type": "void",
+          "start_line": 111,
+          "end_line": 115,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/test/java/com/fnb/bank/BankingServiceTest.java",
+          "name": "monthlyFees",
+          "parent_class": "BankingServiceTest",
+          "return_type": "void",
+          "start_line": 117,
+          "end_line": 126,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/test/java/com/fnb/bank/BankingServiceTest.java",
+          "name": "customerNotFound",
+          "parent_class": "BankingServiceTest",
+          "return_type": "void",
+          "start_line": 128,
+          "end_line": 132,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/test/java/com/fnb/bank/BankingServiceTest.java",
+          "name": "accountNotFound",
+          "parent_class": "BankingServiceTest",
+          "return_type": "void",
+          "start_line": 134,
+          "end_line": 138,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/test/java/com/fnb/bank/BankingServiceTest.java",
+          "name": "commercialCustomer",
+          "parent_class": "BankingServiceTest",
+          "return_type": "void",
+          "start_line": 140,
+          "end_line": 147,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/test/java/com/fnb/bank/BankingServiceTest.java",
+          "name": "cdAccountHasRestriction",
+          "parent_class": "BankingServiceTest",
+          "return_type": "void",
+          "start_line": 149,
+          "end_line": 155,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/test/java/com/fnb/bank/BankingServiceTest.java",
+          "name": "pairedTransferEntries",
+          "parent_class": "BankingServiceTest",
+          "return_type": "void",
+          "start_line": 157,
+          "end_line": 162,
+          "parameters": []
+        },
+        {
+          "file": "bank-modern/src/test/java/com/fnb/bank/BankingServiceTest.java",
+          "name": "reversedTransaction",
+          "parent_class": "BankingServiceTest",
+          "return_type": "void",
+          "start_line": 164,
+          "end_line": 172,
+          "parameters": []
+        }
+      ],
+      "functions": [
+        {
+          "file": "BANKMAIN.cbl",
+          "name": "0000-MAIN",
+          "return_type": null,
+          "start_line": 410,
+          "end_line": 416,
+          "parameters": []
+        },
+        {
+          "file": "BANKMAIN.cbl",
+          "name": "1000-INIT",
+          "return_type": null,
+          "start_line": 417,
+          "end_line": 427,
+          "parameters": []
+        },
+        {
+          "file": "BANKMAIN.cbl",
+          "name": "1100-LOAD-NEXT-IDS",
+          "return_type": null,
+          "start_line": 428,
+          "end_line": 482,
+          "parameters": []
+        },
+        {
+          "file": "BANKMAIN.cbl",
+          "name": "2000-MENU",
+          "return_type": null,
+          "start_line": 483,
+          "end_line": 506,
+          "parameters": []
+        },
+        {
+          "file": "BANKMAIN.cbl",
+          "name": "3000-ACCT-MGMT",
+          "return_type": null,
+          "start_line": 507,
+          "end_line": 530,
+          "parameters": []
+        },
+        {
+          "file": "BANKMAIN.cbl",
+          "name": "3100-OPEN-ACCT",
+          "return_type": null,
+          "start_line": 531,
+          "end_line": 573,
+          "parameters": []
+        },
+        {
+          "file": "BANKMAIN.cbl",
+          "name": "3110-CREATE-CIF",
+          "return_type": null,
+          "start_line": 574,
+          "end_line": 614,
+          "parameters": []
+        },
+        {
+          "file": "BANKMAIN.cbl",
+          "name": "3120-CREATE-ACCT",
+          "return_type": null,
+          "start_line": 615,
+          "end_line": 688,
+          "parameters": []
+        },
+        {
+          "file": "BANKMAIN.cbl",
+          "name": "3130-LOG-OPEN-TXN",
+          "return_type": null,
+          "start_line": 689,
+          "end_line": 726,
+          "parameters": []
+        },
+        {
+          "file": "BANKMAIN.cbl",
+          "name": "3200-CLOSE-ACCT",
+          "return_type": null,
+          "start_line": 727,
+          "end_line": 775,
+          "parameters": []
+        },
+        {
+          "file": "BANKMAIN.cbl",
+          "name": "3300-UPDATE-ACCT",
+          "return_type": null,
+          "start_line": 776,
+          "end_line": 814,
+          "parameters": []
+        },
+        {
+          "file": "BANKMAIN.cbl",
+          "name": "3310-UPDATE-CIF-NAME",
+          "return_type": null,
+          "start_line": 815,
+          "end_line": 848,
+          "parameters": []
+        },
+        {
+          "file": "BANKMAIN.cbl",
+          "name": "3400-LIST-ACCTS",
+          "return_type": null,
+          "start_line": 849,
+          "end_line": 879,
+          "parameters": []
+        },
+        {
+          "file": "BANKMAIN.cbl",
+          "name": "3410-SHOW-ACCT-LINE",
+          "return_type": null,
+          "start_line": 880,
+          "end_line": 893,
+          "parameters": []
+        },
+        {
+          "file": "BANKMAIN.cbl",
+          "name": "3411-LOOKUP-HOLDER-NAME",
+          "return_type": null,
+          "start_line": 894,
+          "end_line": 917,
+          "parameters": []
+        },
+        {
+          "file": "BANKMAIN.cbl",
+          "name": "4000-TXN-PROC",
+          "return_type": null,
+          "start_line": 918,
+          "end_line": 941,
+          "parameters": []
+        },
+        {
+          "file": "BANKMAIN.cbl",
+          "name": "4100-DEPOSIT",
+          "return_type": null,
+          "start_line": 942,
+          "end_line": 1002,
+          "parameters": []
+        },
+        {
+          "file": "BANKMAIN.cbl",
+          "name": "4110-LOG-DEP",
+          "return_type": null,
+          "start_line": 1003,
+          "end_line": 1040,
+          "parameters": []
+        },
+        {
+          "file": "BANKMAIN.cbl",
+          "name": "4200-WITHDRAW",
+          "return_type": null,
+          "start_line": 1041,
+          "end_line": 1112,
+          "parameters": []
+        },
+        {
+          "file": "BANKMAIN.cbl",
+          "name": "4210-LOG-WDR",
+          "return_type": null,
+          "start_line": 1113,
+          "end_line": 1150,
+          "parameters": []
+        },
+        {
+          "file": "BANKMAIN.cbl",
+          "name": "4300-TRANSFER",
+          "return_type": null,
+          "start_line": 1151,
+          "end_line": 1224,
+          "parameters": []
+        },
+        {
+          "file": "BANKMAIN.cbl",
+          "name": "4310-LOG-XFR",
+          "return_type": null,
+          "start_line": 1225,
+          "end_line": 1297,
+          "parameters": []
+        },
+        {
+          "file": "BANKMAIN.cbl",
+          "name": "4400-BATCH-FEES",
+          "return_type": null,
+          "start_line": 1298,
+          "end_line": 1339,
+          "parameters": []
+        },
+        {
+          "file": "BANKMAIN.cbl",
+          "name": "5000-REPORTS",
+          "return_type": null,
+          "start_line": 1340,
+          "end_line": 1361,
+          "parameters": []
+        },
+        {
+          "file": "BANKMAIN.cbl",
+          "name": "5100-ACCT-RPT",
+          "return_type": null,
+          "start_line": 1362,
+          "end_line": 1405,
+          "parameters": []
+        },
+        {
+          "file": "BANKMAIN.cbl",
+          "name": "5110-RPT-HDR",
+          "return_type": null,
+          "start_line": 1406,
+          "end_line": 1426,
+          "parameters": []
+        },
+        {
+          "file": "BANKMAIN.cbl",
+          "name": "5120-RPT-DTL",
+          "return_type": null,
+          "start_line": 1427,
+          "end_line": 1446,
+          "parameters": []
+        },
+        {
+          "file": "BANKMAIN.cbl",
+          "name": "5200-TXN-RPT",
+          "return_type": null,
+          "start_line": 1447,
+          "end_line": 1514,
+          "parameters": []
+        },
+        {
+          "file": "BANKMAIN.cbl",
+          "name": "5210-TXN-DTL",
+          "return_type": null,
+          "start_line": 1515,
+          "end_line": 1537,
+          "parameters": []
+        },
+        {
+          "file": "BANKMAIN.cbl",
+          "name": "5300-DAILY-BAL",
+          "return_type": null,
+          "start_line": 1538,
+          "end_line": 1593,
+          "parameters": []
+        },
+        {
+          "file": "BANKMAIN.cbl",
+          "name": "6000-INQUIRY",
+          "return_type": null,
+          "start_line": 1594,
+          "end_line": 1623,
+          "parameters": []
+        },
+        {
+          "file": "BANKMAIN.cbl",
+          "name": "6100-SHOW-DETAIL",
+          "return_type": null,
+          "start_line": 1624,
+          "end_line": 1678,
+          "parameters": []
+        },
+        {
+          "file": "BANKMAIN.cbl",
+          "name": "6200-SHOW-CIF-DETAIL",
+          "return_type": null,
+          "start_line": 1679,
+          "end_line": 1734,
+          "parameters": []
+        },
+        {
+          "file": "BANKMAIN.cbl",
+          "name": "8000-SWAP-ACCT-FILE",
+          "return_type": null,
+          "start_line": 1735,
+          "end_line": 1750,
+          "parameters": []
+        },
+        {
+          "file": "BANKMAIN.cbl",
+          "name": "8100-SWAP-CUST-FILE",
+          "return_type": null,
+          "start_line": 1751,
+          "end_line": 1766,
+          "parameters": []
+        },
+        {
+          "file": "BANKMAIN.cbl",
+          "name": "9000-TERM",
+          "return_type": null,
+          "start_line": 1767,
+          "end_line": 1775,
+          "parameters": []
+        },
+        {
+          "file": "SEEDDATA.cbl",
+          "name": "0000-MAIN",
+          "return_type": null,
+          "start_line": 135,
+          "end_line": 149,
+          "parameters": []
+        },
+        {
+          "file": "SEEDDATA.cbl",
+          "name": "1000-SEED-CUSTOMERS",
+          "return_type": null,
+          "start_line": 150,
+          "end_line": 431,
+          "parameters": []
+        },
+        {
+          "file": "SEEDDATA.cbl",
+          "name": "2000-SEED-ACCOUNTS",
+          "return_type": null,
+          "start_line": 432,
+          "end_line": 820,
+          "parameters": []
+        },
+        {
+          "file": "SEEDDATA.cbl",
+          "name": "3000-SEED-TXNS",
+          "return_type": null,
+          "start_line": 821,
+          "end_line": 1275,
+          "parameters": []
+        }
+      ],
+      "interfaces": [
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/repository/AccountRepository.java",
+          "name": "AccountRepository",
+          "start_line": 8,
+          "end_line": 13
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/repository/CustomerRepository.java",
+          "name": "CustomerRepository",
+          "start_line": 8,
+          "end_line": 13
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/repository/TransactionRepository.java",
+          "name": "TransactionRepository",
+          "start_line": 8,
+          "end_line": 13
+        }
+      ],
+      "api_endpoints": [
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+          "http_method": "GET",
+          "path": "/api/accounts",
+          "handler_name": "AccountController.list",
+          "framework": "Spring Web",
+          "start_line": 21
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+          "http_method": "GET",
+          "path": "/api/accounts/{acctNum}",
+          "handler_name": "AccountController.get",
+          "framework": "Spring Web",
+          "start_line": 26
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+          "http_method": "GET",
+          "path": "/api/accounts/customer/{cifId}",
+          "handler_name": "AccountController.byCustomer",
+          "framework": "Spring Web",
+          "start_line": 31
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+          "http_method": "GET",
+          "path": "/api/accounts/{acctNum}/transactions",
+          "handler_name": "AccountController.transactions",
+          "framework": "Spring Web",
+          "start_line": 36
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+          "http_method": "POST",
+          "path": "/api/accounts/{acctNum}/deposit",
+          "handler_name": "AccountController.deposit",
+          "framework": "Spring Web",
+          "start_line": 41
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+          "http_method": "POST",
+          "path": "/api/accounts/{acctNum}/withdraw",
+          "handler_name": "AccountController.withdraw",
+          "framework": "Spring Web",
+          "start_line": 49
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+          "http_method": "POST",
+          "path": "/api/accounts/transfer",
+          "handler_name": "AccountController.transfer",
+          "framework": "Spring Web",
+          "start_line": 57
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+          "http_method": "POST",
+          "path": "/api/accounts/batch/monthly-fees",
+          "handler_name": "AccountController.monthlyFees",
+          "framework": "Spring Web",
+          "start_line": 65
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/controller/CustomerController.java",
+          "http_method": "GET",
+          "path": "/api/customers",
+          "handler_name": "CustomerController.list",
+          "framework": "Spring Web",
+          "start_line": 18
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/controller/CustomerController.java",
+          "http_method": "GET",
+          "path": "/api/customers/{cifId}",
+          "handler_name": "CustomerController.get",
+          "framework": "Spring Web",
+          "start_line": 23
+        }
+      ],
+      "database_definitions": [
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Account.java",
+          "name": "acctmstr",
+          "kind": "table",
+          "framework_or_dialect": "JPA/Hibernate",
+          "start_line": 7
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Customer.java",
+          "name": "custmstr",
+          "kind": "table",
+          "framework_or_dialect": "JPA/Hibernate",
+          "start_line": 7
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/entity/Transaction.java",
+          "name": "txnjrnl",
+          "kind": "table",
+          "framework_or_dialect": "JPA/Hibernate",
+          "start_line": 7
+        }
+      ],
+      "entry_points": [
+        {
+          "file": "BANKMAIN.cbl",
+          "name": "BANKMAIN",
+          "kind": "cobol_program",
+          "start_line": 2
+        },
+        {
+          "file": "SEEDDATA.cbl",
+          "name": "SEEDDATA",
+          "kind": "cobol_program",
+          "start_line": 2
+        },
+        {
+          "file": "bank-modern/src/main/java/com/fnb/bank/BankApplication.java",
+          "name": "BankApplication.main",
+          "kind": "main_method",
+          "start_line": 8
+        }
+      ]
+    },
+    "counts": {
+      "total_symbols": 305,
+      "classes": 13,
+      "methods": 236,
+      "functions": 40,
+      "interfaces": 3,
+      "api_endpoints": 10,
+      "database_definitions": 3,
+      "entry_points": 3,
+      "total_classes": 13,
+      "total_methods": 236,
+      "total_functions": 40,
+      "total_interfaces": 3,
+      "total_api_endpoints": 10,
+      "total_database_definitions": 3,
+      "total_entry_points": 3
+    },
+    "summary": {
+      "total_symbols": 305,
+      "classes": 13,
+      "methods": 236,
+      "functions": 40,
+      "interfaces": 3,
+      "api_endpoints": 10,
+      "database_definitions": 3,
+      "entry_points": 3,
+      "total_classes": 13,
+      "total_methods": 236,
+      "total_functions": 40,
+      "total_interfaces": 3,
+      "total_api_endpoints": 10,
+      "total_database_definitions": 3,
+      "total_entry_points": 3
+    }
+  }
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "trace_id": "tr_0001",
+    "source_repo_id": "req-django-to-node",
+    "source_path": "views.py",
+    "component_id": "file:views.py",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Node.js/Express",
+    "target_artifacts": [
+      "src/config/database.js",
+      "src/middleware/auth.js",
+      "src/models/modernizedapprecord.model.js"
+    ],
+    "target_symbols": [
+      "views"
+    ],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_MANY",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "src/config/database.js",
+          "src/middleware/auth.js",
+          "src/models/modernizedapprecord.model.js"
+        ],
+        "matched_symbol": "views"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  }
+]

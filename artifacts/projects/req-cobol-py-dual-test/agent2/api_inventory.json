@@ -1,0 +1,404 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:45:40.946418",
+  "request_id": "req-cobol-py-dual-test",
+  "endpoints": [
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\cobol-bank-demo-main\\bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+      "line_number": 26,
+      "symbol_name": "<endpoint>",
+      "endpoint_type": "SPRING_ENDPOINT",
+      "method": "GET",
+      "path_or_uri": "/api/accounts/{acctNum}",
+      "evidence": "@GetMapping(\"/{acctNum}\")",
+      "confidence": 80,
+      "handler_behavior": {
+        "method_name": "get",
+        "params": [],
+        "path_variables": [
+          {
+            "name": "acctNum",
+            "param": "acctNum",
+            "type": "String",
+            "required": true
+          }
+        ],
+        "return": {
+          "kind": "body",
+          "value": null
+        },
+        "returns": [
+          {
+            "kind": "body",
+            "value": null,
+            "concatenated_id": false
+          }
+        ],
+        "throw": null,
+        "lookup_failure": null,
+        "model_attributes": [],
+        "repositories": [],
+        "repository_calls": [],
+        "controller_model_loaders": [],
+        "binding_params": [],
+        "binding_result": false,
+        "flash_attributes": [],
+        "field_errors": [],
+        "response_kind": "json",
+        "page_size": null,
+        "paginated": false,
+        "redirects": [],
+        "success_redirect": null
+      }
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\cobol-bank-demo-main\\bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+      "line_number": 31,
+      "symbol_name": "<endpoint>",
+      "endpoint_type": "SPRING_ENDPOINT",
+      "method": "GET",
+      "path_or_uri": "/api/accounts/customer/{cifId}",
+      "evidence": "@GetMapping(\"/customer/{cifId}\")",
+      "confidence": 80,
+      "handler_behavior": {
+        "method_name": "byCustomer",
+        "params": [],
+        "path_variables": [
+          {
+            "name": "cifId",
+            "param": "cifId",
+            "type": "String",
+            "required": true
+          }
+        ],
+        "return": {
+          "kind": "body",
+          "value": null
+        },
+        "returns": [
+          {
+            "kind": "body",
+            "value": null,
+            "concatenated_id": false
+          }
+        ],
+        "throw": null,
+        "lookup_failure": null,
+        "model_attributes": [],
+        "repositories": [],
+        "repository_calls": [],
+        "controller_model_loaders": [],
+        "binding_params": [],
+        "binding_result": false,
+        "flash_attributes": [],
+        "field_errors": [],
+        "response_kind": "json",
+        "page_size": null,
+        "paginated": false,
+        "redirects": [],
+        "success_redirect": null
+      }
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\cobol-bank-demo-main\\bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+      "line_number": 36,
+      "symbol_name": "<endpoint>",
+      "endpoint_type": "SPRING_ENDPOINT",
+      "method": "GET",
+      "path_or_uri": "/api/accounts/{acctNum}/transactions",
+      "evidence": "@GetMapping(\"/{acctNum}/transactions\")",
+      "confidence": 80,
+      "handler_behavior": {
+        "method_name": "transactions",
+        "params": [],
+        "path_variables": [
+          {
+            "name": "acctNum",
+            "param": "acctNum",
+            "type": "String",
+            "required": true
+          }
+        ],
+        "return": {
+          "kind": "body",
+          "value": null
+        },
+        "returns": [
+          {
+            "kind": "body",
+            "value": null,
+            "concatenated_id": false
+          }
+        ],
+        "throw": null,
+        "lookup_failure": null,
+        "model_attributes": [],
+        "repositories": [],
+        "repository_calls": [],
+        "controller_model_loaders": [],
+        "binding_params": [],
+        "binding_result": false,
+        "flash_attributes": [],
+        "field_errors": [],
+        "response_kind": "json",
+        "page_size": null,
+        "paginated": false,
+        "redirects": [],
+        "success_redirect": null
+      }
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\cobol-bank-demo-main\\bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+      "line_number": 41,
+      "symbol_name": "<endpoint>",
+      "endpoint_type": "SPRING_ENDPOINT",
+      "method": "POST",
+      "path_or_uri": "/api/accounts/{acctNum}/deposit",
+      "evidence": "@PostMapping(\"/{acctNum}/deposit\")",
+      "confidence": 80,
+      "handler_behavior": {
+        "method_name": "deposit",
+        "params": [],
+        "path_variables": [
+          {
+            "name": "acctNum",
+            "param": "acctNum",
+            "type": "String",
+            "required": true
+          }
+        ],
+        "return": {
+          "kind": "body",
+          "value": null
+        },
+        "returns": [
+          {
+            "kind": "body",
+            "value": null,
+            "concatenated_id": false
+          },
+          {
+            "kind": "body",
+            "value": null,
+            "concatenated_id": false
+          }
+        ],
+        "throw": null,
+        "lookup_failure": null,
+        "model_attributes": [],
+        "repositories": [],
+        "repository_calls": [],
+        "controller_model_loaders": [],
+        "binding_params": [],
+        "binding_result": false,
+        "flash_attributes": [],
+        "field_errors": [],
+        "response_kind": "json",
+        "page_size": null,
+        "paginated": false,
+        "redirects": [],
+        "success_redirect": null
+      }
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\cobol-bank-demo-main\\bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+      "line_number": 49,
+      "symbol_name": "<endpoint>",
+      "endpoint_type": "SPRING_ENDPOINT",
+      "method": "POST",
+      "path_or_uri": "/api/accounts/{acctNum}/withdraw",
+      "evidence": "@PostMapping(\"/{acctNum}/withdraw\")",
+      "confidence": 80,
+      "handler_behavior": {
+        "method_name": "withdraw",
+        "params": [],
+        "path_variables": [
+          {
+            "name": "acctNum",
+            "param": "acctNum",
+            "type": "String",
+            "required": true
+          }
+        ],
+        "return": {
+          "kind": "body",
+          "value": null
+        },
+        "returns": [
+          {
+            "kind": "body",
+            "value": null,
+            "concatenated_id": false
+          },
+          {
+            "kind": "body",
+            "value": null,
+            "concatenated_id": false
+          }
+        ],
+        "throw": null,
+        "lookup_failure": null,
+        "model_attributes": [],
+        "repositories": [],
+        "repository_calls": [],
+        "controller_model_loaders": [],
+        "binding_params": [],
+        "binding_result": false,
+        "flash_attributes": [],
+        "field_errors": [],
+        "response_kind": "json",
+        "page_size": null,
+        "paginated": false,
+        "redirects": [],
+        "success_redirect": null
+      }
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\cobol-bank-demo-main\\bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+      "line_number": 57,
+      "symbol_name": "<endpoint>",
+      "endpoint_type": "SPRING_ENDPOINT",
+      "method": "POST",
+      "path_or_uri": "/api/accounts/transfer",
+      "evidence": "@PostMapping(\"/transfer\")",
+      "confidence": 80,
+      "handler_behavior": {
+        "method_name": "transfer",
+        "params": [],
+        "path_variables": [],
+        "return": {
+          "kind": "body",
+          "value": null
+        },
+        "returns": [
+          {
+            "kind": "body",
+            "value": null,
+            "concatenated_id": false
+          },
+          {
+            "kind": "body",
+            "value": null,
+            "concatenated_id": false
+          }
+        ],
+        "throw": null,
+        "lookup_failure": null,
+        "model_attributes": [],
+        "repositories": [],
+        "repository_calls": [],
+        "controller_model_loaders": [],
+        "binding_params": [],
+        "binding_result": false,
+        "flash_attributes": [],
+        "field_errors": [],
+        "response_kind": "json",
+        "page_size": null,
+        "paginated": false,
+        "redirects": [],
+        "success_redirect": null
+      }
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\cobol-bank-demo-main\\bank-modern/src/main/java/com/fnb/bank/controller/AccountController.java",
+      "line_number": 65,
+      "symbol_name": "<endpoint>",
+      "endpoint_type": "SPRING_ENDPOINT",
+      "method": "POST",
+      "path_or_uri": "/api/accounts/batch/monthly-fees",
+      "evidence": "@PostMapping(\"/batch/monthly-fees\")",
+      "confidence": 80,
+      "handler_behavior": {
+        "method_name": "monthlyFees",
+        "params": [],
+        "path_variables": [],
+        "return": {
+          "kind": "body",
+          "value": null
+        },
+        "returns": [
+          {
+            "kind": "body",
+            "value": null,
+            "concatenated_id": false
+          },
+          {
+            "kind": "body",
+            "value": null,
+            "concatenated_id": false
+          }
+        ],
+        "throw": null,
+        "lookup_failure": null,
+        "model_attributes": [],
+        "repositories": [],
+        "repository_calls": [],
+        "controller_model_loaders": [],
+        "binding_params": [],
+        "binding_result": false,
+        "flash_attributes": [],
+        "field_errors": [],
+        "response_kind": "json",
+        "page_size": null,
+        "paginated": false,
+        "redirects": [],
+        "success_redirect": null
+      }
+    },
+    {
+      "file_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\tests\\cobol-bank-demo-main\\bank-modern/src/main/java/com/fnb/bank/controller/CustomerController.java",
+      "line_number": 23,
+      "symbol_name": "<endpoint>",
+      "endpoint_type": "SPRING_ENDPOINT",
+      "method": "GET",
+      "path_or_uri": "/api/customers/{cifId}",
+      "evidence": "@GetMapping(\"/{cifId}\")",
+      "confidence": 80,
+      "handler_behavior": {
+        "method_name": "get",
+        "params": [],
+        "path_variables": [
+          {
+            "name": "cifId",
+            "param": "cifId",
+            "type": "String",
+            "required": true
+          }
+        ],
+        "return": {
+          "kind": "body",
+          "value": null
+        },
+        "returns": [
+          {
+            "kind": "body",
+            "value": null,
+            "concatenated_id": false
+          }
+        ],
+        "throw": null,
+        "lookup_failure": null,
+        "model_attributes": [],
+        "repositories": [],
+        "repository_calls": [],
+        "controller_model_loaders": [],
+        "binding_params": [],
+        "binding_result": false,
+        "flash_attributes": [],
+        "field_errors": [],
+        "response_kind": "json",
+        "page_size": null,
+        "paginated": false,
+        "redirects": [],
+        "success_redirect": null
+      }
+    }
+  ],
+  "statistics": {
+    "total_endpoints": 8,
+    "endpoint_types": {
+      "SPRING_ENDPOINT": 8
+    },
+    "external_integrations": 0
+  }
+}

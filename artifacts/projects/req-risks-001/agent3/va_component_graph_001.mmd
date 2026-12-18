@@ -1,0 +1,12 @@
+graph TB
+  comp_ActionServlet["ActionServlet [CONTROLLER]"]
+  comp_UserAction["UserAction [ACTION]"]
+  comp_UserService["UserService [SERVICE]"]
+  comp_UserDAO["UserDAO [DAO]"]
+  comp_UserActionPath["UserActionPath [CONTROLLER]"]
+
+  comp_ActionServlet -->|DISPATCHES_TO| comp_UserAction
+  comp_UserAction -->|CALLS| comp_UserService
+  comp_UserService -->|CALLS| comp_UserDAO
+  comp_ActionServlet -->|dispatches to| comp_UserActionPath
+  comp_UserActionPath -->|invokes| comp_UserService

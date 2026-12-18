@@ -1,0 +1,258 @@
+{
+  "request_id": "REQ-A1-A2-HANDOFF",
+  "files": [
+    {
+      "path": "Dockerfile",
+      "type": "DEPLOYMENT",
+      "language": "dockerfile",
+      "size": 34,
+      "hash": "f5826eab70f902937f0810feb621d00769c2b0eac0928efc4b0ec8becc54dd51",
+      "lines_total": 2,
+      "lines_blank": 0,
+      "lines_comment": 0,
+      "lines_code": 2,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 98,
+      "tree_sitter_status": "SKIPPED_NON_SOURCE",
+      "llm_status": "SKIPPED_NON_SOURCE",
+      "purpose": "DEPLOYMENT file: Dockerfile.",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Non-source or configuration file excluded from AST code parsing"
+      ]
+    },
+    {
+      "path": "LICENSE",
+      "type": "UNKNOWN",
+      "language": null,
+      "size": 13,
+      "hash": "01cde58605ce2c107f284bc970bc6a13c5e8fe0069c89ad55514bf82b39d53c0",
+      "lines_total": 1,
+      "lines_blank": 0,
+      "lines_comment": 0,
+      "lines_code": 1,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 30,
+      "tree_sitter_status": "SKIPPED_NON_SOURCE",
+      "llm_status": "SKIPPED_NON_SOURCE",
+      "purpose": "UNKNOWN file: LICENSE.",
+      "business_logic": [],
+      "classes_count": 0,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 0,
+      "classes": [],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": [
+        "Non-source or configuration file excluded from AST code parsing"
+      ]
+    },
+    {
+      "path": "src/controllers/user_controller.py",
+      "type": "SOURCE_CODE",
+      "language": "python",
+      "size": 246,
+      "hash": "5994f4003146acdc3c658965a5090874307faabbbde14400837fe6ad2337650c",
+      "lines_total": 13,
+      "lines_blank": 3,
+      "lines_comment": 0,
+      "lines_code": 10,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "PARSED",
+      "llm_status": "LLM_UNAVAILABLE",
+      "purpose": "python file. Defines class/type structure: UserController; implements 2 function/method declaration(s); acts as application entry point (__main__).",
+      "business_logic": [],
+      "classes_count": 1,
+      "methods_count": 1,
+      "functions_count": 1,
+      "symbols_count": 3,
+      "classes": [
+        {
+          "name": "UserController",
+          "kind": "class",
+          "start_line": 4,
+          "end_line": 6,
+          "start_col": 0,
+          "end_col": 28,
+          "superclasses": [],
+          "interfaces": [],
+          "annotations": [],
+          "fields": [],
+          "methods": [],
+          "docstring": null
+        }
+      ],
+      "functions": [
+        {
+          "name": "main",
+          "kind": "function",
+          "start_line": 8,
+          "end_line": 10,
+          "start_col": 0,
+          "end_col": 25,
+          "parent_class": null,
+          "parameters": [],
+          "return_type": null,
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "UserController",
+            "print",
+            "uc.get_user"
+          ],
+          "docstring": null,
+          "complexity_lines": 3
+        }
+      ],
+      "methods": [
+        {
+          "name": "get_user",
+          "kind": "method",
+          "start_line": 5,
+          "end_line": 6,
+          "start_col": 4,
+          "end_col": 28,
+          "parent_class": "UserController",
+          "parameters": [
+            {
+              "name": "user_id",
+              "type": "int",
+              "default_value": null
+            }
+          ],
+          "return_type": null,
+          "annotations": [],
+          "is_async": false,
+          "is_static": false,
+          "is_constructor": false,
+          "calls": [
+            "User"
+          ],
+          "docstring": null,
+          "complexity_lines": 2
+        }
+      ],
+      "imports": [
+        {
+          "module": "os",
+          "imported_symbols": [],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 1,
+          "end_line": 1
+        },
+        {
+          "module": "models.user",
+          "imported_symbols": [
+            "User"
+          ],
+          "alias": null,
+          "is_wildcard": false,
+          "start_line": 2,
+          "end_line": 2
+        }
+      ],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [
+        {
+          "name": "__main__",
+          "kind": "script_guard",
+          "start_line": 12,
+          "end_line": 13
+        }
+      ],
+      "connections": [
+        "Imports os",
+        "Imports models.user"
+      ],
+      "syntax_errors": [],
+      "limitations": []
+    },
+    {
+      "path": "src/models/user.py",
+      "type": "SOURCE_CODE",
+      "language": "python",
+      "size": 84,
+      "hash": "187043c4ff248d78382e17e86d379291d4d4477d6ae87ec5079e5323c1ecf487",
+      "lines_total": 3,
+      "lines_blank": 0,
+      "lines_comment": 0,
+      "lines_code": 3,
+      "scan_status": "SCANNED",
+      "exclusion_reason": null,
+      "generated": false,
+      "binary": false,
+      "line_count_sampled": false,
+      "classification_confidence": 95,
+      "tree_sitter_status": "PARSED",
+      "llm_status": "LLM_UNAVAILABLE",
+      "purpose": "python file. Defines class/type structure: User.",
+      "business_logic": [],
+      "classes_count": 1,
+      "methods_count": 0,
+      "functions_count": 0,
+      "symbols_count": 2,
+      "classes": [
+        {
+          "name": "User",
+          "kind": "class",
+          "start_line": 1,
+          "end_line": 3,
+          "start_col": 0,
+          "end_col": 30,
+          "superclasses": [],
+          "interfaces": [],
+          "annotations": [],
+          "fields": [],
+          "methods": [],
+          "docstring": null
+        }
+      ],
+      "functions": [],
+      "methods": [],
+      "imports": [],
+      "api_endpoints": [],
+      "database_definitions": [],
+      "entry_points": [],
+      "connections": [],
+      "syntax_errors": [],
+      "limitations": []
+    }
+  ]
+}

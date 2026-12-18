@@ -1,0 +1,27 @@
+{
+  "title": "Behavioral Difference and Verification Matrix",
+  "domain": "BANKING",
+  "summary": "7 contracts verified, 0 failures, runtime equivalence UNVERIFIED.",
+  "static_alignment": "PASSED",
+  "runtime_status": "UNVERIFIED",
+  "passed_rules": [
+    "check_no_scaffold_placeholders",
+    "check_api_coverage",
+    "check_business_rules",
+    "check_entity_account",
+    "check_entity_customer",
+    "check_entity_transaction",
+    "static_contract_alignment_gate",
+    "runtime_behavioral_equivalence_gate"
+  ],
+  "failed_rules": [],
+  "verified_scenarios": [
+    {
+      "scenario": "General Modernization",
+      "expected": "Legacy application analyzed by Agent 2",
+      "actual": "Generated modern application preserving business logic",
+      "status": "MATCH"
+    }
+  ],
+  "equivalence_status": "STATICALLY_ALIGNED"
+}

@@ -1,0 +1,189 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:52:24.787937",
+  "request_id": "test-req-dedup",
+  "nodes": [
+    {
+      "id": "checkLogin",
+      "type": "function",
+      "file": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_deduplication_between_det0\\synthetic_legacy_repo\\src_java\\LoginAction.java"
+    },
+    {
+      "id": "pass.equals",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "out.println",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "conn.createStatement",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "stmt.executeQuery",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "find_user",
+      "type": "function",
+      "file": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_deduplication_between_det0\\synthetic_legacy_repo\\src_py\\auth_service.py"
+    },
+    {
+      "id": "connect",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "fetchall",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "run_backup",
+      "type": "function",
+      "file": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_deduplication_between_det0\\synthetic_legacy_repo\\src_py\\auth_service.py"
+    },
+    {
+      "id": "system",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "authenticate",
+      "type": "function",
+      "file": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_deduplication_between_det0\\synthetic_legacy_repo\\src_py\\auth_service.py"
+    },
+    {
+      "id": "print",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "execute",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "do_work",
+      "type": "function",
+      "file": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_deduplication_between_det0\\synthetic_legacy_repo\\src_py\\module_a.py"
+    },
+    {
+      "id": "process",
+      "type": "function",
+      "file": null
+    },
+    {
+      "id": "ServiceB",
+      "type": "function",
+      "file": null
+    }
+  ],
+  "edges": [
+    {
+      "caller": "checkLogin",
+      "caller_file": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_deduplication_between_det0\\synthetic_legacy_repo\\src_java\\LoginAction.java",
+      "callee": "pass.equals",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 9,
+      "evidence": "Line 9: call to pass.equals()"
+    },
+    {
+      "caller": "checkLogin",
+      "caller_file": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_deduplication_between_det0\\synthetic_legacy_repo\\src_java\\LoginAction.java",
+      "callee": "out.println",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 10,
+      "evidence": "Line 10: call to out.println()"
+    },
+    {
+      "caller": "checkLogin",
+      "caller_file": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_deduplication_between_det0\\synthetic_legacy_repo\\src_java\\LoginAction.java",
+      "callee": "conn.createStatement",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 13,
+      "evidence": "Line 13: call to conn.createStatement()"
+    },
+    {
+      "caller": "checkLogin",
+      "caller_file": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_deduplication_between_det0\\synthetic_legacy_repo\\src_java\\LoginAction.java",
+      "callee": "stmt.executeQuery",
+      "callee_file": null,
+      "call_type": "method",
+      "line_number": 14,
+      "evidence": "Line 14: call to stmt.executeQuery()"
+    },
+    {
+      "caller": "find_user",
+      "caller_file": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_deduplication_between_det0\\synthetic_legacy_repo\\src_py\\auth_service.py",
+      "callee": "connect",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 12,
+      "evidence": "Line 12: call to connect"
+    },
+    {
+      "caller": "find_user",
+      "caller_file": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_deduplication_between_det0\\synthetic_legacy_repo\\src_py\\auth_service.py",
+      "callee": "fetchall",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 14,
+      "evidence": "Line 14: call to fetchall"
+    },
+    {
+      "caller": "run_backup",
+      "caller_file": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_deduplication_between_det0\\synthetic_legacy_repo\\src_py\\auth_service.py",
+      "callee": "system",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 17,
+      "evidence": "Line 17: call to system"
+    },
+    {
+      "caller": "authenticate",
+      "caller_file": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_deduplication_between_det0\\synthetic_legacy_repo\\src_py\\auth_service.py",
+      "callee": "print",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 7,
+      "evidence": "Line 7: call to print"
+    },
+    {
+      "caller": "find_user",
+      "caller_file": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_deduplication_between_det0\\synthetic_legacy_repo\\src_py\\auth_service.py",
+      "callee": "execute",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 14,
+      "evidence": "Line 14: call to execute"
+    },
+    {
+      "caller": "do_work",
+      "caller_file": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_deduplication_between_det0\\synthetic_legacy_repo\\src_py\\module_a.py",
+      "callee": "process",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 4,
+      "evidence": "Line 4: call to process"
+    },
+    {
+      "caller": "do_work",
+      "caller_file": "C:\\Users\\admin\\AppData\\Local\\Temp\\pytest-of-admin\\pytest-15\\test_deduplication_between_det0\\synthetic_legacy_repo\\src_py\\module_a.py",
+      "callee": "ServiceB",
+      "callee_file": null,
+      "call_type": "direct",
+      "line_number": 4,
+      "evidence": "Line 4: call to ServiceB"
+    }
+  ],
+  "entry_points": []
+}

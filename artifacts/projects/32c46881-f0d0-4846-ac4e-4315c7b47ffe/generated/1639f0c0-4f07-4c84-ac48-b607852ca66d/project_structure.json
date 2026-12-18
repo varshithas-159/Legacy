@@ -1,0 +1,43 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:41:56.533153+00:00",
+  "request_id": "32c46881-f0d0-4846-ac4e-4315c7b47ffe",
+  "project_name": "1639f0c0-4f07-4c84-ac48-b607852ca66d",
+  "target_stack": {
+    "version": "1.0",
+    "scope": "full_stack",
+    "frontend": "React 18 / TypeScript",
+    "backend": "Django 5.0 / Python 3.11",
+    "database": "PostgreSQL",
+    "database_strategy": "migrate",
+    "deployment": "docker",
+    "cloud": "docker",
+    "architecture": "Integrated Full-Stack (SPA + REST Services)",
+    "other": {}
+  },
+  "directory_structure": {
+    "root": [
+      "requirements.txt",
+      "README.md",
+      ".env.example",
+      ".gitignore"
+    ],
+    "app": [
+      "main.py",
+      "config.py",
+      "api/",
+      "services/",
+      "models/",
+      "repositories/"
+    ],
+    "tests": [
+      "test_api.py",
+      "test_services.py",
+      "conftest.py"
+    ],
+    "database": [
+      "schema.sql"
+    ]
+  },
+  "components": []
+}

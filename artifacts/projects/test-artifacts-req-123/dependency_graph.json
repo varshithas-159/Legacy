@@ -1,0 +1,45 @@
+{
+  "request_id": "test-artifacts-req-123",
+  "dependency_graph": {
+    "nodes": [
+      {
+        "id": "Dockerfile",
+        "type": "file",
+        "language": "dockerfile",
+        "symbols_count": 0
+      },
+      {
+        "id": "LICENSE",
+        "type": "file",
+        "language": null,
+        "symbols_count": 0
+      },
+      {
+        "id": "src/controllers/user_controller.py",
+        "type": "file",
+        "language": "python",
+        "symbols_count": 3
+      },
+      {
+        "id": "src/models/user.py",
+        "type": "file",
+        "language": "python",
+        "symbols_count": 2
+      }
+    ],
+    "edges": [
+      {
+        "source": "src/controllers/user_controller.py",
+        "target": "src/models/user.py",
+        "type": "imports",
+        "start_line": 2
+      }
+    ],
+    "external_dependencies": [
+      {
+        "name": "python",
+        "version": "3.11"
+      }
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "programming_languages": [
+    {
+      "name": "Python",
+      "file_count": 4,
+      "loc": 8,
+      "loc_percentage": 100.0,
+      "file_percentage": 100.0,
+      "denominator_loc": 8,
+      "denominator_files": 4,
+      "locations": [
+        "main.py",
+        "requirements.txt",
+        "setup.py",
+        "utils.py"
+      ]
+    }
+  ],
+  "markup_config_languages": [],
+  "styling_languages": [],
+  "data_formats": [],
+  "script_and_query_languages": [],
+  "unclassified_formats": [],
+  "file_inventory": {
+    "python": 4
+  },
+  "languages": [
+    {
+      "name": "Python",
+      "category": "programming",
+      "category_label": "Programming Language",
+      "version": null,
+      "locations": [
+        "main.py",
+        "requirements.txt",
+        "setup.py",
+        "utils.py"
+      ],
+      "evidence": [
+        {
+          "type": "SOURCE_CODE_STRUCTURE",
+          "location": "main.py",
+          "confidence_contribution": 0.85
+        }
+      ],
+      "file_count": 4,
+      "loc": 8,
+      "loc_percentage": 100.0,
+      "file_percentage": 100.0,
+      "denominator_loc": 8,
+      "denominator_files": 4,
+      "confidence": 85,
+      "confidence_score": 0.85
+    }
+  ],
+  "frameworks": [
+    {
+      "name": "Flask",
+      "version": null,
+      "locations": [
+        "requirements.txt"
+      ],
+      "evidence": [
+        {
+          "type": "DEPENDENCY_MANIFEST",
+          "location": "requirements.txt",
+          "confidence_contribution": 0.95
+        }
+      ],
+      "confidence": 95,
+      "confidence_score": 0.95
+    }
+  ],
+  "runtimes": [],
+  "build_systems": [
+    {
+      "name": "pip",
+      "version": null,
+      "manifest_files": [
+        "requirements.txt"
+      ],
+      "evidence": [
+        {
+          "type": "MANIFEST",
+          "location": "requirements.txt",
+          "confidence_contribution": 0.95
+        }
+      ],
+      "confidence": 95,
+      "confidence_score": 0.95
+    }
+  ],
+  "package_managers": [],
+  "databases": [],
+  "deployment_technologies": [],
+  "infrastructure_technologies": [],
+  "external_integrations": []
+}

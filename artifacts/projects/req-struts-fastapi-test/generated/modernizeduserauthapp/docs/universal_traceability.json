@@ -1,0 +1,393 @@
+[
+  {
+    "trace_id": "tr_0001",
+    "source_repo_id": "req-struts-fastapi-test",
+    "source_path": "RegisterAction.java",
+    "component_id": "file:RegisterAction.java",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/config.py",
+      "app/database.py",
+      "app/models.py"
+    ],
+    "target_symbols": [
+      "RegisterAction"
+    ],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_MANY",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/config.py",
+          "app/database.py",
+          "app/models.py"
+        ],
+        "matched_symbol": "RegisterAction"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0002",
+    "source_repo_id": "req-struts-fastapi-test",
+    "source_path": "RegistrationBean.java",
+    "component_id": "file:RegistrationBean.java",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/config.py",
+      "app/database.py",
+      "app/models.py"
+    ],
+    "target_symbols": [
+      "RegistrationBean"
+    ],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_MANY",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/config.py",
+          "app/database.py",
+          "app/models.py"
+        ],
+        "matched_symbol": "RegistrationBean"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0003",
+    "source_repo_id": "req-struts-fastapi-test",
+    "source_path": "SecureAction.java",
+    "component_id": "file:SecureAction.java",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/config.py",
+      "app/database.py",
+      "app/models.py"
+    ],
+    "target_symbols": [
+      "SecureAction"
+    ],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_MANY",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/config.py",
+          "app/database.py",
+          "app/models.py"
+        ],
+        "matched_symbol": "SecureAction"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0004",
+    "source_repo_id": "req-struts-fastapi-test",
+    "source_path": "WebRoot/WEB-INF/struts-config.xml",
+    "component_id": "file:WebRoot/WEB-INF/struts-config.xml",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/config.py",
+      "app/main.py",
+      "main.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "REPLACED_BY_FRAMEWORK",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/config.py",
+          "app/main.py",
+          "main.py"
+        ],
+        "reason": "Legacy application server and deployment configuration replaced by target modern framework settings and container configurations"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0005",
+    "source_repo_id": "req-struts-fastapi-test",
+    "source_path": "src/com/example/RegisterAction.java",
+    "component_id": "file:src/com/example/RegisterAction.java",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/config.py",
+      "app/database.py",
+      "app/models.py"
+    ],
+    "target_symbols": [
+      "RegisterAction"
+    ],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_MANY",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/config.py",
+          "app/database.py",
+          "app/models.py"
+        ],
+        "matched_symbol": "RegisterAction"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0006",
+    "source_repo_id": "req-struts-fastapi-test",
+    "source_path": "src/com/example/RegistrationBean.java",
+    "component_id": "file:src/com/example/RegistrationBean.java",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/config.py",
+      "app/database.py",
+      "app/models.py"
+    ],
+    "target_symbols": [
+      "RegistrationBean"
+    ],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_MANY",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/config.py",
+          "app/database.py",
+          "app/models.py"
+        ],
+        "matched_symbol": "RegistrationBean"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0007",
+    "source_repo_id": "req-struts-fastapi-test",
+    "source_path": "src/com/example/SecureAction.java",
+    "component_id": "file:src/com/example/SecureAction.java",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/config.py",
+      "app/database.py",
+      "app/models.py"
+    ],
+    "target_symbols": [
+      "SecureAction"
+    ],
+    "target_routes": [],
+    "mapping_type": "ONE_TO_MANY",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/config.py",
+          "app/database.py",
+          "app/models.py"
+        ],
+        "matched_symbol": "SecureAction"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0008",
+    "source_repo_id": "req-struts-fastapi-test",
+    "source_path": "struts-config.xml",
+    "component_id": "file:struts-config.xml",
+    "component_type": "FILE",
+    "original_responsibility": "Source repository file",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/config.py",
+      "app/main.py",
+      "main.py"
+    ],
+    "target_symbols": [],
+    "target_routes": [],
+    "mapping_type": "REPLACED_BY_FRAMEWORK",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/config.py",
+          "app/main.py",
+          "main.py"
+        ],
+        "reason": "Legacy application server and deployment configuration replaced by target modern framework settings and container configurations"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0009",
+    "source_repo_id": "req-struts-fastapi-test",
+    "source_path": "/register",
+    "component_id": "endpoint:POST:/register",
+    "component_type": "ENDPOINT",
+    "original_responsibility": "Struts RegisterAction",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/services.py",
+      "app/routers/actions.py",
+      "tests/test_api.py",
+      "tests/test_services.py",
+      "validation_report.json",
+      "behavior_diff.json",
+      "source_to_target_mapping.json",
+      "traceability.json"
+    ],
+    "target_symbols": [],
+    "target_routes": [
+      "POST /register"
+    ],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/services.py",
+          "app/routers/actions.py",
+          "tests/test_api.py",
+          "tests/test_services.py",
+          "validation_report.json",
+          "behavior_diff.json",
+          "source_to_target_mapping.json",
+          "traceability.json"
+        ],
+        "matched_pattern": "/register"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0010",
+    "source_repo_id": "req-struts-fastapi-test",
+    "source_path": "/login",
+    "component_id": "endpoint:POST:/login",
+    "component_type": "ENDPOINT",
+    "original_responsibility": "JAAS Login",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/models.py",
+      "app/schemas.py",
+      "app/services.py",
+      "app/routers/actions.py",
+      "tests/test_api.py",
+      "tests/test_services.py",
+      "database/schema.sql",
+      "validation_report.json",
+      "behavior_diff.json",
+      "source_to_target_mapping.json",
+      "traceability.json"
+    ],
+    "target_symbols": [],
+    "target_routes": [
+      "POST /login"
+    ],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/models.py",
+          "app/schemas.py",
+          "app/services.py",
+          "app/routers/actions.py",
+          "tests/test_api.py",
+          "tests/test_services.py",
+          "database/schema.sql",
+          "validation_report.json",
+          "behavior_diff.json",
+          "source_to_target_mapping.json",
+          "traceability.json"
+        ],
+        "matched_pattern": "/login"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  },
+  {
+    "trace_id": "tr_0011",
+    "source_repo_id": "req-struts-fastapi-test",
+    "source_path": "/secure",
+    "component_id": "endpoint:GET:/secure",
+    "component_type": "ENDPOINT",
+    "original_responsibility": "Struts SecureAction",
+    "target_technology": "Python/FastAPI",
+    "target_artifacts": [
+      "app/services.py",
+      "app/routers/actions.py",
+      "tests/test_api.py",
+      "validation_report.json",
+      "behavior_diff.json",
+      "traceability.json"
+    ],
+    "target_symbols": [],
+    "target_routes": [
+      "GET /secure"
+    ],
+    "mapping_type": "ONE_TO_ONE",
+    "migration_status": "GENERATED",
+    "validation_status": "UNVERIFIED",
+    "evidence": [
+      {
+        "target_files": [
+          "app/services.py",
+          "app/routers/actions.py",
+          "tests/test_api.py",
+          "validation_report.json",
+          "behavior_diff.json",
+          "traceability.json"
+        ],
+        "matched_pattern": "/secure"
+      }
+    ],
+    "unresolved_reason": null,
+    "recommended_remediation": null
+  }
+]

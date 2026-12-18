@@ -1,0 +1,35 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:47:19.073387+00:00",
+  "request_id": "test-universal-spring-boot",
+  "project_name": "cobolbankapp",
+  "target_stack": {
+    "backend": "Spring Boot",
+    "framework": "Spring Boot"
+  },
+  "directory_structure": {
+    "root": [
+      "pom.xml",
+      "README.md",
+      ".env.example",
+      ".gitignore"
+    ],
+    "src/main/java": [
+      "LegacyModernizationApplication.java",
+      "controller/",
+      "service/",
+      "entity/",
+      "repository/"
+    ],
+    "src/main/resources": [
+      "application.properties"
+    ],
+    "src/test/java": [
+      "LegacyModernizationApplicationTest.java"
+    ],
+    "database": [
+      "schema.sql"
+    ]
+  },
+  "components": []
+}

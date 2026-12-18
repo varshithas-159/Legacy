@@ -1,0 +1,984 @@
+[
+  {
+    "item_id": "file:LICENSE.txt",
+    "component_type": "FILE",
+    "source_path": "LICENSE.txt",
+    "name": "LICENSE.txt",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": false,
+    "is_auxiliary": true,
+    "auxiliary_disposition": "Legal and project notice; not application source code",
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:README.md",
+    "component_type": "FILE",
+    "source_path": "README.md",
+    "name": "README.md",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": false,
+    "is_auxiliary": true,
+    "auxiliary_disposition": "Source documentation or console banner; modernized project provides updated documentation and instructions",
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:messages/messages.properties",
+    "component_type": "FILE",
+    "source_path": "messages/messages.properties",
+    "name": "messages.properties",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java",
+    "component_type": "FILE",
+    "source_path": "src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java",
+    "name": "BaseEntity.java",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java",
+    "component_type": "FILE",
+    "source_path": "src/main/java/org/springframework/samples/petclinic/model/NamedEntity.java",
+    "name": "NamedEntity.java",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:src/main/java/org/springframework/samples/petclinic/model/Person.java",
+    "component_type": "FILE",
+    "source_path": "src/main/java/org/springframework/samples/petclinic/model/Person.java",
+    "name": "Person.java",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+    "component_type": "FILE",
+    "source_path": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+    "name": "Owner.java",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+    "component_type": "FILE",
+    "source_path": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+    "name": "OwnerController.java",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+    "component_type": "FILE",
+    "source_path": "src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+    "name": "Pet.java",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+    "component_type": "FILE",
+    "source_path": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+    "name": "PetController.java",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:src/main/java/org/springframework/samples/petclinic/owner/PetType.java",
+    "component_type": "FILE",
+    "source_path": "src/main/java/org/springframework/samples/petclinic/owner/PetType.java",
+    "name": "PetType.java",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:src/main/java/org/springframework/samples/petclinic/owner/Visit.java",
+    "component_type": "FILE",
+    "source_path": "src/main/java/org/springframework/samples/petclinic/owner/Visit.java",
+    "name": "Visit.java",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+    "component_type": "FILE",
+    "source_path": "src/main/java/org/springframework/samples/petclinic/owner/VisitController.java",
+    "name": "VisitController.java",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:src/main/java/org/springframework/samples/petclinic/system/CrashController.java",
+    "component_type": "FILE",
+    "source_path": "src/main/java/org/springframework/samples/petclinic/system/CrashController.java",
+    "name": "CrashController.java",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:src/main/java/org/springframework/samples/petclinic/system/WelcomeController.java",
+    "component_type": "FILE",
+    "source_path": "src/main/java/org/springframework/samples/petclinic/system/WelcomeController.java",
+    "name": "WelcomeController.java",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:src/main/java/org/springframework/samples/petclinic/vet/Specialty.java",
+    "component_type": "FILE",
+    "source_path": "src/main/java/org/springframework/samples/petclinic/vet/Specialty.java",
+    "name": "Specialty.java",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+    "component_type": "FILE",
+    "source_path": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+    "name": "Vet.java",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+    "component_type": "FILE",
+    "source_path": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+    "name": "VetController.java",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:templates/fragments/inputField.html",
+    "component_type": "FILE",
+    "source_path": "templates/fragments/inputField.html",
+    "name": "inputField.html",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:templates/fragments/layout.html",
+    "component_type": "FILE",
+    "source_path": "templates/fragments/layout.html",
+    "name": "layout.html",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:templates/fragments/selectField.html",
+    "component_type": "FILE",
+    "source_path": "templates/fragments/selectField.html",
+    "name": "selectField.html",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:templates/owners/createOrUpdateOwnerForm.html",
+    "component_type": "FILE",
+    "source_path": "templates/owners/createOrUpdateOwnerForm.html",
+    "name": "createOrUpdateOwnerForm.html",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:templates/owners/findOwners.html",
+    "component_type": "FILE",
+    "source_path": "templates/owners/findOwners.html",
+    "name": "findOwners.html",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:templates/owners/ownerDetails.html",
+    "component_type": "FILE",
+    "source_path": "templates/owners/ownerDetails.html",
+    "name": "ownerDetails.html",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:templates/owners/ownersList.html",
+    "component_type": "FILE",
+    "source_path": "templates/owners/ownersList.html",
+    "name": "ownersList.html",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:templates/vets/vetList.html",
+    "component_type": "FILE",
+    "source_path": "templates/vets/vetList.html",
+    "name": "vetList.html",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "file:templates/welcome.html",
+    "component_type": "FILE",
+    "source_path": "templates/welcome.html",
+    "name": "welcome.html",
+    "responsibility": "Source repository file",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {}
+  },
+  {
+    "item_id": "endpoint:GET:/owners/new",
+    "component_type": "ENDPOINT",
+    "source_path": "/owners/new",
+    "name": "GET /owners/new",
+    "responsibility": "API Route: GET /owners/new",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "method": "GET",
+      "path": "/owners/new",
+      "response_kind": "json"
+    }
+  },
+  {
+    "item_id": "endpoint:POST:/owners/new",
+    "component_type": "ENDPOINT",
+    "source_path": "/owners/new",
+    "name": "POST /owners/new",
+    "responsibility": "API Route: POST /owners/new",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "method": "POST",
+      "path": "/owners/new",
+      "response_kind": "json"
+    }
+  },
+  {
+    "item_id": "endpoint:GET:/owners/find",
+    "component_type": "ENDPOINT",
+    "source_path": "/owners/find",
+    "name": "GET /owners/find",
+    "responsibility": "API Route: GET /owners/find",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "method": "GET",
+      "path": "/owners/find",
+      "response_kind": "json"
+    }
+  },
+  {
+    "item_id": "endpoint:GET:/owners",
+    "component_type": "ENDPOINT",
+    "source_path": "/owners",
+    "name": "GET /owners",
+    "responsibility": "API Route: GET /owners",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "method": "GET",
+      "path": "/owners",
+      "response_kind": "json"
+    }
+  },
+  {
+    "item_id": "endpoint:GET:/owners/{ownerId}/edit",
+    "component_type": "ENDPOINT",
+    "source_path": "/owners/{ownerId}/edit",
+    "name": "GET /owners/{ownerId}/edit",
+    "responsibility": "API Route: GET /owners/{ownerId}/edit",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "method": "GET",
+      "path": "/owners/{ownerId}/edit",
+      "response_kind": "json"
+    }
+  },
+  {
+    "item_id": "endpoint:POST:/owners/{ownerId}/edit",
+    "component_type": "ENDPOINT",
+    "source_path": "/owners/{ownerId}/edit",
+    "name": "POST /owners/{ownerId}/edit",
+    "responsibility": "API Route: POST /owners/{ownerId}/edit",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "method": "POST",
+      "path": "/owners/{ownerId}/edit",
+      "response_kind": "json"
+    }
+  },
+  {
+    "item_id": "endpoint:GET:/owners/{ownerId}",
+    "component_type": "ENDPOINT",
+    "source_path": "/owners/{ownerId}",
+    "name": "GET /owners/{ownerId}",
+    "responsibility": "API Route: GET /owners/{ownerId}",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "method": "GET",
+      "path": "/owners/{ownerId}",
+      "response_kind": "json"
+    }
+  },
+  {
+    "item_id": "endpoint:GET:/owners/{ownerId}/pets/new",
+    "component_type": "ENDPOINT",
+    "source_path": "/owners/{ownerId}/pets/new",
+    "name": "GET /owners/{ownerId}/pets/new",
+    "responsibility": "API Route: GET /owners/{ownerId}/pets/new",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "method": "GET",
+      "path": "/owners/{ownerId}/pets/new",
+      "response_kind": "json"
+    }
+  },
+  {
+    "item_id": "endpoint:POST:/owners/{ownerId}/pets/new",
+    "component_type": "ENDPOINT",
+    "source_path": "/owners/{ownerId}/pets/new",
+    "name": "POST /owners/{ownerId}/pets/new",
+    "responsibility": "API Route: POST /owners/{ownerId}/pets/new",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "method": "POST",
+      "path": "/owners/{ownerId}/pets/new",
+      "response_kind": "json"
+    }
+  },
+  {
+    "item_id": "endpoint:GET:/owners/{ownerId}/pets/{petId}/edit",
+    "component_type": "ENDPOINT",
+    "source_path": "/owners/{ownerId}/pets/{petId}/edit",
+    "name": "GET /owners/{ownerId}/pets/{petId}/edit",
+    "responsibility": "API Route: GET /owners/{ownerId}/pets/{petId}/edit",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "method": "GET",
+      "path": "/owners/{ownerId}/pets/{petId}/edit",
+      "response_kind": "json"
+    }
+  },
+  {
+    "item_id": "endpoint:POST:/owners/{ownerId}/pets/{petId}/edit",
+    "component_type": "ENDPOINT",
+    "source_path": "/owners/{ownerId}/pets/{petId}/edit",
+    "name": "POST /owners/{ownerId}/pets/{petId}/edit",
+    "responsibility": "API Route: POST /owners/{ownerId}/pets/{petId}/edit",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "method": "POST",
+      "path": "/owners/{ownerId}/pets/{petId}/edit",
+      "response_kind": "json"
+    }
+  },
+  {
+    "item_id": "endpoint:GET:/owners/{ownerId}/pets/{petId}/visits/new",
+    "component_type": "ENDPOINT",
+    "source_path": "/owners/{ownerId}/pets/{petId}/visits/new",
+    "name": "GET /owners/{ownerId}/pets/{petId}/visits/new",
+    "responsibility": "API Route: GET /owners/{ownerId}/pets/{petId}/visits/new",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "method": "GET",
+      "path": "/owners/{ownerId}/pets/{petId}/visits/new",
+      "response_kind": "json"
+    }
+  },
+  {
+    "item_id": "endpoint:POST:/owners/{ownerId}/pets/{petId}/visits/new",
+    "component_type": "ENDPOINT",
+    "source_path": "/owners/{ownerId}/pets/{petId}/visits/new",
+    "name": "POST /owners/{ownerId}/pets/{petId}/visits/new",
+    "responsibility": "API Route: POST /owners/{ownerId}/pets/{petId}/visits/new",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "method": "POST",
+      "path": "/owners/{ownerId}/pets/{petId}/visits/new",
+      "response_kind": "json"
+    }
+  },
+  {
+    "item_id": "endpoint:GET:/oups",
+    "component_type": "ENDPOINT",
+    "source_path": "/oups",
+    "name": "GET /oups",
+    "responsibility": "API Route: GET /oups",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "method": "GET",
+      "path": "/oups",
+      "response_kind": "json"
+    }
+  },
+  {
+    "item_id": "endpoint:GET:/",
+    "component_type": "ENDPOINT",
+    "source_path": "/",
+    "name": "GET /",
+    "responsibility": "API Route: GET /",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "method": "GET",
+      "path": "/",
+      "response_kind": "json"
+    }
+  },
+  {
+    "item_id": "endpoint:GET:/vets.html",
+    "component_type": "ENDPOINT",
+    "source_path": "/vets.html",
+    "name": "GET /vets.html",
+    "responsibility": "API Route: GET /vets.html",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "method": "GET",
+      "path": "/vets.html",
+      "response_kind": "json"
+    }
+  },
+  {
+    "item_id": "endpoint:GET:/vets",
+    "component_type": "ENDPOINT",
+    "source_path": "/vets",
+    "name": "GET /vets",
+    "responsibility": "API Route: GET /vets",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "method": "GET",
+      "path": "/vets",
+      "response_kind": "json"
+    }
+  },
+  {
+    "item_id": "entity:Owner",
+    "component_type": "DATA_MODEL",
+    "source_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+    "name": "Owner",
+    "responsibility": "Data entity and persistence model: Owner",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "fields_count": 7
+    }
+  },
+  {
+    "item_id": "entity:Pet",
+    "component_type": "DATA_MODEL",
+    "source_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/Pet.java",
+    "name": "Pet",
+    "responsibility": "Data entity and persistence model: Pet",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "fields_count": 5
+    }
+  },
+  {
+    "item_id": "entity:PetType",
+    "component_type": "DATA_MODEL",
+    "source_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/PetType.java",
+    "name": "PetType",
+    "responsibility": "Data entity and persistence model: PetType",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "fields_count": 2
+    }
+  },
+  {
+    "item_id": "entity:Visit",
+    "component_type": "DATA_MODEL",
+    "source_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/owner/Visit.java",
+    "name": "Visit",
+    "responsibility": "Data entity and persistence model: Visit",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "fields_count": 3
+    }
+  },
+  {
+    "item_id": "entity:Specialty",
+    "component_type": "DATA_MODEL",
+    "source_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/vet/Specialty.java",
+    "name": "Specialty",
+    "responsibility": "Data entity and persistence model: Specialty",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "fields_count": 2
+    }
+  },
+  {
+    "item_id": "entity:Vet",
+    "component_type": "DATA_MODEL",
+    "source_path": "C:\\Users\\admin\\Downloads\\Legacy_final\\backend\\media\\uploads\\1639f0c0-4f07-4c84-ac48-b607852ca66d\\src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+    "name": "Vet",
+    "responsibility": "Data entity and persistence model: Vet",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "fields_count": 4
+    }
+  },
+  {
+    "item_id": "rule:RULE-001",
+    "component_type": "BUSINESS_RULE",
+    "source_path": "",
+    "name": "RULE-001",
+    "responsibility": "Data Constraint @NotBlank in NamedEntity.java",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "rule_id": "RULE-001",
+      "description": "Data Constraint @NotBlank in NamedEntity.java",
+      "provenance": "SOURCE_CODE",
+      "evidence": "Static analysis observation"
+    }
+  },
+  {
+    "item_id": "rule:RULE-002",
+    "component_type": "BUSINESS_RULE",
+    "source_path": "",
+    "name": "RULE-002",
+    "responsibility": "Data Constraint @Size in Person.java",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "rule_id": "RULE-002",
+      "description": "Data Constraint @Size in Person.java",
+      "provenance": "SOURCE_CODE",
+      "evidence": "Static analysis observation"
+    }
+  },
+  {
+    "item_id": "rule:RULE-003",
+    "component_type": "BUSINESS_RULE",
+    "source_path": "",
+    "name": "RULE-003",
+    "responsibility": "Data Constraint @NotBlank in Person.java",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "rule_id": "RULE-003",
+      "description": "Data Constraint @NotBlank in Person.java",
+      "provenance": "SOURCE_CODE",
+      "evidence": "Static analysis observation"
+    }
+  },
+  {
+    "item_id": "rule:RULE-004",
+    "component_type": "BUSINESS_RULE",
+    "source_path": "",
+    "name": "RULE-004",
+    "responsibility": "Data Constraint @Size in Person.java",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "rule_id": "RULE-004",
+      "description": "Data Constraint @Size in Person.java",
+      "provenance": "SOURCE_CODE",
+      "evidence": "Static analysis observation"
+    }
+  },
+  {
+    "item_id": "rule:RULE-005",
+    "component_type": "BUSINESS_RULE",
+    "source_path": "",
+    "name": "RULE-005",
+    "responsibility": "Data Constraint @NotBlank in Person.java",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "rule_id": "RULE-005",
+      "description": "Data Constraint @NotBlank in Person.java",
+      "provenance": "SOURCE_CODE",
+      "evidence": "Static analysis observation"
+    }
+  },
+  {
+    "item_id": "rule:RULE-006",
+    "component_type": "BUSINESS_RULE",
+    "source_path": "",
+    "name": "RULE-006",
+    "responsibility": "Data Constraint @NotBlank in Owner.java",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "rule_id": "RULE-006",
+      "description": "Data Constraint @NotBlank in Owner.java",
+      "provenance": "SOURCE_CODE",
+      "evidence": "Static analysis observation"
+    }
+  },
+  {
+    "item_id": "rule:RULE-007",
+    "component_type": "BUSINESS_RULE",
+    "source_path": "",
+    "name": "RULE-007",
+    "responsibility": "Data Constraint @Size in Owner.java",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "rule_id": "RULE-007",
+      "description": "Data Constraint @Size in Owner.java",
+      "provenance": "SOURCE_CODE",
+      "evidence": "Static analysis observation"
+    }
+  },
+  {
+    "item_id": "rule:RULE-008",
+    "component_type": "BUSINESS_RULE",
+    "source_path": "",
+    "name": "RULE-008",
+    "responsibility": "Data Constraint @NotBlank in Owner.java",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "rule_id": "RULE-008",
+      "description": "Data Constraint @NotBlank in Owner.java",
+      "provenance": "SOURCE_CODE",
+      "evidence": "Static analysis observation"
+    }
+  },
+  {
+    "item_id": "rule:RULE-009",
+    "component_type": "BUSINESS_RULE",
+    "source_path": "",
+    "name": "RULE-009",
+    "responsibility": "Data Constraint @Size in Owner.java",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "rule_id": "RULE-009",
+      "description": "Data Constraint @Size in Owner.java",
+      "provenance": "SOURCE_CODE",
+      "evidence": "Static analysis observation"
+    }
+  },
+  {
+    "item_id": "rule:RULE-010",
+    "component_type": "BUSINESS_RULE",
+    "source_path": "",
+    "name": "RULE-010",
+    "responsibility": "Data Constraint @NotBlank in Owner.java",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "rule_id": "RULE-010",
+      "description": "Data Constraint @NotBlank in Owner.java",
+      "provenance": "SOURCE_CODE",
+      "evidence": "Static analysis observation"
+    }
+  },
+  {
+    "item_id": "rule:RULE-011",
+    "component_type": "BUSINESS_RULE",
+    "source_path": "",
+    "name": "RULE-011",
+    "responsibility": "Data Constraint @Pattern in Owner.java",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "rule_id": "RULE-011",
+      "description": "Data Constraint @Pattern in Owner.java",
+      "provenance": "SOURCE_CODE",
+      "evidence": "Static analysis observation"
+    }
+  },
+  {
+    "item_id": "rule:RULE-012",
+    "component_type": "BUSINESS_RULE",
+    "source_path": "",
+    "name": "RULE-012",
+    "responsibility": "Data Constraint @NotBlank in Visit.java",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "rule_id": "RULE-012",
+      "description": "Data Constraint @NotBlank in Visit.java",
+      "provenance": "SOURCE_CODE",
+      "evidence": "Static analysis observation"
+    }
+  },
+  {
+    "item_id": "rule:RULE-013",
+    "component_type": "BUSINESS_RULE",
+    "source_path": "",
+    "name": "RULE-013",
+    "responsibility": "Data Constraint @Size in Visit.java",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "rule_id": "RULE-013",
+      "description": "Data Constraint @Size in Visit.java",
+      "provenance": "SOURCE_CODE",
+      "evidence": "Static analysis observation"
+    }
+  },
+  {
+    "item_id": "rule:RULE-014",
+    "component_type": "BUSINESS_RULE",
+    "source_path": "",
+    "name": "RULE-014",
+    "responsibility": "Validation Guard in VisitController.java",
+    "is_migration_relevant": true,
+    "is_auxiliary": false,
+    "auxiliary_disposition": null,
+    "language": null,
+    "framework": null,
+    "metadata": {
+      "rule_id": "RULE-014",
+      "description": "Validation Guard in VisitController.java",
+      "provenance": "SOURCE_CODE",
+      "evidence": "Static analysis observation"
+    }
+  }
+]

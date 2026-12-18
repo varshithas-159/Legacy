@@ -1,0 +1,31 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-04T08:46:40.063850",
+  "request_id": "6283f8e7-2473-48df-a15d-4c0b47b59534",
+  "nodes": [
+    {
+      "id": "setup.py",
+      "type": "file"
+    },
+    {
+      "id": "setuptools",
+      "type": "module"
+    }
+  ],
+  "edges": [
+    {
+      "source_file": "setup.py",
+      "source_type": "file",
+      "target": "setuptools",
+      "target_type": "module",
+      "relationship": "from_import",
+      "evidence": "Line 1: from_import setuptools",
+      "confidence": 90
+    }
+  ],
+  "statistics": {
+    "total_nodes": 1,
+    "total_edges": 1,
+    "external_dependencies": 1
+  }
+}

@@ -1,0 +1,6 @@
+graph TD
+  AuthService["AuthService"]
+  Database["Database"]
+  AuthService -->|DEPENDS_ON| Database
+  OrderService["OrderService"]
+  OrderService -->|CALLS| AuthService
